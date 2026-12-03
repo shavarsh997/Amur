@@ -15,7 +15,7 @@
 | Событие | Когда | Что означает |
 | --- | --- | --- |
 | page_view | первый просмотр пути и смена пути | один ручной просмотр; повторный эффект не повторяет событие |
-| cta_click | открытие контактов/формы или ссылка на Contacts | `cta_id`: contact_methods / message_form / contact_page |
+| cta_click | открытие контактов/формы, ссылка на Contacts или кнопка блока «Отправить чертежи» | `cta_id`: contact_methods / message_form / contact_page / drawings; drawings идёт вместе с whatsapp_click или email_click — не суммировать |
 | phone_click / whatsapp_click / email_click | нажатие соответствующей ссылки | один общий обработчик для всех ссылок, включая footer и mobile bar |
 | form_start | первое изменение поля формы | `form`: lead / calculator; фокус и ререндеры не считаются |
 | form_submit | фактический запуск действия отправки | попытка, в том числе неверные поля |

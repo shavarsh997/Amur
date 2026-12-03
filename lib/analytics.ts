@@ -22,7 +22,7 @@ export type AnalyticsEventName =
 type AnalyticsParams = {
   form?: "lead" | "calculator";
   calculation_type?: "renovation" | "construction" | "design";
-  cta_id?: "contact_methods" | "message_form" | "contact_page";
+  cta_id?: "contact_methods" | "message_form" | "contact_page" | "drawings";
   error_type?: "validation" | "delivery";
 };
 
@@ -146,7 +146,7 @@ export function trackEvent(
   const allowed = {
     form: ["lead", "calculator"],
     calculation_type: ["renovation", "construction", "design"],
-    cta_id: ["contact_methods", "message_form", "contact_page"],
+    cta_id: ["contact_methods", "message_form", "contact_page", "drawings"],
     error_type: ["validation", "delivery"],
   };
   for (const key of Object.keys(allowed) as (keyof AnalyticsParams)[]) {

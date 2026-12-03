@@ -10,9 +10,11 @@ import {
 import { getServiceMedia } from "@/config/service-media.config";
 import { getActiveServices } from "@/config/services.config";
 import { relatedBaseServices } from "@/config/related-services.config";
+import { getDrawingsRequest } from "@/messages/drawings-request";
 import { servicePageTranslations } from "@/messages/service-pages";
 import type { Dictionary, Locale } from "@/types";
 import type { ServiceConfig, ServiceContent } from "@/types/service";
+import { ServiceDrawingsRequest } from "./service-drawings-request";
 import { ServicePlanning } from "./service-planning";
 import {
   ServicePage,
@@ -48,6 +50,7 @@ export function BaseServicePage({
     ? getSeoLandingPage(locale, "apartment-renovation-yerevan")
     : undefined;
   const media = getServiceMedia(service.slug, locale);
+  const drawings = getDrawingsRequest(service.slug, locale);
   const primaryCta = content.secondaryCta ?? copy.requestEstimate;
   const related = seoLandingPages.filter((page) =>
     (page.relatedServiceSlugs as readonly string[]).includes(service.slug)
@@ -110,6 +113,10 @@ export function BaseServicePage({
             >
               {dictionary.constructionCalculator.result.calculate}
             </ButtonLink>
+          ) : service.slug === "monolithic-work" && drawings ? (
+            <ButtonLink href="#send-drawings" variant="secondary">
+              {drawings.title}
+            </ButtonLink>
           ) : undefined
         }
         exploreLabel={presentation.explore}
@@ -120,6 +127,7 @@ export function BaseServicePage({
         id="service-overview"
         eyebrow={dictionary.services.eyebrow}
       />
+      <ServiceDrawingsRequest slug={service.slug} locale={locale} />
       <ServiceDetails
         title={isHouse ? presentation.house.detailsTitle : copy.overview}
         eyebrow={dictionary.services.eyebrow}

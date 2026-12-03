@@ -37,6 +37,9 @@ export function ConversionTracking() {
         /^\/(hy|ru|en|de|fr)\/contacts$/.test(url.pathname)
       )
         trackEvent("cta_click", { cta_id: "contact_page" });
+      // In addition to the channel event above.
+      if (link.closest('[data-cta="drawings"]'))
+        trackEvent("cta_click", { cta_id: "drawings" });
     };
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
