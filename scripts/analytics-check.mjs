@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { createTypeScriptLoader } from "./lib/load-typescript.mjs";
 
 const load = createTypeScriptLoader(process.cwd());
@@ -398,9 +399,60 @@ assert.equal(
 );
 assert.equal(runConfig("http://127.0.0.1:3104", base, ""), undefined);
 
+// "Send drawings" buttons report their channel event plus cta_id "drawings".
+const effects = [];
+const listeners = {};
+const { ConversionTracking } = createTypeScriptLoader(process.cwd(), {
+  react: {
+    useEffect: (effect) => effects.push(effect),
+    useRef: (current) => ({ current }),
+  },
+  "next/navigation": { usePathname: () => "/ru/services/monolithic-work" },
+})("components/analytics/conversion-tracking.tsx");
+class FakeLink {
+  constructor(href, inDrawings) {
+    Object.assign(this, { href, inDrawings });
+  }
+  getAttribute() {
+    return this.href;
+  }
+  closest(selector) {
+    if (selector === "a[href]") return this;
+    return selector === '[data-cta="drawings"]' && this.inDrawings
+      ? this
+      : null;
+  }
+}
+globalThis.Element = FakeLink;
+window.location.pathname = "/ru/services/monolithic-work";
+window.addEventListener = () => {};
+document.addEventListener = (type, listener) => (listeners[type] = listener);
+ConversionTracking();
+effects.forEach((effect) => effect());
+function clickEvents(href, inDrawings) {
+  const start = events.length;
+  listeners.click({ target: new FakeLink(href, inDrawings) });
+  return events.slice(start).map(([, name, params]) => [name, params.cta_id]);
+}
+for (const [href, channel] of [
+  ["https://wa.me/37400000000?text=drawings", "whatsapp_click"],
+  ["mailto:info@example.test?subject=drawings", "email_click"],
+]) {
+  assert.deepEqual(clickEvents(href, true), [
+    [channel, undefined],
+    ["cta_click", "drawings"],
+  ]);
+  assert.deepEqual(clickEvents(href, false), [[channel, undefined]]);
+}
+assert.match(
+  readFileSync("components/services/service-drawings-request.tsx", "utf8"),
+  /data-cta="drawings"/
+);
+delete globalThis.Element;
+
 delete globalThis.window;
 delete globalThis.document;
 assert.doesNotThrow(() => reportWebVital(vital));
 console.log(
-  "Analytics checks passed: attribution (incl. AI assistants), PII filtering, GA4 landing campaign/referrer allowlist, blocked storage/GA, Web Vitals validation and document-path attribution."
+  "Analytics checks passed: attribution (incl. AI assistants), PII filtering, GA4 landing campaign/referrer allowlist, blocked storage/GA, Web Vitals validation, document-path attribution and drawings CTA clicks."
 );

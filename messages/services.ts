@@ -1522,6 +1522,21 @@ export const serviceTranslations = {
           answer:
             "Конструктивный проект, сведения об участке, готовности основания и доступе для техники. По этим данным уточняются состав и последовательность работ.",
         },
+        {
+          question: "Можно ли прислать чертежи до выезда на объект?",
+          answer:
+            "Да, пришлите их в WhatsApp или на info@shinex.am. Для точной оценки нужны конструктивные чертежи и объёмы бетона, арматуры и опалубки.",
+        },
+        {
+          question: "Что делать, если конструктивного проекта ещё нет?",
+          answer:
+            "Точная оценка требует конструктивных чертежей и объёмов бетона, арматуры и опалубки. Архитектурный проект не заменяет конструктивный, поэтому конструктивную часть нужно подготовить до точной оценки. Имеющиеся чертежи можно прислать в WhatsApp или на info@shinex.am.",
+        },
+        {
+          question: "Как проходит оплата и какая даётся гарантия?",
+          answer:
+            "Цена фиксируется в договоре и меняется только при изменении объёма работ, письменно. Оплата по этапам, без аванса. На выполненные нами работы действует гарантия 12 месяцев.",
+        },
       ],
       title: "Монолитные работы",
       shortDescription:
@@ -1536,11 +1551,45 @@ export const serviceTranslations = {
       suitableFor: [
         "Заказчикам частного и коммерческого строительства с утверждённым конструктивным проектом",
       ],
+      customerTypes: [
+        "Частный заказчик с конструктивным проектом",
+        "Застройщик или компания с коммерческим объектом",
+        "Есть архитектурный проект, конструктивного ещё нет",
+      ],
+      priceFactors: [
+        "Объёмы бетона, арматуры и опалубки",
+        "Виды и геометрия конструкций по проекту",
+        "Этажность и высота конструкций",
+        "Готовность основания",
+        "Доступ к участку для техники",
+      ],
+      estimateRequirements: [
+        "Конструктивные чертежи",
+        "Объёмы бетона, арматуры и опалубки",
+        "Расположение объекта и сведения об участке",
+        "Сведения о готовности основания и доступе для техники",
+      ],
       workflow: [
-        "Проверка проекта и основания",
-        "Опалубочные и арматурные работы",
-        "Бетонирование",
-        "Контроль и распалубка",
+        {
+          title: "Проверка проекта и основания",
+          description:
+            "По конструктивным чертежам уточняем геометрию конструкций и последовательность работ, проверяем готовность основания и доступ для техники.",
+        },
+        {
+          title: "Опалубочные и арматурные работы",
+          description:
+            "Выполняем опалубку и армирование по конструктивному проекту и до бетонирования проверяем размеры и положение арматуры.",
+        },
+        {
+          title: "Бетонирование",
+          description:
+            "Укладываем бетон в проверенную опалубку, соблюдая предусмотренную технологическую последовательность.",
+        },
+        {
+          title: "Контроль и распалубка",
+          description:
+            "Снимаем опалубку, когда это допускают требования проекта и технологии, и проверяем выполненные конструкции и их геометрию.",
+        },
       ],
     }),
     en: serviceContent({
@@ -1558,6 +1607,21 @@ export const serviceTranslations = {
           answer:
             "Structural drawings, site information, the condition of the prepared base and equipment access. These help establish the scope and sequence.",
         },
+        {
+          question: "Can I send drawings before a site visit?",
+          answer:
+            "Yes, send them via WhatsApp or to info@shinex.am. An accurate estimate needs structural drawings and quantities for concrete, reinforcement and formwork.",
+        },
+        {
+          question: "What if there is no structural design yet?",
+          answer:
+            "An accurate estimate requires structural drawings and quantities for concrete, reinforcement and formwork. An architectural design does not replace the structural one, so the structural part needs to be prepared before an accurate estimate. You can send the drawings you already have via WhatsApp or to info@shinex.am.",
+        },
+        {
+          question: "How do payment and the warranty work?",
+          answer:
+            "The price is fixed in the contract and changes only if the scope of work changes, in writing. Payment is made in stages, with no advance payment. The work we carry out has a 12-month warranty.",
+        },
       ],
       title: "Reinforced concrete construction",
       shortDescription:
@@ -1572,11 +1636,45 @@ export const serviceTranslations = {
       suitableFor: [
         "Private and commercial clients with an approved structural design",
       ],
+      customerTypes: [
+        "A private client with a structural design",
+        "A developer or company with a commercial project",
+        "An architectural design is ready, but there is no structural design yet",
+      ],
+      priceFactors: [
+        "Quantities of concrete, reinforcement and formwork",
+        "Types and geometry of the structures in the design",
+        "Number of floors and height of the structures",
+        "Readiness of the base",
+        "Equipment access to the site",
+      ],
+      estimateRequirements: [
+        "Structural drawings",
+        "Quantities of concrete, reinforcement and formwork",
+        "Property location and site information",
+        "Condition of the prepared base and equipment access",
+      ],
       workflow: [
-        "Design and base review",
-        "Formwork and reinforcement",
-        "Concrete placement",
-        "Inspection and striking",
+        {
+          title: "Design and base review",
+          description:
+            "We use the structural drawings to confirm the geometry and work sequence, and check the prepared base and equipment access.",
+        },
+        {
+          title: "Formwork and reinforcement",
+          description:
+            "We carry out formwork and reinforcement to the structural design, checking dimensions and reinforcement position before concrete placement.",
+        },
+        {
+          title: "Concrete placement",
+          description:
+            "Concrete is placed into the checked formwork following the required construction sequence.",
+        },
+        {
+          title: "Inspection and striking",
+          description:
+            "We strike the formwork when the design and technical requirements allow, and inspect the completed structures and their geometry.",
+        },
       ],
     }),
     de: serviceContent({
@@ -1596,6 +1694,21 @@ export const serviceTranslations = {
           answer:
             "Tragwerkspläne, Grundstücksdaten, Angaben zum vorbereiteten Untergrund und zur Zufahrt für Geräte. So lassen sich Umfang und Ablauf festlegen.",
         },
+        {
+          question: "Kann ich Pläne schon vor einem Termin vor Ort senden?",
+          answer:
+            "Ja, senden Sie sie per WhatsApp oder an info@shinex.am. Für eine genaue Kostenschätzung sind Tragwerkspläne und Mengen für Beton, Bewehrung und Schalung erforderlich.",
+        },
+        {
+          question: "Was ist, wenn noch keine Tragwerksplanung vorliegt?",
+          answer:
+            "Eine genaue Kostenschätzung erfordert Tragwerkspläne und Mengen für Beton, Bewehrung und Schalung. Ein Architektenentwurf ersetzt die Tragwerksplanung nicht, daher muss diese vor der genauen Schätzung erstellt werden. Vorhandene Pläne können Sie per WhatsApp oder an info@shinex.am senden.",
+        },
+        {
+          question: "Wie sind Zahlung und Garantie geregelt?",
+          answer:
+            "Der Preis wird im Vertrag festgeschrieben und ändert sich nur, wenn sich der Leistungsumfang ändert, und dies schriftlich. Die Zahlung erfolgt in Etappen, ohne Vorauszahlung. Auf die von uns ausgeführten Arbeiten gilt eine Garantie von 12 Monaten.",
+        },
       ],
       title: "Stahlbetonbau",
       shortDescription:
@@ -1610,11 +1723,45 @@ export const serviceTranslations = {
       suitableFor: [
         "Private und gewerbliche Auftraggeber mit freigegebener Tragwerksplanung",
       ],
+      customerTypes: [
+        "Private Auftraggeber mit Tragwerksplanung",
+        "Bauträger oder Unternehmen mit einem Gewerbeobjekt",
+        "Der Architektenentwurf liegt vor, die Tragwerksplanung noch nicht",
+      ],
+      priceFactors: [
+        "Mengen für Beton, Bewehrung und Schalung",
+        "Art und Geometrie der geplanten Bauteile",
+        "Geschosszahl und Höhe der Bauteile",
+        "Vorbereitungsstand des Untergrunds",
+        "Baustellenzufahrt für Geräte",
+      ],
+      estimateRequirements: [
+        "Tragwerkspläne",
+        "Mengen für Beton, Bewehrung und Schalung",
+        "Standort des Objekts und Grundstücksdaten",
+        "Angaben zum vorbereiteten Untergrund und zur Zufahrt für Geräte",
+      ],
       workflow: [
-        "Prüfung von Planung und Untergrund",
-        "Schalung und Bewehrung",
-        "Betonieren",
-        "Prüfung und Ausschalen",
+        {
+          title: "Prüfung von Planung und Untergrund",
+          description:
+            "Anhand der Tragwerkspläne klären wir Geometrie und Arbeitsfolge und prüfen den vorbereiteten Untergrund sowie die Zufahrt für Geräte.",
+        },
+        {
+          title: "Schalung und Bewehrung",
+          description:
+            "Wir führen Schalung und Bewehrung nach der Tragwerksplanung aus und prüfen vor dem Betonieren Maße und Lage der Bewehrung.",
+        },
+        {
+          title: "Betonieren",
+          description:
+            "Der Beton wird in die geprüfte Schalung eingebracht, unter Einhaltung der vorgesehenen Arbeitsfolge.",
+        },
+        {
+          title: "Prüfung und Ausschalen",
+          description:
+            "Wir schalen aus, sobald es die Vorgaben von Planung und Technik zulassen, und prüfen die ausgeführten Bauteile und ihre Geometrie.",
+        },
       ],
     }),
     fr: serviceContent({
@@ -1633,6 +1780,21 @@ export const serviceTranslations = {
           answer:
             "Les plans de structure, les informations sur le terrain, l’état du support préparé et l’accès des engins. Ils permettent de définir le périmètre et l’ordre des travaux.",
         },
+        {
+          question: "Puis-je envoyer les plans avant une visite sur place ?",
+          answer:
+            "Oui, envoyez-les par WhatsApp ou à info@shinex.am. Un devis précis nécessite les plans de structure et les quantités de béton, d’armatures et de coffrage.",
+        },
+        {
+          question: "Que faire si le projet de structure n’existe pas encore ?",
+          answer:
+            "Un devis précis nécessite les plans de structure et les quantités de béton, d’armatures et de coffrage. Un projet architectural ne remplace pas le projet de structure : celui-ci doit être établi avant un devis précis. Vous pouvez envoyer les plans disponibles par WhatsApp ou à info@shinex.am.",
+        },
+        {
+          question: "Comment se déroulent le paiement et la garantie ?",
+          answer:
+            "Le prix est fixé dans le contrat et ne change que si le volume des travaux change, par écrit. Le paiement se fait par étapes, sans acompte. Les travaux que nous réalisons sont garantis 12 mois.",
+        },
       ],
       title: "Construction en béton armé",
       shortDescription:
@@ -1647,11 +1809,45 @@ export const serviceTranslations = {
       suitableFor: [
         "Clients particuliers et professionnels disposant d’un projet de structure approuvé",
       ],
+      customerTypes: [
+        "Un particulier disposant d’un projet de structure",
+        "Un promoteur ou une entreprise avec un bâtiment commercial",
+        "Le projet architectural existe, mais pas encore le projet de structure",
+      ],
+      priceFactors: [
+        "Quantités de béton, d’armatures et de coffrage",
+        "Types et géométrie des ouvrages prévus au projet",
+        "Nombre d’étages et hauteur des ouvrages",
+        "Degré de préparation du support",
+        "Accès des engins au terrain",
+      ],
+      estimateRequirements: [
+        "Plans de structure",
+        "Quantités de béton, d’armatures et de coffrage",
+        "Emplacement du bâtiment et informations sur le terrain",
+        "État du support préparé et accès des engins",
+      ],
       workflow: [
-        "Examen du projet et du support",
-        "Coffrage et ferraillage",
-        "Coulage du béton",
-        "Contrôle et décoffrage",
+        {
+          title: "Examen du projet et du support",
+          description:
+            "Les plans de structure permettent de préciser la géométrie et l’ordre des travaux ; nous vérifions le support préparé et l’accès des engins.",
+        },
+        {
+          title: "Coffrage et ferraillage",
+          description:
+            "Nous réalisons le coffrage et le ferraillage selon les plans de structure, puis contrôlons les dimensions et la position des armatures avant le coulage.",
+        },
+        {
+          title: "Coulage du béton",
+          description:
+            "Le béton est coulé dans le coffrage contrôlé, en respectant l’ordre d’exécution prévu.",
+        },
+        {
+          title: "Contrôle et décoffrage",
+          description:
+            "Nous décoffrons lorsque les exigences du projet et de la technique le permettent, puis contrôlons les ouvrages réalisés et leur géométrie.",
+        },
       ],
     }),
     hy: serviceContent({
@@ -1670,6 +1866,21 @@ export const serviceTranslations = {
           answer:
             "Կառուցվածքային նախագիծը, հողամասի տվյալները, հիմքի պատրաստվածության և տեխնիկայի մուտքի մասին տեղեկությունը։ Դրանք օգնում են ճշտել աշխատանքների կազմն ու հերթականությունը։",
         },
+        {
+          question: "Կարելի՞ է գծագրերն ուղարկել մինչև տեղում այցելությունը։",
+          answer:
+            "Այո, ուղարկեք դրանք WhatsApp-ով կամ info@shinex.am հասցեին։ Ճշգրիտ գնահատման համար անհրաժեշտ են կոնստրուկտիվ գծագրերը և բետոնի, ամրանի ու կաղապարի ծավալները։",
+        },
+        {
+          question: "Ի՞նչ անել, եթե կոնստրուկտիվ նախագիծ դեռ չկա։",
+          answer:
+            "Ճշգրիտ գնահատման համար անհրաժեշտ են կոնստրուկտիվ գծագրերը և բետոնի, ամրանի ու կաղապարի ծավալները։ Ճարտարապետական նախագիծը չի փոխարինում կոնստրուկտիվին, ուստի մինչև ճշգրիտ գնահատումը պետք է պատրաստել կոնստրուկտիվ մասը։ Առկա գծագրերը կարող եք ուղարկել WhatsApp-ով կամ info@shinex.am հասցեին։",
+        },
+        {
+          question: "Ինչպիսի՞ն են վճարման և երաշխիքի պայմանները։",
+          answer:
+            "Գինն ամրագրվում է պայմանագրում և փոխվում է միայն աշխատանքների ծավալի փոփոխության դեպքում՝ գրավոր։ Վճարումը կատարվում է ըստ փուլերի՝ առանց կանխավճարի։ Մեր կատարած աշխատանքների համար գործում է 12 ամսվա երաշխիք։",
+        },
       ],
       title: "Մոնոլիտ աշխատանքներ",
       shortDescription:
@@ -1684,11 +1895,45 @@ export const serviceTranslations = {
       suitableFor: [
         "Հաստատված կոնստրուկտիվ նախագիծ ունեցող մասնավոր և առևտրային պատվիրատուներին",
       ],
+      customerTypes: [
+        "Կոնստրուկտիվ նախագիծ ունեցող մասնավոր պատվիրատու",
+        "Կառուցապատող կամ ընկերություն՝ առևտրային օբյեկտով",
+        "Ճարտարապետական նախագիծը կա, կոնստրուկտիվը՝ դեռ ոչ",
+      ],
+      priceFactors: [
+        "Բետոնի, ամրանի և կաղապարի ծավալները",
+        "Կառուցվածքների տեսակներն ու երկրաչափությունը՝ ըստ նախագծի",
+        "Հարկայնությունը և կառուցվածքների բարձրությունը",
+        "Հիմքի պատրաստվածությունը",
+        "Տեխնիկայի մուտքը հողամաս",
+      ],
+      estimateRequirements: [
+        "Կոնստրուկտիվ գծագրերը",
+        "Բետոնի, ամրանի և կաղապարի ծավալները",
+        "Օբյեկտի գտնվելու վայրը և հողամասի տվյալները",
+        "Տեղեկություններ հիմքի պատրաստվածության և տեխնիկայի մուտքի մասին",
+      ],
       workflow: [
-        "Նախագծի և հիմքի ստուգում",
-        "Կաղապար և ամրան",
-        "Բետոնացում",
-        "Վերահսկում և ապակաղապարում",
+        {
+          title: "Նախագծի և հիմքի ստուգում",
+          description:
+            "Կոնստրուկտիվ գծագրերով ճշտում ենք կառուցվածքների երկրաչափությունն ու աշխատանքների հերթականությունը, ստուգում հիմքի պատրաստվածությունն ու տեխնիկայի մուտքը։",
+        },
+        {
+          title: "Կաղապար և ամրան",
+          description:
+            "Կաղապարումն ու ամրանավորումը կատարում ենք ըստ կոնստրուկտիվ նախագծի և մինչև բետոնացումը ստուգում չափերն ու ամրանի դիրքը։",
+        },
+        {
+          title: "Բետոնացում",
+          description:
+            "Բետոնը լցնում ենք ստուգված կաղապարի մեջ՝ պահպանելով նախատեսված տեխնոլոգիական հաջորդականությունը։",
+        },
+        {
+          title: "Վերահսկում և ապակաղապարում",
+          description:
+            "Ապակաղապարում ենք, երբ դա թույլ են տալիս նախագծի և տեխնոլոգիայի պահանջները, և ստուգում ստացված կառուցվածքներն ու դրանց երկրաչափությունը։",
+        },
       ],
     }),
   },

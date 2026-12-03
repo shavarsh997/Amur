@@ -72,6 +72,19 @@ export function getMailHref(): string | null {
     : null;
 }
 
+/** mailto with a prefilled subject and body: CRLF line breaks, spaces as %20. */
+export function getMailTemplateHref(
+  subject: string,
+  body: string
+): string | null {
+  const href = getMailHref();
+  return href
+    ? `${href}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+        body.replace(/\n/g, "\r\n")
+      )}`
+    : null;
+}
+
 export function getGoogleMapsHref(): string | null {
   const geo = companyConfig.contact.geo;
   if (!geo) return null;
