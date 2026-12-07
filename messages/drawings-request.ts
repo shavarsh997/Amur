@@ -201,6 +201,73 @@ const requests = {
       ],
     },
   },
+  "landscaping-and-paving": {
+    hy: {
+      description:
+        "Տարածքի բարեկարգումը քննարկելու համար ուղարկեք հողամասի հատակագիծը և ծածկույթների հիմնական տվյալները։",
+      subject: "Տարածքի բարեկարգում՝ հատակագիծ",
+      request: "Ցանկանում եմ քննարկել տարածքի բարեկարգումը։",
+      fields: [
+        "Հողամասի հատակագիծ կամ գլխավոր հատակագիծ",
+        "Ծածկույթների մակերեսները (մ²)",
+        "Ծածկույթի տեսակը (սալաքար, սալիկ, ասֆալտ)",
+        "Տեխնիկայի մուտքը",
+        "Հողամասի գտնվելու վայրը",
+      ],
+    },
+    ru: {
+      description:
+        "Для обсуждения благоустройства пришлите план участка и основные данные о покрытиях.",
+      subject: "Благоустройство территории: план участка",
+      request: "Хочу обсудить благоустройство территории.",
+      fields: [
+        "План участка или генплан",
+        "Площади покрытий (м²)",
+        "Тип покрытия (брусчатка, плитка, асфальт)",
+        "Доступ для техники",
+        "Расположение участка",
+      ],
+    },
+    en: {
+      description:
+        "To discuss landscaping and paving, send the site plan and the main details of the surfaces.",
+      subject: "Landscaping and paving: site plan",
+      request: "I'd like to discuss landscaping and paving.",
+      fields: [
+        "Site plan or master plan",
+        "Surface areas (m²)",
+        "Surface type (paving stones, slabs, asphalt)",
+        "Equipment access",
+        "Site location",
+      ],
+    },
+    de: {
+      description:
+        "Für ein Gespräch über Außenanlagen senden Sie den Lageplan und die wichtigsten Angaben zu den Belägen.",
+      subject: "Außenanlagen und Pflaster: Lageplan",
+      request: "Ich möchte Außenanlagen und Pflasterarbeiten besprechen.",
+      fields: [
+        "Lageplan oder Gesamtplan",
+        "Belagsflächen (m²)",
+        "Belagsart (Pflaster, Platten, Asphalt)",
+        "Zufahrt für Geräte",
+        "Lage des Grundstücks",
+      ],
+    },
+    fr: {
+      description:
+        "Pour étudier l’aménagement extérieur, envoyez le plan du terrain et les principales informations sur les revêtements.",
+      subject: "Aménagement extérieur : plan du terrain",
+      request: "Je souhaite discuter d’un aménagement extérieur et de pavage.",
+      fields: [
+        "Plan du terrain ou plan de masse",
+        "Surfaces de revêtement (m²)",
+        "Type de revêtement (pavés, dalles, enrobé)",
+        "Accès des engins",
+        "Emplacement du terrain",
+      ],
+    },
+  },
 } as const satisfies Record<string, Record<Locale, ServiceCopy>>;
 
 /** Copy and prefilled templates for the "send drawings" block, if the page has one. */

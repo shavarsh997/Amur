@@ -7,6 +7,7 @@ import {
   getSocialLinks,
 } from "@/lib/company";
 import { getServiceBySlug } from "@/config/services.config";
+import { serviceTranslations } from "@/messages/services";
 import { getPublicServicePrice } from "@/config/pricing.config";
 import { getRenovationStartingPrice } from "@/lib/pricing";
 import { getSeoLandingPage } from "@/config/seo-landing-pages.config";
@@ -103,6 +104,18 @@ const organizationTopics = [
       en: "Facade and roofing work",
       de: "Fassaden- und Dacharbeiten",
       fr: "Travaux de façade et de toiture",
+    },
+  },
+  {
+    isOffered: (locale: Locale) =>
+      Boolean(getServiceBySlug(locale, "landscaping-and-paving")),
+    // Same wording as the service title, which seo:check compares with knowsAbout.
+    name: {
+      hy: serviceTranslations.landscapingAndPaving.hy.title,
+      ru: serviceTranslations.landscapingAndPaving.ru.title,
+      en: serviceTranslations.landscapingAndPaving.en.title,
+      de: serviceTranslations.landscapingAndPaving.de.title,
+      fr: serviceTranslations.landscapingAndPaving.fr.title,
     },
   },
   {

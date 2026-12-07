@@ -2121,4 +2121,464 @@ export const serviceTranslations = {
       ],
     }),
   },
+  landscapingAndPaving: {
+    ru: serviceContent({
+      seoTitle:
+        "Благоустройство территории в Армении: брусчатка, асфальт | SHINEX",
+      seoDescription:
+        "Благоустройство территории в Ереване и Армении: укладка брусчатки, асфальтирование дворов, парковок и дорог, бордюры, водоотвод. Выезд на объект бесплатный.",
+      faq: [
+        {
+          question: "Можно ли оценить работы только по площади двора?",
+          answer:
+            "Площадь нужна, но её недостаточно. На стоимость влияют тип покрытия, объём подготовки основания, протяжённость бордюров, водоотвод и доступ для техники. Эти данные уточняем по плану участка или на выезде.",
+        },
+        {
+          question: "Что выбрать: брусчатку или асфальт?",
+          answer:
+            "Выбор зависит от назначения территории, нагрузки от транспорта и ваших пожеланий. Тип покрытия согласуем до расчёта, потому что от него зависят состав основания и порядок работ.",
+        },
+        {
+          question: "Зачем нужна подготовка основания?",
+          answer:
+            "От основания зависит, как покрытие держит нагрузку и отводит воду. Выемка грунта, щебёночный слой и уплотнение входят в состав работ и учитываются в расчёте.",
+        },
+        {
+          question: "Что прислать для оценки?",
+          answer:
+            "План участка или генплан, площади покрытий в м², желаемый тип покрытия и сведения о доступе для техники. Их можно прислать в WhatsApp или на info@shinex.am. Выезд на объект бесплатный.",
+        },
+        {
+          question: "Как проходит оплата и какая даётся гарантия?",
+          answer:
+            "Цена фиксируется в договоре и меняется только при изменении объёма работ, письменно. Оплата по этапам, без аванса. На выполненные нами работы действует гарантия 12 месяцев.",
+        },
+      ],
+      title: "Благоустройство территории",
+      shortDescription:
+        "Укладка брусчатки, асфальтирование, бордюры и водоотвод для дворов, площадок и дорог.",
+      fullDescription:
+        "Выполняем благоустройство территории частных домов, жилых комплексов и коммерческих объектов: укладку брусчатки и тротуарной плитки, асфальтирование дворов, площадок, парковок и дорог, устройство тротуаров, бордюров и водоотвода. Каждое покрытие начинаем с подготовки основания: выемки грунта, щебёночного слоя и уплотнения.",
+      includedWorks: [
+        "Укладка брусчатки и тротуарной плитки",
+        "Асфальтирование дворов, площадок и парковок",
+        "Асфальтирование подъездных и внутренних дорог",
+        "Тротуары и дорожки",
+        "Установка бордюров",
+        "Подготовка основания: выемка грунта, щебень, уплотнение",
+        "Водоотвод с покрытий",
+      ],
+      suitableFor: [
+        "Владельцам частных домов, застройщикам и жилым комплексам, владельцам коммерческих объектов",
+      ],
+      customerTypes: [
+        "Частный дом: двор, дорожки, подъезд к дому",
+        "Застройщик или ЖК: внутренние дороги, тротуары, парковки",
+        "Коммерческий объект: площадки, парковки, подъездные пути",
+      ],
+      priceFactors: [
+        "Площади покрытий в м²",
+        "Тип покрытия: брусчатка, тротуарная плитка или асфальт",
+        "Объём подготовки основания: выемка грунта, щебень, уплотнение",
+        "Протяжённость бордюров и водоотвода",
+        "Рельеф и уклоны участка",
+        "Доступ для техники",
+      ],
+      estimateRequirements: [
+        "План участка или генплан",
+        "Площади покрытий в м²",
+        "Выбранный тип покрытия",
+        "Сведения о доступе для техники",
+        "Расположение объекта",
+      ],
+      workflow: [
+        {
+          title: "Выезд и замеры",
+          description:
+            "Бесплатно выезжаем на объект и по плану участка или генплану уточняем площади покрытий, уклоны и доступ для техники.",
+        },
+        {
+          title: "Подготовка основания и водоотвод",
+          description:
+            "Выполняем выемку грунта, отсыпаем и уплотняем щебёночное основание, устанавливаем бордюры и элементы водоотвода.",
+        },
+        {
+          title: "Устройство покрытия",
+          description:
+            "Укладываем брусчатку или тротуарную плитку либо асфальтируем согласованные площади с учётом предусмотренных уклонов.",
+        },
+        {
+          title: "Контроль и сдача",
+          description:
+            "Проверяем ровность покрытия и уклоны для отвода воды, затем сдаём выполненные работы.",
+        },
+      ],
+    }),
+    en: serviceContent({
+      seoTitle: "Landscaping and Paving in Armenia | SHINEX",
+      seoDescription:
+        "Landscaping and paving in Yerevan and Armenia: paving stones and slabs, asphalt for yards, car parks and roads, kerbs and drainage. Free site visit.",
+      faq: [
+        {
+          question: "Can the work be estimated from the yard area alone?",
+          answer:
+            "The area is needed, but it is not enough. The cost also depends on the surface type, the scope of base preparation, the length of kerbs, drainage and equipment access. We confirm these details from the site plan or during the site visit.",
+        },
+        {
+          question: "Should I choose paving stones or asphalt?",
+          answer:
+            "The choice depends on how the area will be used, the traffic load and your preferences. We agree the surface type before the estimate, because it determines the base build-up and the order of work.",
+        },
+        {
+          question: "Why does base preparation matter?",
+          answer:
+            "The base determines how the surface carries loads and sheds water. Excavation, a crushed-stone layer and compaction are part of the scope and are included in the estimate.",
+        },
+        {
+          question: "What should I send for an estimate?",
+          answer:
+            "A site plan or master plan, surface areas in m², the preferred surface type and details of equipment access. You can send them via WhatsApp or to info@shinex.am. The site visit is free of charge.",
+        },
+        {
+          question: "How do payment and the warranty work?",
+          answer:
+            "The price is fixed in the contract and changes only if the scope of work changes, in writing. Payment is made in stages, with no advance payment. The work we carry out has a 12-month warranty.",
+        },
+      ],
+      title: "Landscaping and paving",
+      shortDescription:
+        "Paving stones, asphalt, kerbs and drainage for yards, hardstandings and roads.",
+      fullDescription:
+        "We carry out external works for private houses, residential developments and commercial properties: laying paving stones and slabs, asphalting yards, hardstandings, car parks and roads, and building pavements, kerbs and drainage. Every surface starts with base preparation: excavation, a crushed-stone layer and compaction.",
+      includedWorks: [
+        "Laying paving stones and paving slabs",
+        "Asphalting yards, hardstandings and car parks",
+        "Asphalting access and internal roads",
+        "Pavements and paths",
+        "Kerb installation",
+        "Base preparation: excavation, crushed stone, compaction",
+        "Surface water drainage",
+      ],
+      suitableFor: [
+        "Private homeowners, developers and residential complexes, and owners of commercial properties",
+      ],
+      customerTypes: [
+        "Private house: yard, paths and driveway",
+        "Developer or residential complex: internal roads, pavements and car parks",
+        "Commercial property: hardstandings, car parks and access roads",
+      ],
+      priceFactors: [
+        "Surface areas in m²",
+        "Surface type: paving stones, paving slabs or asphalt",
+        "Scope of base preparation: excavation, crushed stone, compaction",
+        "Length of kerbs and drainage",
+        "Site levels and slopes",
+        "Equipment access",
+      ],
+      estimateRequirements: [
+        "Site plan or master plan",
+        "Surface areas in m²",
+        "Chosen surface type",
+        "Equipment access details",
+        "Property location",
+      ],
+      workflow: [
+        {
+          title: "Site visit and measurements",
+          description:
+            "We visit the site free of charge and use the site plan or master plan to confirm surface areas, slopes and equipment access.",
+        },
+        {
+          title: "Base preparation and drainage",
+          description:
+            "We excavate, lay and compact the crushed-stone base, and install kerbs and drainage elements.",
+        },
+        {
+          title: "Surface installation",
+          description:
+            "We lay paving stones or slabs, or asphalt the agreed areas, following the planned falls.",
+        },
+        {
+          title: "Inspection and handover",
+          description:
+            "We check the surface evenness and the falls for water run-off, then hand over the completed work.",
+        },
+      ],
+    }),
+    de: serviceContent({
+      seoTitle: "Außenanlagen und Pflasterarbeiten in Armenien | SHINEX",
+      seoDescription:
+        "Außenanlagen in Eriwan und Armenien: Pflaster und Gehwegplatten, Asphalt für Höfe, Parkplätze und Straßen, Bordsteine und Entwässerung. Kostenloser Vor-Ort-Termin.",
+      faq: [
+        {
+          question:
+            "Lassen sich die Arbeiten allein anhand der Hoffläche schätzen?",
+          answer:
+            "Die Fläche wird benötigt, reicht aber nicht aus. Die Kosten hängen auch von der Belagsart, dem Umfang des Unterbaus, der Länge der Bordsteine, der Entwässerung und der Zufahrt für Geräte ab. Diese Angaben klären wir anhand des Lageplans oder beim Termin vor Ort.",
+        },
+        {
+          question: "Pflaster oder Asphalt – was ist die richtige Wahl?",
+          answer:
+            "Das hängt von der Nutzung der Fläche, der Verkehrsbelastung und Ihren Wünschen ab. Die Belagsart legen wir vor der Kostenschätzung fest, weil sie den Aufbau des Unterbaus und die Arbeitsfolge bestimmt.",
+        },
+        {
+          question: "Warum ist der Unterbau so wichtig?",
+          answer:
+            "Vom Unterbau hängt ab, wie der Belag Lasten aufnimmt und Wasser ableitet. Aushub, Schottertragschicht und Verdichtung gehören zum Leistungsumfang und sind in der Kostenschätzung enthalten.",
+        },
+        {
+          question: "Was sollte ich für eine Kostenschätzung senden?",
+          answer:
+            "Einen Lageplan oder Gesamtplan, die Belagsflächen in m², die gewünschte Belagsart und Angaben zur Zufahrt für Geräte. Sie können alles per WhatsApp oder an info@shinex.am senden. Der Termin vor Ort ist kostenlos.",
+        },
+        {
+          question: "Wie sind Zahlung und Garantie geregelt?",
+          answer:
+            "Der Preis wird im Vertrag festgeschrieben und ändert sich nur, wenn sich der Leistungsumfang ändert, und dies schriftlich. Die Zahlung erfolgt in Etappen, ohne Vorauszahlung. Auf die von uns ausgeführten Arbeiten gilt eine Garantie von 12 Monaten.",
+        },
+      ],
+      title: "Außenanlagen und Pflasterarbeiten",
+      shortDescription:
+        "Pflaster, Asphalt, Bordsteine und Entwässerung für Höfe, Plätze und Straßen.",
+      fullDescription:
+        "Wir gestalten Außenflächen für Privathäuser, Wohnanlagen und Gewerbeobjekte: Verlegung von Pflastersteinen und Gehwegplatten, Asphaltierung von Höfen, Plätzen, Parkplätzen und Straßen sowie Gehwege, Bordsteine und Entwässerung. Jede Fläche beginnt mit dem Unterbau: Aushub, Schottertragschicht und Verdichtung.",
+      includedWorks: [
+        "Verlegung von Pflastersteinen und Gehwegplatten",
+        "Asphaltierung von Höfen, Plätzen und Parkplätzen",
+        "Asphaltierung von Zufahrten und internen Straßen",
+        "Gehwege und Wege",
+        "Setzen von Bordsteinen",
+        "Unterbau: Aushub, Schotter, Verdichtung",
+        "Oberflächenentwässerung",
+      ],
+      suitableFor: [
+        "Eigentümer von Privathäusern, Bauträger und Wohnanlagen sowie Eigentümer von Gewerbeobjekten",
+      ],
+      customerTypes: [
+        "Privathaus: Hof, Wege und Zufahrt",
+        "Bauträger oder Wohnanlage: interne Straßen, Gehwege und Parkplätze",
+        "Gewerbeobjekt: Plätze, Parkplätze und Zufahrtswege",
+      ],
+      priceFactors: [
+        "Belagsflächen in m²",
+        "Belagsart: Pflaster, Gehwegplatten oder Asphalt",
+        "Umfang des Unterbaus: Aushub, Schotter, Verdichtung",
+        "Länge von Bordsteinen und Entwässerung",
+        "Geländeform und Gefälle",
+        "Zufahrt für Geräte",
+      ],
+      estimateRequirements: [
+        "Lageplan oder Gesamtplan",
+        "Belagsflächen in m²",
+        "Gewählte Belagsart",
+        "Angaben zur Zufahrt für Geräte",
+        "Standort des Objekts",
+      ],
+      workflow: [
+        {
+          title: "Termin vor Ort und Aufmaß",
+          description:
+            "Wir kommen kostenlos vor Ort und klären anhand des Lageplans oder Gesamtplans Belagsflächen, Gefälle und die Zufahrt für Geräte.",
+        },
+        {
+          title: "Unterbau und Entwässerung",
+          description:
+            "Wir heben den Boden aus, bauen die Schottertragschicht ein, verdichten sie und setzen Bordsteine und Entwässerungselemente.",
+        },
+        {
+          title: "Herstellung des Belags",
+          description:
+            "Wir verlegen Pflaster oder Gehwegplatten oder asphaltieren die vereinbarten Flächen unter Einhaltung des geplanten Gefälles.",
+        },
+        {
+          title: "Prüfung und Übergabe",
+          description:
+            "Wir prüfen die Ebenheit des Belags und das Gefälle für den Wasserabfluss und übergeben anschließend die ausgeführten Arbeiten.",
+        },
+      ],
+    }),
+    fr: serviceContent({
+      seoTitle: "Aménagement extérieur et pavage en Arménie | SHINEX",
+      seoDescription:
+        "Aménagement extérieur à Erevan et en Arménie : pavés et dalles, enrobé pour cours, parkings et voiries, bordures et évacuation des eaux. Visite gratuite.",
+      faq: [
+        {
+          question:
+            "Peut-on estimer les travaux à partir de la seule surface de la cour ?",
+          answer:
+            "La surface est nécessaire, mais elle ne suffit pas. Le coût dépend aussi du type de revêtement, de la préparation du support, de la longueur des bordures, de l’évacuation des eaux et de l’accès des engins. Nous précisons ces données à partir du plan du terrain ou lors de la visite.",
+        },
+        {
+          question: "Faut-il choisir des pavés ou de l’enrobé ?",
+          answer:
+            "Le choix dépend de l’usage de la zone, de la circulation prévue et de vos souhaits. Nous fixons le type de revêtement avant le devis, car il détermine la structure du support et l’ordre des travaux.",
+        },
+        {
+          question: "Pourquoi la préparation du support est-elle importante ?",
+          answer:
+            "Le support détermine la manière dont le revêtement supporte les charges et évacue l’eau. Le décaissement, la couche de grave et le compactage font partie des travaux et sont inclus dans le devis.",
+        },
+        {
+          question: "Que faut-il envoyer pour un devis ?",
+          answer:
+            "Un plan du terrain ou un plan de masse, les surfaces de revêtement en m², le type de revêtement souhaité et les informations sur l’accès des engins. Vous pouvez les envoyer par WhatsApp ou à info@shinex.am. La visite sur place est gratuite.",
+        },
+        {
+          question: "Comment se déroulent le paiement et la garantie ?",
+          answer:
+            "Le prix est fixé dans le contrat et ne change que si le volume des travaux change, par écrit. Le paiement se fait par étapes, sans acompte. Les travaux que nous réalisons sont garantis 12 mois.",
+        },
+      ],
+      title: "Aménagement extérieur et pavage",
+      shortDescription:
+        "Pavés, enrobé, bordures et évacuation des eaux pour cours, plateformes et voiries.",
+      fullDescription:
+        "Nous réalisons l’aménagement extérieur de maisons individuelles, de résidences et de bâtiments commerciaux : pose de pavés et de dalles, enrobé pour cours, plateformes, parkings et voiries, trottoirs, bordures et évacuation des eaux. Chaque revêtement commence par la préparation du support : décaissement, couche de grave et compactage.",
+      includedWorks: [
+        "Pose de pavés et de dalles",
+        "Enrobé pour cours, plateformes et parkings",
+        "Enrobé pour voies d’accès et voiries internes",
+        "Trottoirs et allées",
+        "Pose de bordures",
+        "Préparation du support : décaissement, grave, compactage",
+        "Évacuation des eaux de surface",
+      ],
+      suitableFor: [
+        "Propriétaires de maisons individuelles, promoteurs et résidences, propriétaires de bâtiments commerciaux",
+      ],
+      customerTypes: [
+        "Maison individuelle : cour, allées et accès",
+        "Promoteur ou résidence : voiries internes, trottoirs et parkings",
+        "Bâtiment commercial : plateformes, parkings et voies d’accès",
+      ],
+      priceFactors: [
+        "Surfaces de revêtement en m²",
+        "Type de revêtement : pavés, dalles ou enrobé",
+        "Volume de préparation du support : décaissement, grave, compactage",
+        "Longueur des bordures et de l’évacuation des eaux",
+        "Relief et pentes du terrain",
+        "Accès des engins",
+      ],
+      estimateRequirements: [
+        "Plan du terrain ou plan de masse",
+        "Surfaces de revêtement en m²",
+        "Type de revêtement choisi",
+        "Informations sur l’accès des engins",
+        "Emplacement du terrain",
+      ],
+      workflow: [
+        {
+          title: "Visite et métré",
+          description:
+            "Nous nous rendons gratuitement sur place et, à partir du plan du terrain ou du plan de masse, précisons les surfaces, les pentes et l’accès des engins.",
+        },
+        {
+          title: "Support et évacuation des eaux",
+          description:
+            "Nous réalisons le décaissement, mettons en place et compactons la couche de grave, puis posons les bordures et les éléments d’évacuation des eaux.",
+        },
+        {
+          title: "Mise en œuvre du revêtement",
+          description:
+            "Nous posons les pavés ou les dalles, ou appliquons l’enrobé sur les surfaces convenues en respectant les pentes prévues.",
+        },
+        {
+          title: "Contrôle et réception",
+          description:
+            "Nous vérifions la planéité du revêtement et les pentes d’écoulement de l’eau, puis remettons les travaux réalisés.",
+        },
+      ],
+    }),
+    hy: serviceContent({
+      seoTitle: "Տարածքի բարեկարգում՝ սալիկապատում, ասֆալտապատում | SHINEX",
+      seoDescription:
+        "Տարածքի բարեկարգում Երևանում և Հայաստանում՝ սալիկապատում, բակերի, ավտոկայանատեղիների և ճանապարհների ասֆալտապատում, եզրաքարեր, ջրահեռացում։ Օբյեկտ այցելությունն անվճար է։",
+      faq: [
+        {
+          question: "Կարելի՞ է բակի բարեկարգումը գնահատել միայն մակերեսով։",
+          answer:
+            "Մակերեսն անհրաժեշտ է, բայց բավարար չէ։ Արժեքի վրա ազդում են ծածկույթի տեսակը, հիմքի նախապատրաստման ծավալը, եզրաքարերի երկարությունը, ջրահեռացումը և տեխնիկայի մուտքը։ Այս տվյալները ճշտում ենք հողամասի հատակագծով կամ տեղում այցի ժամանակ։",
+        },
+        {
+          question: "Ի՞նչ ընտրել՝ սալահատակ, թե ասֆալտ։",
+          answer:
+            "Ընտրությունը կախված է տարածքի նշանակությունից, տրանսպորտի բեռնվածությունից և ձեր ցանկություններից։ Ծածկույթի տեսակը համաձայնեցնում ենք մինչև հաշվարկը, քանի որ դրանից են կախված հիմքի կազմն ու աշխատանքների հերթականությունը։",
+        },
+        {
+          question: "Ինչու՞ է կարևոր հիմքի նախապատրաստումը։",
+          answer:
+            "Հիմքից է կախված, թե ինչպես է ծածկույթը կրում բեռնվածությունը և հեռացնում ջուրը։ Հողահանումը, խճի շերտը և խտացումը մտնում են աշխատանքների կազմի մեջ և հաշվի են առնվում հաշվարկում։",
+        },
+        {
+          question: "Ի՞նչ ուղարկել գնահատման համար։",
+          answer:
+            "Հողամասի հատակագիծը կամ գլխավոր հատակագիծը, ծածկույթների մակերեսները՝ մ²-ով, ցանկալի ծածկույթի տեսակը և տեխնիկայի մուտքի մասին տեղեկությունը։ Դրանք կարող եք ուղարկել WhatsApp-ով կամ info@shinex.am հասցեին։ Օբյեկտ այցելությունն անվճար է։",
+        },
+        {
+          question: "Ինչպիսի՞ն են վճարման և երաշխիքի պայմանները։",
+          answer:
+            "Գինն ամրագրվում է պայմանագրում և փոխվում է միայն աշխատանքների ծավալի փոփոխության դեպքում՝ գրավոր։ Վճարումը կատարվում է ըստ փուլերի՝ առանց կանխավճարի։ Մեր կատարած աշխատանքների համար գործում է 12 ամսվա երաշխիք։",
+        },
+      ],
+      title: "Տարածքի բարեկարգում",
+      shortDescription:
+        "Սալիկապատում, ասֆալտապատում, եզրաքարեր և ջրահեռացում՝ բակերի, հրապարակների և ճանապարհների համար։",
+      fullDescription:
+        "Իրականացնում ենք առանձնատների, բնակելի համալիրների և առևտրային օբյեկտների տարածքի և բակի բարեկարգում՝ սալահատակի տեղադրում սալաքարով և մայթի սալիկներով, բակերի, հրապարակների, ավտոկայանատեղիների և ճանապարհների ասֆալտապատում, մայթերի, եզրաքարերի և ջրահեռացման կառուցում։ Յուրաքանչյուր ծածկույթ սկսում ենք հիմքի նախապատրաստումից՝ հողահանում, խճի շերտ և խտացում։",
+      includedWorks: [
+        "Սալիկապատում սալաքարով և մայթի սալիկներով",
+        "Բակերի, հրապարակների և ավտոկայանատեղիների ասֆալտապատում",
+        "Մուտքի և ներքին ճանապարհների ասֆալտապատում",
+        "Մայթեր և արահետներ",
+        "Եզրաքարերի տեղադրում",
+        "Հիմքի նախապատրաստում՝ հողահանում, խիճ, խտացում",
+        "Ջրահեռացում ծածկույթներից",
+      ],
+      suitableFor: [
+        "Առանձնատների սեփականատերերին, կառուցապատողներին և բնակելի համալիրներին, առևտրային օբյեկտների սեփականատերերին",
+      ],
+      customerTypes: [
+        "Առանձնատուն՝ բակ, արահետներ, մուտք դեպի տուն",
+        "Կառուցապատող կամ բնակելի համալիր՝ ներքին ճանապարհներ, մայթեր, ավտոկայանատեղիներ",
+        "Առևտրային օբյեկտ՝ հրապարակներ, ավտոկայանատեղիներ, մուտքի ճանապարհներ",
+      ],
+      priceFactors: [
+        "Ծածկույթների մակերեսները՝ մ²-ով",
+        "Ծածկույթի տեսակը՝ սալաքար, մայթի սալիկ կամ ասֆալտ",
+        "Հիմքի նախապատրաստման ծավալը՝ հողահանում, խիճ, խտացում",
+        "Եզրաքարերի և ջրահեռացման երկարությունը",
+        "Տարածքի ռելիեֆն ու թեքությունները",
+        "Տեխնիկայի մուտքը",
+      ],
+      estimateRequirements: [
+        "Հողամասի հատակագիծ կամ գլխավոր հատակագիծ",
+        "Ծածկույթների մակերեսները՝ մ²-ով",
+        "Ընտրված ծածկույթի տեսակը",
+        "Տեղեկություններ տեխնիկայի մուտքի մասին",
+        "Օբյեկտի գտնվելու վայրը",
+      ],
+      workflow: [
+        {
+          title: "Այց և չափագրում",
+          description:
+            "Անվճար այցելում ենք օբյեկտ և հողամասի հատակագծով կամ գլխավոր հատակագծով ճշտում ծածկույթների մակերեսները, թեքություններն ու տեխնիկայի մուտքը։",
+        },
+        {
+          title: "Հիմքի նախապատրաստում և ջրահեռացում",
+          description:
+            "Կատարում ենք հողահանում, լցնում և խտացնում խճի հիմքը, տեղադրում եզրաքարերն ու ջրահեռացման տարրերը։",
+        },
+        {
+          title: "Ծածկույթի տեղադրում",
+          description:
+            "Սալիկապատում ենք սալաքարով կամ մայթի սալիկներով կամ ասֆալտապատում համաձայնեցված մակերեսները՝ պահպանելով նախատեսված թեքությունները։",
+        },
+        {
+          title: "Վերահսկում և հանձնում",
+          description:
+            "Ստուգում ենք ծածկույթի հարթությունն ու ջրի հոսքի թեքությունները, ապա հանձնում կատարված աշխատանքները։",
+        },
+      ],
+    }),
+  },
 } satisfies Record<string, Record<Locale, ServiceContent>>;

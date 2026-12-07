@@ -18,6 +18,7 @@ export const publicPagePaths = [
   "services/design",
   "services/monolithic-work",
   "services/facade-and-roofing",
+  "services/landscaping-and-paving",
   "services/apartment-renovation-yerevan",
   "services/new-build-renovation",
   "services/turnkey-renovation",

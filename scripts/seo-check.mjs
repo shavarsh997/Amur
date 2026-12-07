@@ -842,6 +842,7 @@ for (const locale of locales) {
   for (const slug of [
     "commercial-construction",
     "facade-and-roofing",
+    "landscaping-and-paving",
     "design",
   ]) {
     const service = getActiveServices(locale).find(

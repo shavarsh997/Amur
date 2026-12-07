@@ -16,6 +16,7 @@ export type ServiceIcon =
   | "paint-roller"
   | "pen-tool"
   | "panels-top-left"
+  | "route"
   | "ruler";
 
 export interface CompanyConfiguration {

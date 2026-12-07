@@ -195,6 +195,7 @@ const rows = [...urls].sort().map((url) => {
     "services/design": "Архитектурное проектирование",
     "services/monolithic-work": "Монолитные работы",
     "services/facade-and-roofing": "Фасад и кровля",
+    "services/landscaping-and-paving": "Благоустройство территории",
   };
   return {
     url,

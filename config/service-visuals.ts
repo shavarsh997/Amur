@@ -9,6 +9,7 @@ export function getServiceVisual(slug: string): ServiceVisual {
       "electrical-work-yerevan",
       "plumbing-work-yerevan",
       "facade-and-roofing",
+      "landscaping-and-paving",
     ].includes(slug)
   )
     return "engineering";

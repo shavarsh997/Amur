@@ -26,7 +26,7 @@ function generated(
 }
 
 /** Presentation assets only: metadata, schemas and established URLs stay independent.
- * Each of the 16 services owns two different photographs. Generated scenes are
+ * Each of the 17 services owns two different photographs. Generated scenes are
  * illustrative and must never be used as evidence of a completed SHINEX project.
  */
 export const serviceMedia: Record<
@@ -157,6 +157,24 @@ export const serviceMedia: Record<
       "Տանիքի հանգույց, ջրահեռացում և քարե ճակատ",
       "Dachanschluss, Regenrinne und Steinfassade",
       "Raccord de toiture, gouttière et façade en pierre"
+    ),
+  },
+  "landscaping-and-paving": {
+    hero: generated(
+      "landscaping-and-paving-hero",
+      "Двор частного дома, вымощенный брусчаткой",
+      "Paved courtyard of a private house",
+      "Սալահատակով պատված առանձնատան բակ",
+      "Mit Pflastersteinen gepflasterter Hof eines Privathauses",
+      "Cour pavée d’une maison individuelle"
+    ),
+    details: generated(
+      "landscaping-and-paving-details",
+      "Укладка брусчатки и бордюра",
+      "Laying paving stones and a kerb",
+      "Սալահատակի և եզրաքարի տեղադրում",
+      "Verlegen von Pflastersteinen und Bordsteinen",
+      "Pose de pavés et de bordures"
     ),
   },
   "apartment-renovation-yerevan": {
