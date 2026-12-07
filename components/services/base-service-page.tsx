@@ -113,7 +113,9 @@ export function BaseServicePage({
             >
               {dictionary.constructionCalculator.result.calculate}
             </ButtonLink>
-          ) : service.slug === "monolithic-work" && drawings ? (
+          ) : ["monolithic-work", "landscaping-and-paving"].includes(
+              service.slug
+            ) && drawings ? (
             <ButtonLink href="#send-drawings" variant="secondary">
               {drawings.title}
             </ButtonLink>

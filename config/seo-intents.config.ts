@@ -541,6 +541,29 @@ export const seoIntentMap = {
       fr: ["rénovation de toiture Erevan"],
     },
   },
+  "landscaping-and-paving": {
+    paths: {
+      hy: "services/landscaping-and-paving",
+      ru: "services/landscaping-and-paving",
+      en: "services/landscaping-and-paving",
+      de: "services/landscaping-and-paving",
+      fr: "services/landscaping-and-paving",
+    },
+    primary: {
+      hy: "բակի բարեկարգում և սալահատակ Հայաստանում",
+      ru: "благоустройство и укладка брусчатки в Армении",
+      en: "landscaping and paving in Armenia",
+      de: "Außenanlagen und Pflasterarbeiten in Armenien",
+      fr: "aménagement extérieur et pavage en Arménie",
+    },
+    secondary: {
+      hy: ["սալահատակի տեղադրում Երևանում", "բակի բարեկարգում"],
+      ru: ["укладка брусчатки Ереван", "благоустройство двора частного дома"],
+      en: ["paving stone installation Yerevan"],
+      de: ["Pflasterverlegung Eriwan"],
+      fr: ["pose de pavés Erevan"],
+    },
+  },
   "design-calculation": {
     paths: {
       hy: "calculator",

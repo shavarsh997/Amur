@@ -426,6 +426,58 @@ export const servicePlanningTranslations = {
       ],
     },
   },
+  "landscaping-and-paving": {
+    ru: {
+      title: "Подготовка к благоустройству территории",
+      description:
+        "Одинаковая площадь двора или парковки может требовать разного объёма работ.",
+      items: [
+        "Передайте план участка или генплан с площадями покрытий в м²: по нему определяется состав работ.",
+        "Определитесь с типом покрытия — брусчатка, тротуарная плитка или асфальт: от него зависят основание и порядок работ.",
+        "Уточните уклоны, отвод воды и доступ для техники, чтобы обсуждать работы с учётом условий участка.",
+      ],
+    },
+    en: {
+      title: "Preparing for landscaping and paving",
+      description:
+        "Yards or car parks of the same size can need a different scope of work.",
+      items: [
+        "Provide a site plan or master plan with surface areas in m² to establish the scope of work.",
+        "Decide on the surface type — paving stones, paving slabs or asphalt — as it determines the base and the order of work.",
+        "Clarify slopes, water run-off and equipment access so the discussion reflects site conditions.",
+      ],
+    },
+    hy: {
+      title: "Տարածքի բարեկարգման նախապատրաստում",
+      description:
+        "Նույն մակերեսով բակը կամ ավտոկայանատեղին կարող է տարբեր ծավալի աշխատանք պահանջել։",
+      items: [
+        "Տրամադրեք հողամասի հատակագիծը կամ գլխավոր հատակագիծը՝ ծածկույթների մակերեսներով (մ²)․ դրանով է որոշվում աշխատանքների կազմը։",
+        "Որոշեք ծածկույթի տեսակը՝ սալաքար, մայթի սալիկ կամ ասֆալտ․ դրանից են կախված հիմքն ու աշխատանքների հերթականությունը։",
+        "Հստակեցրեք թեքությունները, ջրահեռացումն ու տեխնիկայի մուտքը՝ հողամասի պայմանները հաշվի առնելու համար։",
+      ],
+    },
+    de: {
+      title: "Außenanlagen und Pflasterarbeiten vorbereiten",
+      description:
+        "Gleich große Höfe oder Parkplätze können einen unterschiedlichen Arbeitsumfang erfordern.",
+      items: [
+        "Stellen Sie einen Lageplan oder Gesamtplan mit den Belagsflächen in m² bereit, aus dem der Leistungsumfang hervorgeht.",
+        "Legen Sie die Belagsart fest – Pflaster, Gehwegplatten oder Asphalt –, denn sie bestimmt Unterbau und Arbeitsfolge.",
+        "Klären Sie Gefälle, Wasserableitung und die Zufahrt für Geräte unter den örtlichen Bedingungen.",
+      ],
+    },
+    fr: {
+      title: "Préparer l’aménagement extérieur et le pavage",
+      description:
+        "Des cours ou des parkings de même surface peuvent demander un volume de travaux différent.",
+      items: [
+        "Transmettez un plan du terrain ou un plan de masse avec les surfaces de revêtement en m² pour préciser le périmètre des travaux.",
+        "Choisissez le type de revêtement — pavés, dalles ou enrobé —, car il détermine le support et l’ordre des travaux.",
+        "Précisez les pentes, l’écoulement des eaux et l’accès des engins pour tenir compte des conditions du terrain.",
+      ],
+    },
+  },
   "new-build-renovation": {
     ru: {
       title: "Что подготовить после передачи квартиры",

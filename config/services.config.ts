@@ -101,6 +101,19 @@ export const servicesConfig = [
     ctaKind: undefined,
     translations: serviceTranslations.facadeAndRoofing,
   },
+  {
+    id: "landscaping-and-paving",
+    slug: "landscaping-and-paving",
+    order: 8,
+    category: "additional",
+    isActive: true,
+    icon: "route",
+    image: "/images/services/landscaping-and-paving-hero.webp",
+    calculatorCategory: "separate-works",
+    calculatorScenario: undefined,
+    ctaKind: undefined,
+    translations: serviceTranslations.landscapingAndPaving,
+  },
 ] as const satisfies readonly ServiceConfig[];
 
 export type ServiceSlug = (typeof servicesConfig)[number]["slug"];
