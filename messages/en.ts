@@ -8,7 +8,7 @@ const dictionary = {
     description:
       "SHINEX builds homes, renovates residential and commercial properties, and designs interiors in Yerevan and across Armenia. Discuss your project with us.",
     manifestDescription:
-      "Construction company in Armenia: private house construction, apartment and commercial space renovation, interior design.",
+      "Construction company in Armenia: private house construction and monolithic concrete work, apartment and commercial space renovation, interior design.",
   },
   nav: {
     home: "Home",
@@ -60,6 +60,7 @@ const dictionary = {
       faq: "Frequently asked questions",
       requestEstimate: "Get an initial estimate",
       relatedProjects: "Related projects",
+      guideTitle: "Service in detail",
     },
   },
   projects: {
@@ -827,6 +828,8 @@ const dictionary = {
     title: "About our renovation and construction company in Armenia",
     intro:
       "SHINEX is a construction company in Armenia: we build private houses, renovate apartments and commercial premises, and design interiors. The company is young, but our team has worked in construction and renovation for more than 10 years. That is why we take on the risk: no advance payment, a price fixed in the contract and a 12-month warranty.",
+    metaDescription:
+      "SHINEX is a construction company in Armenia: private houses, monolithic work, renovation. 10+ years of team experience, no advance payment, 12-month warranty.",
     storyTitle: "How the work is organized",
     story: [
       "We work on private houses, apartments and commercial properties — from foundations and monolithic concrete work to facades, building services and final finishes. For apartment renovations we only take on complete projects: one team from demolition to handover.",
@@ -916,6 +919,8 @@ const dictionary = {
     address: "Address",
     hours: "Working hours",
     noVisitors: "We do not receive customers at this address.",
+    googleMaps: "SHINEX on Google Maps",
+    mapLabel: "Google Maps",
     messengers: "Messengers",
     whatsapp: "WhatsApp",
     whatsappMessage:

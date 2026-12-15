@@ -8,7 +8,7 @@ const dictionary = {
     description:
       "SHINEX baut Häuser, renoviert Wohn- und Gewerbeimmobilien und gestaltet Innenräume in Eriwan und ganz Armenien. Besprechen Sie Ihr Projekt mit uns.",
     manifestDescription:
-      "Bauunternehmen in Armenien: Bau von Einfamilienhäusern, Renovierung von Wohnungen und Gewerberäumen, Innenraumgestaltung.",
+      "Bauunternehmen in Armenien: Bau von Einfamilienhäusern und Monolithbau, Renovierung von Wohnungen und Gewerberäumen, Innenraumgestaltung.",
   },
   nav: {
     home: "Startseite",
@@ -60,6 +60,7 @@ const dictionary = {
       faq: "Häufig gestellte Fragen",
       requestEstimate: "Erste Kostenschätzung anfragen",
       relatedProjects: "Ähnliche Projekte",
+      guideTitle: "Leistung im Detail",
     },
   },
   projects: {
@@ -842,6 +843,8 @@ const dictionary = {
     title: "Über uns: Renovierung und Bau in Armenien",
     intro:
       "SHINEX ist ein Bauunternehmen in Armenien: Wir bauen Einfamilienhäuser, renovieren Wohnungen und Gewerberäume und entwickeln Innenraumgestaltungen. Das Unternehmen ist jung, aber unser Team arbeitet seit mehr als 10 Jahren im Bau und in der Renovierung. Deshalb tragen wir das Risiko: keine Vorauszahlung, ein im Vertrag festgeschriebener Preis und 12 Monate Garantie.",
+    metaDescription:
+      "SHINEX ist ein Bauunternehmen in Armenien: Einfamilienhäuser, Monolithbau, Renovierung. Über 10 Jahre Teamerfahrung, keine Vorauszahlung, 12 Monate Garantie.",
     storyTitle: "So organisieren wir die Arbeiten",
     story: [
       "Wir arbeiten an Einfamilienhäusern, Wohnungen und Gewerbeobjekten – vom Fundament und Monolithbau bis zu Fassaden, Haustechnik und Endausbau. Bei Wohnungsrenovierungen übernehmen wir nur Komplettprojekte: ein Team vom Rückbau bis zur Übergabe.",
@@ -931,6 +934,8 @@ const dictionary = {
     address: "Adresse",
     hours: "Öffnungszeiten",
     noVisitors: "An dieser Adresse empfangen wir keine Kunden.",
+    googleMaps: "SHINEX auf Google Maps",
+    mapLabel: "Google Maps",
     messengers: "Messenger",
     whatsapp: "WhatsApp",
     whatsappMessage:

@@ -10,7 +10,6 @@ import { RenovationIncluded } from "@/components/sections/renovation-included";
 import { SpecializedServices } from "@/components/sections/specialized-services";
 import { ServicesSection } from "@/components/sections/services-section";
 import { WhyUs } from "@/components/sections/why-us";
-import { homeContent } from "@/config/home-content.config";
 import { WorkProcess } from "@/components/sections/work-process";
 import { getDictionary, isLocale } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/metadata";
@@ -26,8 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     locale,
     title: dictionary.metadata.title,
     description: dictionary.metadata.description,
-    image: homeContent[locale].heroVisual.image,
-    imageAlt: homeContent[locale].heroVisual.alt,
+    // No image: the brand card from app/share-image is the home og:image.
   });
 }
 

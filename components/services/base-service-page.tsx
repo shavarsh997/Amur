@@ -18,6 +18,7 @@ import { ServiceDrawingsRequest } from "./service-drawings-request";
 import { ServicePlanning } from "./service-planning";
 import {
   ServicePage,
+  ServiceArticleSections,
   ServiceHero,
   ServiceSection,
   ServiceScope,
@@ -178,6 +179,15 @@ export function BaseServicePage({
         <ServiceProcess steps={content.workflow} />
         <ServiceProcessGallery images={media.process} />
       </ServiceSection>
+      {content.guideSections?.length ? (
+        <ServiceSection
+          id="service-guide"
+          eyebrow={dictionary.services.eyebrow}
+          title={copy.guideTitle}
+        >
+          <ServiceArticleSections embedded sections={content.guideSections} />
+        </ServiceSection>
+      ) : null}
       <ServiceQuality dictionary={dictionary} />
       {content.priceFactors.length || content.estimateRequirements?.length ? (
         <ServicePricing

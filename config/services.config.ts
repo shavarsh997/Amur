@@ -30,6 +30,7 @@ export const servicesConfig = [
     calculatorScenario: undefined,
     ctaKind: undefined,
     translations: serviceTranslations.houseConstruction,
+    contentUpdatedAt: "2026-12-15",
   },
   {
     id: "interior-design",
@@ -86,6 +87,7 @@ export const servicesConfig = [
     calculatorScenario: undefined,
     ctaKind: undefined,
     translations: serviceTranslations.monolithicWork,
+    contentUpdatedAt: "2026-12-15",
   },
   {
     id: "facade-and-roofing",

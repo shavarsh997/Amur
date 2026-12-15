@@ -9,6 +9,7 @@ import {
 import { companyConfig } from "@/config/company.config";
 import { imageDisclosure } from "@/config/image-disclosure.config";
 import {
+  getGoogleBusinessProfileHref,
   getGoogleMapsHref,
   getMailHref,
   getPhoneHref,
@@ -32,7 +33,9 @@ export function Footer({ locale, dictionary }: FooterProps) {
   const whatsappAvailable = hasWhatsApp();
   const mailHref = getMailHref();
   const address = companyConfig.contact.address?.[locale];
-  const mapHref = getGoogleMapsHref();
+  const businessProfileHref = getGoogleBusinessProfileHref();
+  // The address opens the company's Google Business Profile when it is set.
+  const mapHref = businessProfileHref ?? getGoogleMapsHref();
   const navigation = navigationConfig.map((item) => ({
     href: item.path ? `${prefix}/${item.path}` : prefix,
     label: dictionary.nav[item.key],
@@ -177,6 +180,16 @@ export function Footer({ locale, dictionary }: FooterProps) {
                   {name}
                 </a>
               ))}
+              {businessProfileHref ? (
+                <a
+                  className="block hover:text-[var(--brand-copper)]"
+                  href={businessProfileHref}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  {dictionary.contacts.googleMaps}
+                </a>
+              ) : null}
               <ContactTrigger
                 className="mt-2"
                 label={dictionary.nav.contacts}

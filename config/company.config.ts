@@ -46,9 +46,13 @@ export const companyConfig = {
         addressLocality: "Erevan",
       },
     },
+    // Same postal code as in the Google Business Profile.
+    postalCode: "0033",
     city: "Yerevan",
     countryCode: "AM",
     geo: { latitude: 40.200501, longitude: 44.498802 },
+    googleBusinessProfile:
+      "https://www.google.com/maps?cid=2974575560900239435",
     acceptsVisitors: false,
     workingHours: {
       dayOfWeek: [
