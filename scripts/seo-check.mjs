@@ -412,8 +412,9 @@ for (const locale of locales) {
     locale,
     "about",
     dictionary.about.title,
-    dictionary.about.intro,
-    dictionary.about.title
+    dictionary.about.metaDescription,
+    dictionary.about.title,
+    [dictionary.about.intro]
   );
   for (const { slug, content } of getActiveServices(locale)) {
     expectPage(

@@ -11,6 +11,7 @@ import {
   seoLandingPages,
 } from "@/config/seo-landing-pages.config";
 import { getServiceImageAlt } from "@/config/service-images.config";
+import { getServiceMedia } from "@/config/service-media.config";
 import { getDictionary, isLocale } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/metadata";
 import {
@@ -48,14 +49,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   if (!service) notFound();
+  // og:image matches the visible page hero, not the Unsplash card image.
+  const hero = getServiceMedia(service.slug, locale).hero;
 
   return buildMetadata({
     locale,
     path: `services/${service.slug}`,
     title: service.content.seoTitle,
     description: service.content.seoDescription,
-    image: service.image,
-    imageAlt: getServiceImageAlt(service.image, locale),
+    image: hero.src,
+    imageAlt: hero.alt,
   });
 }
 

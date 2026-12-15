@@ -1,6 +1,7 @@
 import { companyConfig } from "@/config/company.config";
 import {
   getAbsoluteUrl,
+  getGoogleBusinessProfileHref,
   getGoogleMapsHref,
   getMailHref,
   getPhoneHref,
@@ -38,19 +39,9 @@ const organizationDictionaries: Record<Locale, Dictionary> = {
 };
 
 /** Short topic names for services the site already offers; each is kept only
- * while its page is live, so structured data cannot outlive the offer. */
+ * while its page is live, so structured data cannot outlive the offer.
+ * Construction (houses, monolithic work) comes first; renovation follows. */
 const organizationTopics = [
-  {
-    isOffered: (locale: Locale) =>
-      Boolean(getSeoLandingPage(locale, "apartment-renovation-yerevan")),
-    name: {
-      hy: "Բնակարանների վերանորոգում",
-      ru: "Ремонт квартир",
-      en: "Apartment renovation",
-      de: "Wohnungsrenovierung",
-      fr: "Rénovation d’appartements",
-    },
-  },
   {
     isOffered: (locale: Locale) =>
       Boolean(getServiceBySlug(locale, "house-construction")),
@@ -71,6 +62,17 @@ const organizationTopics = [
       en: "Reinforced concrete construction",
       de: "Stahlbetonbau",
       fr: "Construction en béton armé",
+    },
+  },
+  {
+    isOffered: (locale: Locale) =>
+      Boolean(getSeoLandingPage(locale, "apartment-renovation-yerevan")),
+    name: {
+      hy: "Բնակարանների վերանորոգում",
+      ru: "Ремонт квартир",
+      en: "Apartment renovation",
+      de: "Wohnungsrenovierung",
+      fr: "Rénovation d’appartements",
     },
   },
   {
@@ -144,6 +146,11 @@ export function getOrganizationJsonLd(
   const address = companyConfig.contact.address?.[locale];
   const geo = companyConfig.contact.geo;
   const workingHours = companyConfig.contact.workingHours;
+  const businessProfile = getGoogleBusinessProfileHref();
+  const sameAs = [
+    ...getSocialLinks().map(({ url }) => url),
+    ...(businessProfile ? [businessProfile] : []),
+  ];
   const knowsAbout = organizationTopics
     .filter(({ isOffered }) => isOffered(locale))
     .map(({ name }) => name[locale]);
@@ -184,11 +191,13 @@ export function getOrganizationJsonLd(
             streetAddress: address?.streetAddress,
             addressLocality:
               address?.addressLocality ?? companyConfig.contact.city,
+            postalCode: companyConfig.contact.postalCode ?? undefined,
             addressCountry: companyConfig.contact.countryCode,
           }
         : undefined,
     geo: geo ? { "@type": "GeoCoordinates", ...geo } : undefined,
-    hasMap: getGoogleMapsHref(),
+    // The Google Business Profile is the company's own map listing.
+    hasMap: businessProfile ?? getGoogleMapsHref(),
     openingHoursSpecification: workingHours
       ? {
           "@type": "OpeningHoursSpecification",
@@ -197,9 +206,7 @@ export function getOrganizationJsonLd(
           closes: workingHours.closes,
         }
       : undefined,
-    ...(getSocialLinks().length
-      ? { sameAs: getSocialLinks().map(({ url }) => url) }
-      : {}),
+    ...(sameAs.length ? { sameAs } : {}),
   };
   return Object.fromEntries(
     Object.entries(organization).filter(

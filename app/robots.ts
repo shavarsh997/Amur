@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { getAbsoluteUrl, getSiteOrigin } from "@/lib/company";
+import { getAbsoluteUrl } from "@/lib/company";
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -11,6 +11,5 @@ export default function robots(): MetadataRoute.Robots {
       disallow: ["/api/", "/admin/", "/preview/"],
     },
     sitemap: getAbsoluteUrl("/sitemap.xml"),
-    host: getSiteOrigin(),
   };
 }

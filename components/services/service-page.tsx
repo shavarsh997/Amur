@@ -206,36 +206,37 @@ export function ServiceList({ items }: { items: readonly string[] }) {
 /** Keep the existing H3s and copy, with full-width reading space for long guides. */
 export function ServiceArticleSections({
   sections,
+  embedded = false,
 }: {
   sections: readonly {
     title: string;
     paragraphs: readonly string[];
     items?: readonly string[];
   }[];
+  /** Render only the articles, for use inside a ServiceSection that owns the h2 and container. */
+  embedded?: boolean;
 }) {
   if (!sections.length) return null;
+  const articles = sections.map((section, index) => (
+    <section className={styles.articleSection} key={section.title}>
+      <div className={styles.articleHeading} data-motion="reveal">
+        <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+        <h3>{section.title}</h3>
+      </div>
+      <div className={styles.articleCopy}>
+        {section.paragraphs.map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
+        {section.items?.length ? (
+          <ServiceWorkGrid items={section.items} />
+        ) : null}
+      </div>
+    </section>
+  ));
+  if (embedded) return <div className={styles.articleEmbedded}>{articles}</div>;
   return (
     <div className={styles.articleSections}>
-      <Container>
-        {sections.map((section, index) => (
-          <section className={styles.articleSection} key={section.title}>
-            <div className={styles.articleHeading} data-motion="reveal">
-              <span aria-hidden="true">
-                {String(index + 1).padStart(2, "0")}
-              </span>
-              <h3>{section.title}</h3>
-            </div>
-            <div className={styles.articleCopy}>
-              {section.paragraphs.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-              {section.items?.length ? (
-                <ServiceWorkGrid items={section.items} />
-              ) : null}
-            </div>
-          </section>
-        ))}
-      </Container>
+      <Container>{articles}</Container>
     </div>
   );
 }

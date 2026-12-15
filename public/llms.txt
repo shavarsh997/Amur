@@ -1,0 +1,51 @@
+# SHINEX
+
+> SHINEX (SHINEX Armenia) is a construction company in Yerevan, Armenia. Main work: private house construction and reinforced concrete (monolithic) work. The company also does renovation, interior and architectural design, facade and roofing work, and landscaping and paving, in Yerevan and across Armenia.
+
+The site is available in Armenian (hy, default), Russian (ru), English (en), German (de) and French (fr). Each page exists under the same path in every language, for example /hy/services, /ru/services, /en/services.
+
+## Contacts
+
+- Phone and WhatsApp: +374 55 15 66 15
+- Email: info@shinex.am
+- Address: 13A Hrachya Kochar Street, Yerevan, Armenia
+- Working hours: Mon–Sat 09:00–19:00, Sun closed
+- Warranty: 12 months on completed work
+- Instagram: https://www.instagram.com/shinex_company/
+- Facebook: https://www.facebook.com/profile.php?id=61592503598299
+- Google Business Profile: https://www.google.com/maps?cid=2974575560900239435
+
+## Key pages (Armenian)
+
+- [Home](https://www.shinex.am/hy)
+- [Services](https://www.shinex.am/hy/services)
+- [House construction](https://www.shinex.am/hy/services/house-construction)
+- [Monolithic work](https://www.shinex.am/hy/services/monolithic-work)
+- [Contacts](https://www.shinex.am/hy/contacts)
+
+## Key pages (Russian)
+
+- [Home](https://www.shinex.am/ru)
+- [Services](https://www.shinex.am/ru/services)
+- [House construction](https://www.shinex.am/ru/services/house-construction)
+- [Monolithic work](https://www.shinex.am/ru/services/monolithic-work)
+- [Contacts](https://www.shinex.am/ru/contacts)
+
+## Key pages (English)
+
+- [Home](https://www.shinex.am/en)
+- [Services](https://www.shinex.am/en/services)
+- [House construction](https://www.shinex.am/en/services/house-construction)
+- [Reinforced concrete (monolithic) work](https://www.shinex.am/en/services/monolithic-work)
+- [Contacts](https://www.shinex.am/en/contacts)
+
+## Other services (English)
+
+- [Private house renovation](https://www.shinex.am/en/services/renovation)
+- [Interior design](https://www.shinex.am/en/services/interior-design)
+- [Architectural design](https://www.shinex.am/en/services/design)
+- [Facade and roofing work](https://www.shinex.am/en/services/facade-and-roofing)
+- [Landscaping and paving](https://www.shinex.am/en/services/landscaping-and-paving)
+- [Commercial space renovation](https://www.shinex.am/en/services/commercial-construction)
+- [Apartment renovation in Yerevan](https://www.shinex.am/en/services/apartment-renovation-yerevan)
+- [About](https://www.shinex.am/en/about)

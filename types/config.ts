@@ -41,9 +41,13 @@ export interface CompanyConfiguration {
       Locale,
       { streetAddress: string; addressLocality: string }
     > | null;
+    /** Postal code as published in the Google Business Profile. */
+    postalCode: string | null;
     city: string;
     countryCode: string;
     geo: { latitude: number; longitude: number } | null;
+    /** Public Google Business Profile (Maps) URL of the company. */
+    googleBusinessProfile: string | null;
     acceptsVisitors: boolean | null;
     workingHours: {
       dayOfWeek: readonly (

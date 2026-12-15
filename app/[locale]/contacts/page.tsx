@@ -7,6 +7,7 @@ import { Container } from "@/components/ui/container";
 import { PageHero } from "@/components/ui/page-hero";
 import { companyConfig } from "@/config/company.config";
 import {
+  getGoogleBusinessProfileHref,
   getGoogleMapsHref,
   getMailHref,
   getPhoneHref,
@@ -42,7 +43,9 @@ export default async function ContactsPage({ params }: Props) {
   const whatsappAvailable = hasWhatsApp();
   const mailHref = getMailHref();
   const address = companyConfig.contact.address?.[locale];
-  const mapHref = getGoogleMapsHref();
+  const businessProfileHref = getGoogleBusinessProfileHref();
+  // The address opens the company's Google Business Profile when it is set.
+  const mapHref = businessProfileHref ?? getGoogleMapsHref();
 
   return (
     <>
@@ -174,6 +177,23 @@ export default async function ContactsPage({ params }: Props) {
                 </dd>
               </div>
             ))}
+            {businessProfileHref ? (
+              <div>
+                <dt className="text-sm font-semibold text-[var(--text-primary)]">
+                  {copy.mapLabel}
+                </dt>
+                <dd className="mt-1">
+                  <a
+                    className="rounded-sm underline underline-offset-4 hover:text-[var(--text-primary)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--button-primary)]"
+                    href={businessProfileHref}
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    {copy.googleMaps}
+                  </a>
+                </dd>
+              </div>
+            ) : null}
           </dl>
         </section>
         <section className="rounded-2xl border border-[var(--border)] bg-white p-panel">

@@ -7,6 +7,12 @@ export type ServiceWorkflowStep = {
   description: string;
 };
 
+export type ServiceGuideSection = {
+  title: string;
+  paragraphs: readonly string[];
+  items?: readonly string[];
+};
+
 export type ServiceContent = {
   title: string;
   shortTitle?: string;
@@ -22,6 +28,7 @@ export type ServiceContent = {
   priceFactors: readonly string[];
   estimateRequirements?: readonly string[];
   faq: readonly { question: string; answer: string }[];
+  guideSections?: readonly ServiceGuideSection[];
   primaryCta?: string;
   secondaryCta?: string;
   seoTitle: string;
@@ -41,5 +48,7 @@ export type ServiceConfig = {
   calculatorCategory?: string;
   calculatorScenario?: CalculatorScenarioId;
   ctaKind?: "calculator" | "contact";
+  /** ISO date of the last meaningful content update; emitted as sitemap lastmod. */
+  contentUpdatedAt?: string;
   translations: Record<Locale, ServiceContent>;
 };

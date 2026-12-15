@@ -19,6 +19,7 @@ type ServiceTranslationInput = Pick<
       | "priceFactors"
       | "estimateRequirements"
       | "faq"
+      | "guideSections"
       | "primaryCta"
       | "secondaryCta"
       | "seoTitle"
@@ -48,16 +49,19 @@ export const serviceTranslations = {
     ru: serviceContent({
       title: "Строительство частных домов в Ереване и по всей Армении",
       shortDescription:
-        "Строим частные дома: от изучения участка и проекта до фундамента, основных конструкций, кровли, инженерных систем и отделки.",
+        "Строим частные дома под ключ в Ереване и любом регионе Армении — от фундамента до кровли, инженерных систем и отделки. Стоимость считаем по проекту и чертежам, итоговая сумма закрепляется в договоре.",
       fullDescription:
-        "Организуем и контролируем этапы строительства дома в Ереване и по всей Армении — от согласованного проекта до проверки и сдачи. Состав работ и стоимость зависят от участка, проекта и предусмотренного уровня работ и отделки.",
+        "Берём на себя строительство дома целиком или отдельные этапы: подготовку площадки, фундамент, несущие конструкции, кровлю, инженерию и отделку. Компания новая, у команды опыт в строительстве более 10 лет. Порядок работ определяет согласованный проект, а каждый этап мы сдаём вам отдельно.",
       includedWorks: [
-        "Изучение участка и проекта",
-        "Подготовительные и конструктивные работы",
-        "Инженерные решения и отделка",
+        "Подготовка площадки и земляные работы",
+        "Фундамент и железобетонные конструкции",
+        "Стены, перекрытия и лестницы",
+        "Кровля, окна и наружные двери",
+        "Инженерные системы и отделка",
       ],
       suitableFor: [
         "Владельцам участка, которые планируют строительство частного дома",
+        "Владельцам участков, которые живут за границей",
       ],
       customerTypes: [
         "Есть участок и проект",
@@ -70,56 +74,160 @@ export const serviceTranslations = {
         "Планируемая стадия готовности",
       ],
       priceFactors: [
-        "Площадь и этажность",
-        "Условия участка",
-        "Конструктивные и инженерные решения",
+        "Площадь, этажность и наличие подвала",
+        "Условия участка, в том числе уклон",
+        "Конструктивные и инженерные решения: объёмы бетона, арматуры и кладки по чертежам",
+        "Сложность кровли и количество проёмов",
         "Уровень работ и отделки",
-        "Расположение объекта и условия выезда",
+        "Расположение объекта, доставка материалов и условия выезда",
+      ],
+      guideSections: [
+        {
+          title: "Что входит в строительство дома под ключ",
+          paragraphs: [
+            "Формат «под ключ» охватывает весь путь: от первых земляных работ до дома с внутренними инженерными системами, подготовкой к подключению к сетям и готовой отделкой. Все этапы — фундамент, кладку, кровлю и инженерию — мы координируем сами, вместе с их сроками и последовательностью.",
+            "Работу делим на этапы, и у каждого свой перечень работ и своя приёмка. Обычно границы проходят так: фундамент, стены с перекрытиями, кровля с окнами, инженерные системы, отделка.",
+          ],
+        },
+        {
+          title: "Какие решения принимаете вы на каждом этапе",
+          paragraphs: [
+            "Стройка идёт ровнее и с меньшим числом переделок, когда решения заказчика приняты до начала соответствующего этапа. Вот что обычно согласуют заранее:",
+          ],
+          items: [
+            "Проектные решения: положение дома на участке, этажность, планировка и итоговая стадия готовности.",
+            "Подготовка: место для складирования материалов и подъезд к площадке.",
+            "Фундамент: будет ли подвал или цокольный этаж и где пройдут вводы коммуникаций, которые закладывают заранее.",
+            "Стены и проёмы: материал стен, размеры проёмов, лестница, выходы на балконы и террасы.",
+            "Кровля: тип и покрытие кровли, утепление, водосток и мансарда, если она предусмотрена.",
+            "Инженерия: расположение розеток, выключателей и сантехники, система отопления и место для котла.",
+            "Отделка: материалы фасада и помещений, кто их закупает и в каком объёме.",
+            "Сдача: дата совместного обхода дома и порядок устранения замечаний.",
+          ],
+        },
+        {
+          title: "Монолит, блоки или камень: из чего строить каркас и стены",
+          paragraphs: [
+            "Для частного дома в Армении обычно выбирают между монолитным железобетонным каркасом с заполнением стен блоками или камнем и несущими стенами из камня или блоков с монолитными поясами и перекрытиями. Выбор зависит от проекта и решения конструктора: мы строим по конструктивному проекту и не меняем несущие решения без проектировщика.",
+          ],
+        },
+        {
+          title: "Документы до начала работ и проверки на стройке",
+          paragraphs: [
+            "Требования к проекту и разрешительным документам зависят от участка, поэтому до начала работ мы вместе с вами уточняем, какие документы уже есть, и сверяем чертежи с участком. Для работы на объекте нужны архитектурный и конструктивный разделы проекта, схемы инженерных сетей и данные о точках подключения.",
+            "Скрытые работы проверяем до того, как их закроют: перед каждым бетонированием — армирование, опалубку и закладные детали по чертежам, при кладке и монтаже — отметки, вертикальность и геометрию. Еженедельные фото и видео с объекта фиксируют в том числе то, что потом окажется под бетоном и отделкой, а этап считается завершённым после совместной приёмки.",
+          ],
+        },
+        {
+          title: "Если вы живёте за границей",
+          paragraphs: [
+            "Построить дом в Армении можно и живя в другой стране. Еженедельные отчёты, о которых сказано выше, позволяют следить за стройкой без поездок, а текущие вопросы решаем в WhatsApp: материалы и детали согласуем по фотографиям.",
+            "Деньги вы переводите только за выполненный этап, аванс не нужен.",
+          ],
+        },
       ],
       faq: [
         {
-          question: "С чего начать, если есть участок, но нет проекта?",
+          question: "Сколько стоит построить дом?",
           answer:
-            "Подготовьте данные об участке и желаемой площади дома. Сначала нужно определить требования к дому и состав проектных работ, затем оценивать строительные этапы.",
+            "Цену «за метр» заранее не называем — она получилась бы неточной. Пришлите проект или эскиз, и мы составим смету по объёмам. После подписания договора стоимость пересматривается лишь при изменении состава работ, например если вы решили добавить мансарду, и каждое такое изменение согласуем с вами письменно.",
         },
         {
-          question: "Можно ли разделить строительство на этапы?",
+          question: "Можно ли поменять материал стен, если проект уже готов?",
           answer:
-            "Этапы определяются проектом и технологической последовательностью. Заранее обсуждаем, в каком состоянии завершить очередной этап и что потребуется для продолжения.",
+            "Только через проектировщика. Материал стен влияет на нагрузки, фундамент и сейсмический расчёт, поэтому замену сначала вносят в проект, а затем мы пересчитываем смету.",
         },
         {
-          question: "Что входит в полный цикл строительства?",
+          question: "Проекта ещё нет. С чего начать?",
           answer:
-            "Перечень может включать подготовку участка, фундамент, несущие конструкции, стены, кровлю, инженерные системы и отделку. Проектирование, материалы и уровень готовности фиксируются отдельно в составе проекта.",
+            "С задания на проектирование: сколько нужно комнат и этажей, какой площади будет дом. Без проекта точную стоимость строительства не посчитать, но по эскизу и площади уже можно обсудить технологию и порядок работ.",
+        },
+        {
+          question: "Когда станет понятен график строительства?",
+          answer:
+            "Когда изучим проект и посчитаем объёмы. Срок зависит от выбранной технологии, количества этажей, сезона для бетонных работ, времени, которое бетону нужно для набора прочности, и того, насколько быстро согласуются решения по ходу стройки. Перед стартом согласуем последовательность этапов и ориентиры по каждому из них, а если проект меняется, пересматриваем график по согласованию с вами.",
+        },
+        {
+          question: "На что распространяется гарантия?",
+          answer:
+            "На выполненные нами работы — 12 месяцев. Работы другого подрядчика гарантия не покрывает, поэтому, продолжая чужую стройку, мы сначала фиксируем состояние объекта.",
+        },
+        {
+          question: "Строите ли вы за пределами Еревана?",
+          answer:
+            "Да, берём объекты во всех регионах страны. Удалённость участка учитываем в расчёте: на стоимость влияют доставка материалов и организация работ на месте.",
         },
       ],
       primaryCta: "Посмотреть этапы строительства",
       secondaryCta: "Обсудить строительство дома",
-      seoTitle: "Строительство домов в Ереване и по всей Армении | SHINEX",
+      seoTitle: "Строительство частных домов под ключ в Ереване | SHINEX",
       seoDescription:
-        "Строительство частных домов в Ереване и по всей Армении: участок, проект, фундамент, конструкции, инженерные системы и согласованные этапы работ.",
+        "Строительство частных домов под ключ в Ереване и по Армении: цена по проекту фиксируется в договоре, оплата по этапам без аванса, фотоотчёт каждую неделю.",
       workflow: [
-        "Изучение участка и проекта",
-        "Подготовка",
-        "Фундамент и конструктив",
-        "Стены и кровля",
-        "Инженерные системы",
-        "Отделка",
-        "Проверка и сдача",
+        {
+          title: "Проект и участок",
+          description:
+            "Изучаем проект, конструктивные чертежи и участок: рельеф, подъезд для техники, места подключения к сетям.",
+        },
+        {
+          title: "Расчёт и договор",
+          description:
+            "Считаем объёмы по чертежам, разбиваем строительство на этапы и прописываем состав каждого в договоре.",
+        },
+        {
+          title: "Подготовка площадки",
+          description:
+            "Расчищаем участок, выносим оси здания и выполняем земляные работы под фундамент.",
+        },
+        {
+          title: "Фундамент",
+          description:
+            "Устанавливаем опалубку, вяжем арматуру и бетонируем по конструктивному проекту.",
+        },
+        {
+          title: "Каркас, стены и перекрытия",
+          description:
+            "Возводим несущие конструкции, кладём стены, заливаем перекрытия и лестничные марши.",
+        },
+        {
+          title: "Кровля и закрытие контура",
+          description:
+            "Монтируем кровлю, ставим окна и входные двери, чтобы внутри можно было вести инженерные и отделочные работы.",
+        },
+        {
+          title: "Инженерные системы",
+          description:
+            "Прокладываем электрику, водопровод, канализацию, отопление и вентиляцию по согласованным схемам.",
+        },
+        {
+          title: "Отделка",
+          description:
+            "Выполняем черновую и чистовую отделку в объёме, указанном в договоре.",
+        },
+        {
+          title: "Проверка и сдача",
+          description:
+            "Проверяем дом вместе с вами, устраняем выявленные недочёты и передаём объект.",
+        },
       ],
     }),
     en: serviceContent({
       title: "House construction in Yerevan and across Armenia",
       shortDescription:
-        "We build private homes from site and design review through foundations, main structure, roofing, building services, and finishes.",
+        "We build private houses on a turnkey basis in Yerevan and anywhere in Armenia, from foundations to roofing, building services and finishes. We price the work from your design and drawings, and the final sum is set in the contract.",
       fullDescription:
-        "We organise and control each stage of a home build in Yerevan and across Armenia, from the agreed design to inspection and handover. The scope and cost depend on the site, design, and intended level of work and finishes.",
+        "We take on a whole house build or individual stages: site preparation, foundations, load-bearing structure, roofing, internal services and finishing work. SHINEX is a new company; our team has more than 10 years of construction experience. The agreed design sets the order of work, and we hand over each stage to you separately.",
       includedWorks: [
-        "Site and design review",
-        "Preparation and structural work",
-        "Building-services solutions and finishes",
+        "Site preparation and earthworks",
+        "Foundations and reinforced-concrete structures",
+        "Walls, floor slabs and stairs",
+        "Roofing, windows and external doors",
+        "Wiring, plumbing, heating and finishes",
       ],
-      suitableFor: ["Landowners planning a private home"],
+      suitableFor: [
+        "Landowners planning a private home",
+        "Owners living abroad who are building in Armenia",
+      ],
       customerTypes: [
         "A site and design are available",
         "A site is available while the design is being clarified",
@@ -131,57 +239,161 @@ export const serviceTranslations = {
         "Planned level of completion",
       ],
       priceFactors: [
-        "Area and number of floors",
-        "Site conditions",
-        "Structural and building-services solutions",
+        "Area, number of floors and any basement",
+        "Site conditions, including a slope",
+        "Structural and building-services solutions: concrete, reinforcement and masonry quantities from the drawings",
+        "Roof complexity and number of openings",
         "Level of work and finishes",
-        "Property location and travel arrangements",
+        "Property location, material delivery and travel arrangements",
+      ],
+      guideSections: [
+        {
+          title: "What turnkey house construction includes",
+          paragraphs: [
+            "Turnkey covers the whole journey, from the first earthworks to a finished house with internal building services and preparation for connection to the utility networks. We coordinate all stages, from the foundations, masonry and roof to the services, including their schedules and sequence.",
+            "We split the work into stages, each with its own scope and its own acceptance. Typical boundaries are the foundations, the walls with floor slabs, the roof with windows, building services and finishes.",
+          ],
+        },
+        {
+          title: "Decisions you make at each stage",
+          paragraphs: [
+            "A build runs more smoothly, with fewer changes, when the client's decisions are made before the relevant stage begins. These points are usually agreed in advance:",
+          ],
+          items: [
+            "Site and design: where the house sits on the plot, the number of floors, the layout and the final level of completion.",
+            "Preparation: where materials will be stored and how vehicles reach the site.",
+            "Foundations: whether there will be a basement or lower ground floor, and where the service entries that must be built in early will run.",
+            "Walls and openings: wall material, opening sizes, the staircase and access to balconies and terraces.",
+            "Roof: roof type and covering, insulation, rainwater drainage and an attic room if one is planned.",
+            "Building services: positions of sockets, switches and sanitary fittings, the heating system and the boiler location.",
+            "Finishes: facade and interior materials, who buys them and in what quantity.",
+            "Handover: the date of the joint walk-through and how snags will be fixed.",
+          ],
+        },
+        {
+          title: "Concrete frame, blocks or stone: choosing the structure",
+          paragraphs: [
+            "For a private house in Armenia the usual choice is between a monolithic reinforced-concrete frame with block or stone infill walls and load-bearing stone or block walls with cast-in-place ring beams and slabs. The choice depends on the design and the structural engineer: we build to the structural design and do not change load-bearing solutions without the engineer.",
+          ],
+        },
+        {
+          title: "Documents before starting and checks during the build",
+          paragraphs: [
+            "Requirements for the design and permit documents depend on the site, so before work begins we clarify with you which documents are already in place and compare the drawings with the site. On site we work from the architectural and structural sections of the design, the service layouts and details of the utility connection points.",
+            "Hidden work is checked before it is covered: reinforcement, formwork and embedded items against the drawings before each pour, and levels, plumb and geometry during masonry and installation. Weekly photos and videos from the site also record what will later disappear under concrete and finishes, and a stage counts as complete once we have accepted it together.",
+          ],
+        },
+        {
+          title: "If you live abroad",
+          paragraphs: [
+            "You can build a house in Armenia while living in another country. The weekly reports described above let you follow progress without travelling, and day-to-day questions are settled on WhatsApp, with materials and details agreed from photos.",
+            "You pay only for a completed stage, and no advance is needed.",
+          ],
+        },
       ],
       faq: [
         {
-          question: "Where do I start if I have land but no design?",
+          question: "How much does it cost to build a house?",
           answer:
-            "Gather the site information and the approximate size of the home you want. First establish the design requirements and required drawings, then assess the construction stages.",
+            "We do not quote a price per square metre in advance because it would not be accurate. Send your design or a sketch and we will prepare an estimate from the quantities. Once the contract is signed, the price is revised only if the scope changes, for example if you decide to add an attic room, and every such change is agreed with you in writing.",
         },
         {
-          question: "Can construction be split into stages?",
+          question:
+            "Can the wall material be changed once the design is ready?",
           answer:
-            "The design and construction sequence determine the stages. We discuss where each stage should end and what will be required before work can continue.",
+            "Only through the designer. Wall material affects loads, foundations and the seismic calculation, so the change is first made in the design and then we recalculate the estimate.",
         },
         {
-          question: "What does a complete home build include?",
+          question: "I have land but no design. Where do I start?",
           answer:
-            "The scope may cover site preparation, foundations, structure, walls, roofing, building services and finishes. Design work, materials and the intended level of completion must be specified in the project scope.",
+            "With a design brief: how many rooms and floors you need and the floor area of the house. Without a design the construction cost cannot be calculated accurately, but a sketch and floor area are enough to discuss the structural system and the order of work.",
+        },
+        {
+          question: "When will the construction schedule be clear?",
+          answer:
+            "Once we have studied the design and calculated the quantities. The timeline depends on the chosen structural system, the number of storeys, the season for concrete work, the time concrete needs to gain strength and how quickly decisions are agreed during the build. Before work starts we agree the sequence of stages and a target for each, and if the design changes we revise the schedule together with you.",
+        },
+        {
+          question: "What does the warranty cover?",
+          answer:
+            "Work we have carried out, for 12 months. Work done by another contractor is not covered, so when we take over a build someone else started, we record the condition of the property before we begin.",
+        },
+        {
+          question: "Do you build outside Yerevan?",
+          answer:
+            "Yes, we work across Armenia. We take the distance to the site into account in the estimate: material deliveries and organising work on location both affect the cost.",
         },
       ],
       primaryCta: "View construction stages",
       secondaryCta: "Discuss a home build",
-      seoTitle:
-        "Private House Construction in Yerevan and across Armenia | SHINEX",
+      seoTitle: "Private House Construction in Yerevan and Armenia | SHINEX",
       seoDescription:
-        "Private house construction in Yerevan and across Armenia: site and design review, foundations, structure, building services, and agreed work stages.",
+        "Turnkey house construction in Yerevan and Armenia: price based on your design and fixed in the contract, stage payments, no advance, weekly site reports.",
       workflow: [
-        "Site and design review",
-        "Preparation",
-        "Foundation and structure",
-        "Walls and roof",
-        "Building services",
-        "Finishes",
-        "Inspection and handover",
+        {
+          title: "Design and site review",
+          description:
+            "We review the design, structural drawings and site: the terrain, access for machinery and utility connection points.",
+        },
+        {
+          title: "Estimate and contract",
+          description:
+            "We take quantities from the drawings, divide the build into stages and set out the scope of each in the contract.",
+        },
+        {
+          title: "Site preparation",
+          description:
+            "We clear the site, set out the building lines and carry out the earthworks for the foundations.",
+        },
+        {
+          title: "Foundations",
+          description:
+            "We build the formwork, fix the reinforcement and pour the concrete to the structural design.",
+        },
+        {
+          title: "Frame, walls and floor slabs",
+          description:
+            "We erect the load-bearing structure, lay the walls and cast the floor slabs and stairs.",
+        },
+        {
+          title: "Roof and weathertight shell",
+          description:
+            "We install the roof, windows and external doors so that services and finishing work can proceed inside.",
+        },
+        {
+          title: "Building services",
+          description:
+            "We install wiring, water supply, drainage, heating and ventilation to the agreed layouts.",
+        },
+        {
+          title: "Finishes",
+          description:
+            "We carry out first-fix and final finishes to the scope stated in the contract.",
+        },
+        {
+          title: "Inspection and handover",
+          description:
+            "We check the house with you, put right any defects found and hand over the property.",
+        },
       ],
     }),
     de: serviceContent({
       title: "Hausbau in Eriwan und ganz Armenien",
       shortDescription:
-        "Wir bauen Privathäuser: von der Grundstücks- und Planungsprüfung über Fundamente, Tragwerk und Dach bis zur Gebäudetechnik und zum Ausbau.",
+        "Wir bauen Privathäuser schlüsselfertig in Eriwan und allen Regionen Armeniens – vom Fundament bis zu Dach, Haustechnik und Ausbau. Den Preis ermitteln wir anhand Ihrer Planung und Zeichnungen; die Endsumme wird im Vertrag festgelegt.",
       fullDescription:
-        "Wir organisieren und kontrollieren jede Bauphase eines Hauses in Eriwan und ganz Armenien, von der abgestimmten Planung bis zur Prüfung und Übergabe. Umfang und Kosten hängen vom Grundstück, der Planung und dem vorgesehenen Bau- und Ausbaustandard ab.",
+        "Wir übernehmen den gesamten Hausbau oder einzelne Bauphasen: Baustellenvorbereitung, Fundament, Tragwerk, Dach, Installationen und Innenausbau. SHINEX ist ein junges Unternehmen; unser Team hat mehr als 10 Jahre Erfahrung im Bau. Die Reihenfolge der Arbeiten bestimmt die abgestimmte Planung, und jede Bauphase übergeben wir Ihnen einzeln.",
       includedWorks: [
-        "Grundstücks- und Planungsprüfung",
-        "Vorbereitung und Rohbauarbeiten",
-        "Gebäudetechnische Lösungen und Ausbau",
+        "Baustellenvorbereitung und Erdarbeiten",
+        "Fundament und Stahlbetonbauteile",
+        "Wände, Decken und Treppen",
+        "Dach, Fenster und Außentüren",
+        "Elektro-, Sanitär- und Heizungsinstallation, Ausbau",
       ],
-      suitableFor: ["Grundstückseigentümer, die ein Privathaus planen"],
+      suitableFor: [
+        "Grundstückseigentümer, die ein Privathaus planen",
+        "Eigentümer im Ausland, die in Armenien bauen",
+      ],
       customerTypes: [
         "Grundstück und Planung sind vorhanden",
         "Das Grundstück ist vorhanden, die Planung wird noch geklärt",
@@ -193,58 +405,162 @@ export const serviceTranslations = {
         "Geplanter Fertigstellungsgrad",
       ],
       priceFactors: [
-        "Fläche und Geschosszahl",
-        "Grundstücksbedingungen",
-        "Konstruktive und gebäudetechnische Lösungen",
+        "Fläche, Geschosszahl und ein eventueller Keller",
+        "Grundstücksbedingungen, auch eine Hanglage",
+        "Konstruktive und gebäudetechnische Lösungen: Beton-, Bewehrungs- und Mauerwerksmengen aus den Plänen",
+        "Komplexität des Daches und Zahl der Öffnungen",
         "Bau- und Ausbaustandard",
-        "Standort und Anfahrt",
+        "Standort, Materiallieferung und Anfahrt",
+      ],
+      guideSections: [
+        {
+          title: "Was ein schlüsselfertiger Hausbau umfasst",
+          paragraphs: [
+            "Schlüsselfertig umfasst den gesamten Weg, von den ersten Erdarbeiten bis zum fertigen Haus mit innerer Haustechnik und vorbereitetem Anschluss an die Versorgungsnetze. Alle Bauphasen – Fundament, Mauerwerk, Dach und Installationen – koordinieren wir selbst, einschließlich Terminen und Reihenfolge.",
+            "Wir teilen die Arbeit in Bauphasen mit jeweils eigenem Leistungsumfang und eigener Abnahme. Übliche Grenzen sind Fundament, Wände mit Decken, Dach mit Fenstern, Haustechnik und Ausbau.",
+          ],
+        },
+        {
+          title: "Welche Entscheidungen Sie in jeder Phase treffen",
+          paragraphs: [
+            "Ein Bau verläuft ruhiger und mit weniger Änderungen, wenn die Entscheidungen des Bauherrn vor Beginn der jeweiligen Phase feststehen. Diese Punkte werden üblicherweise vorab geklärt:",
+          ],
+          items: [
+            "Grundstück und Planung: Lage des Hauses auf dem Grundstück, Geschosszahl, Grundriss und angestrebter Fertigstellungsstand.",
+            "Vorbereitung: Lagerfläche für Material und Zufahrt zur Baustelle.",
+            "Fundament: ob es einen Keller oder ein Untergeschoss gibt und wo die frühzeitig einzuplanenden Hausanschlüsse verlaufen.",
+            "Wände und Öffnungen: Wandbaustoff, Öffnungsmaße, Treppe sowie Zugänge zu Balkonen und Terrassen.",
+            "Dach: Dachform und Eindeckung, Dämmung, Entwässerung und ein ausgebautes Dachgeschoss, falls geplant.",
+            "Haustechnik: Lage von Steckdosen, Schaltern und Sanitärobjekten, Heizsystem und Standort des Kessels.",
+            "Ausbau: Fassaden- und Innenmaterialien, wer sie beschafft und in welchem Umfang.",
+            "Übergabe: Termin der gemeinsamen Begehung und Ablauf der Mängelbeseitigung.",
+          ],
+        },
+        {
+          title:
+            "Stahlbetonskelett, Block oder Naturstein: die Wahl des Tragwerks",
+          paragraphs: [
+            "Für ein Privathaus in Armenien wird meist zwischen einem monolithischen Stahlbetonskelett mit ausfachenden Wänden aus Block oder Stein und tragenden Wänden aus Stein oder Block mit Ringankern und Decken aus Ortbeton gewählt. Die Wahl hängt von der Planung und dem Tragwerksplaner ab: Wir bauen nach der Tragwerksplanung und ändern tragende Lösungen nicht ohne den Tragwerksplaner.",
+          ],
+        },
+        {
+          title: "Unterlagen vor Baubeginn und Kontrollen während des Baus",
+          paragraphs: [
+            "Welche Planungs- und Genehmigungsunterlagen nötig sind, hängt vom Grundstück ab; vor Arbeitsbeginn klären wir daher mit Ihnen, welche Unterlagen bereits vorliegen, und gleichen die Pläne mit dem Grundstück ab. Auf der Baustelle arbeiten wir mit den Architektur- und Tragwerksplänen, den Haustechnikplänen und den Angaben zu den Anschlusspunkten.",
+            "Verdeckte Arbeiten prüfen wir, bevor sie geschlossen werden: vor jedem Betonieren Bewehrung, Schalung und Einbauteile anhand der Pläne, beim Mauern und bei der Montage Höhen, Lot und Geometrie. Wöchentliche Fotos und Videos von der Baustelle dokumentieren auch, was später unter Beton und Ausbau verschwindet, und eine Phase gilt nach der gemeinsamen Abnahme als abgeschlossen.",
+          ],
+        },
+        {
+          title: "Wenn Sie im Ausland leben",
+          paragraphs: [
+            "Ein Haus in Armenien lässt sich auch bauen, während Sie in einem anderen Land wohnen. Mit den oben beschriebenen wöchentlichen Berichten verfolgen Sie den Fortschritt ohne Reisen; laufende Fragen klären wir per WhatsApp und stimmen Materialien und Details anhand von Fotos ab.",
+            "Sie zahlen nur für eine abgeschlossene Phase, eine Vorauszahlung ist nicht nötig.",
+          ],
+        },
       ],
       faq: [
         {
+          question: "Was kostet der Bau eines Hauses?",
+          answer:
+            "Einen Quadratmeterpreis nennen wir vorab nicht, weil er ungenau wäre. Senden Sie uns Ihre Planung oder eine Skizze, dann erstellen wir eine Kalkulation nach Mengen. Nach Vertragsunterzeichnung wird der Preis nur angepasst, wenn sich der Leistungsumfang ändert, etwa wenn Sie ein ausgebautes Dachgeschoss ergänzen, und jede solche Änderung stimmen wir schriftlich mit Ihnen ab.",
+        },
+        {
           question:
-            "Wo beginne ich, wenn ich ein Grundstück, aber noch keine Planung habe?",
+            "Lässt sich der Wandbaustoff bei fertiger Planung noch ändern?",
           answer:
-            "Sammeln Sie die Grundstücksdaten und die ungefähre gewünschte Hausgröße. Klären Sie zunächst die Planungsanforderungen und nötigen Zeichnungen, anschließend die Bauphasen.",
+            "Nur über den Planer. Der Wandbaustoff beeinflusst Lasten, Fundament und Erdbebenberechnung, deshalb wird eine Änderung zuerst in die Planung übernommen; danach kalkulieren wir neu.",
         },
         {
-          question: "Kann der Bau in Phasen aufgeteilt werden?",
+          question:
+            "Ich habe ein Grundstück, aber keine Planung. Wie fange ich an?",
           answer:
-            "Planung und Bauablauf bestimmen die Phasen. Wir besprechen, wo jede Phase endet und welche Voraussetzungen für die Fortsetzung nötig sind.",
+            "Mit einer Aufgabenstellung für die Planung: wie viele Zimmer und Geschosse Sie brauchen und welche Wohnfläche das Haus haben soll. Ohne Planung lassen sich die Baukosten nicht genau berechnen, aber anhand einer Skizze und der Fläche können wir Tragsystem und Bauablauf besprechen.",
         },
         {
-          question: "Was umfasst ein vollständiger Hausbau?",
+          question: "Wann steht der Bauzeitenplan fest?",
           answer:
-            "Der Umfang kann Grundstücksvorbereitung, Fundamente, Tragwerk, Wände, Dach, Gebäudetechnik und Ausbau abdecken. Planung, Materialien und Fertigstellungsgrad müssen im Leistungsumfang festgelegt werden.",
+            "Sobald wir die Planung geprüft und die Mengen ermittelt haben. Die Bauzeit hängt vom gewählten Tragsystem, der Geschosszahl, der Jahreszeit für Betonarbeiten, der Zeit für die Festigkeitsentwicklung des Betons und davon ab, wie schnell Entscheidungen während des Baus getroffen werden. Vor Baubeginn vereinbaren wir die Reihenfolge der Phasen und Richtwerte für jede, und bei Planungsänderungen passen wir den Zeitplan gemeinsam mit Ihnen an.",
+        },
+        {
+          question: "Was deckt die Garantie ab?",
+          answer:
+            "Die von uns ausgeführten Arbeiten, für 12 Monate. Arbeiten anderer Firmen sind nicht abgedeckt; übernehmen wir einen begonnenen Bau, dokumentieren wir daher vor Arbeitsbeginn den Zustand des Objekts.",
+        },
+        {
+          question: "Bauen Sie auch außerhalb von Eriwan?",
+          answer:
+            "Ja, wir arbeiten in ganz Armenien. Die Entfernung zum Grundstück berücksichtigen wir in der Kalkulation: Materiallieferungen und die Organisation der Arbeiten vor Ort wirken sich auf die Kosten aus.",
         },
       ],
       primaryCta: "Bauphasen ansehen",
       secondaryCta: "Hausbau besprechen",
-      seoTitle: "Bau von Privathäusern in Eriwan und ganz Armenien | SHINEX",
+      seoTitle: "Bau von Privathäusern in Eriwan und Armenien | SHINEX",
       seoDescription:
-        "Bau von Privathäusern in Eriwan und ganz Armenien: Grundstücks- und Planungsprüfung, Fundamente, Tragwerk, Gebäudetechnik und abgestimmte Bauphasen.",
+        "Schlüsselfertiger Hausbau in Eriwan und Armenien: Preis nach Planung, fest im Vertrag, Zahlung nach Bauphasen ohne Vorauszahlung, wöchentlicher Fotobericht.",
       workflow: [
-        "Grundstücks- und Planungsprüfung",
-        "Vorbereitung",
-        "Fundament und Tragwerk",
-        "Wände und Dach",
-        "Gebäudetechnik",
-        "Ausbau",
-        "Prüfung und Übergabe",
+        {
+          title: "Planung und Grundstück",
+          description:
+            "Wir prüfen Planung, Tragwerkspläne und Grundstück: Gelände, Zufahrt für Baumaschinen und Anschlusspunkte für Versorgungsleitungen.",
+        },
+        {
+          title: "Kalkulation und Vertrag",
+          description:
+            "Wir ermitteln die Mengen aus den Plänen, teilen den Bau in Phasen und legen den Umfang jeder Phase im Vertrag fest.",
+        },
+        {
+          title: "Baustellenvorbereitung",
+          description:
+            "Wir räumen das Grundstück, stecken die Gebäudeachsen ab und führen die Erdarbeiten für das Fundament aus.",
+        },
+        {
+          title: "Fundament",
+          description:
+            "Wir stellen die Schalung, verlegen die Bewehrung und betonieren nach der Tragwerksplanung.",
+        },
+        {
+          title: "Tragwerk, Wände und Decken",
+          description:
+            "Wir errichten die tragenden Bauteile, mauern die Wände und betonieren Decken und Treppen.",
+        },
+        {
+          title: "Dach und geschlossene Gebäudehülle",
+          description:
+            "Wir montieren Dach, Fenster und Außentüren, damit innen die Installations- und Ausbauarbeiten beginnen können.",
+        },
+        {
+          title: "Haustechnik",
+          description:
+            "Wir verlegen Elektrik, Wasserversorgung, Abwasser, Heizung und Lüftung nach den abgestimmten Plänen.",
+        },
+        {
+          title: "Ausbau",
+          description:
+            "Wir führen Grund- und Feinausbau im vertraglich festgelegten Umfang aus.",
+        },
+        {
+          title: "Prüfung und Übergabe",
+          description:
+            "Wir prüfen das Haus gemeinsam mit Ihnen, beheben festgestellte Mängel und übergeben das Objekt.",
+        },
       ],
     }),
     fr: serviceContent({
       title: "Construction de maisons à Erevan et dans toute l’Arménie",
       shortDescription:
-        "Nous construisons des maisons individuelles, de l’étude du terrain et du projet aux fondations, à la structure, à la toiture, aux réseaux techniques et aux finitions.",
+        "Nous construisons des maisons individuelles clé en main à Erevan et partout en Arménie, des fondations à la toiture, aux réseaux techniques et aux finitions. Le prix est calculé sur votre projet et vos plans, et le montant final est fixé dans le contrat.",
       fullDescription:
-        "Nous organisons et contrôlons chaque étape de construction d’une maison à Erevan et dans toute l’Arménie, du projet convenu au contrôle et à la livraison. Le périmètre et le coût dépendent du terrain, du projet et du niveau de travaux et de finitions prévu.",
+        "Nous prenons en charge la construction complète d’une maison ou des étapes séparées : préparation du terrain, fondations, structure porteuse, toiture, réseaux techniques et finitions. SHINEX est une entreprise récente, mais ses collaborateurs ont plus de 10 ans d’expérience dans le bâtiment. Le projet validé fixe l’ordre des travaux, et chaque étape vous est remise séparément.",
       includedWorks: [
-        "Étude du terrain et du projet",
-        "Préparation et gros œuvre",
-        "Solutions techniques et finitions",
+        "Préparation du terrain et terrassement",
+        "Fondations et ouvrages en béton armé",
+        "Murs, planchers et escaliers",
+        "Toiture, fenêtres et portes extérieures",
+        "Électricité, plomberie, chauffage et finitions",
       ],
       suitableFor: [
         "Propriétaires d’un terrain qui prévoient une maison individuelle",
+        "Propriétaires vivant à l’étranger qui font construire en Arménie",
       ],
       customerTypes: [
         "Le terrain et le projet sont disponibles",
@@ -257,58 +573,161 @@ export const serviceTranslations = {
         "Niveau d’achèvement prévu",
       ],
       priceFactors: [
-        "Surface et nombre d’étages",
-        "Conditions du terrain",
-        "Solutions structurelles et techniques",
+        "Surface, nombre d’étages et présence d’un sous-sol",
+        "Conditions du terrain, y compris la pente",
+        "Solutions structurelles et techniques : quantités de béton, d’armatures et de maçonnerie issues des plans",
+        "Complexité de la toiture et nombre d’ouvertures",
         "Niveau de travaux et de finitions",
-        "Localisation du bien et déplacements",
+        "Localisation du bien, acheminement des matériaux et déplacements",
+      ],
+      guideSections: [
+        {
+          title: "Ce que comprend une construction de maison clé en main",
+          paragraphs: [
+            "Le clé en main couvre tout le parcours, des premiers terrassements jusqu’à une maison finie, avec ses installations techniques intérieures et la préparation au raccordement aux réseaux. Nous coordonnons toutes les étapes – fondations, maçonnerie, toiture et réseaux –, y compris leurs délais et leur enchaînement.",
+            "Nous découpons le chantier en étapes, chacune avec son contenu et sa réception. Les limites habituelles sont les fondations, les murs avec planchers, la toiture avec les fenêtres, les réseaux techniques et les finitions.",
+          ],
+        },
+        {
+          title: "Les décisions qui vous reviennent à chaque étape",
+          paragraphs: [
+            "Un chantier avance plus sereinement, avec moins de modifications, quand les décisions du client sont prises avant le début de l’étape concernée. Voici ce qui se valide généralement à l’avance :",
+          ],
+          items: [
+            "Terrain et projet : implantation de la maison, nombre de niveaux, plan et niveau d’achèvement visé.",
+            "Préparation : zone de stockage des matériaux et accès au chantier.",
+            "Fondations : présence d’un sous-sol ou d’un rez-de-jardin, et passage des entrées de réseaux à prévoir dès ce stade.",
+            "Murs et ouvertures : matériau des murs, dimensions des ouvertures, escalier et accès aux balcons et terrasses.",
+            "Toiture : type de toit et couverture, isolation, évacuation des eaux pluviales et combles aménagés s’ils sont prévus.",
+            "Réseaux : emplacement des prises, interrupteurs et appareils sanitaires, système de chauffage et place de la chaudière.",
+            "Finitions : matériaux de façade et d’intérieur, qui les achète et en quelle quantité.",
+            "Livraison : date de la visite commune et modalités de levée des réserves.",
+          ],
+        },
+        {
+          title: "Ossature béton, blocs ou pierre : le choix de la structure",
+          paragraphs: [
+            "Pour une maison individuelle en Arménie, le choix se fait généralement entre une ossature monolithique en béton armé avec des murs de remplissage en blocs ou en pierre et des murs porteurs en pierre ou en blocs avec chaînages et planchers coulés en place. Il dépend du projet et de l’ingénieur structure : nous construisons selon le projet de structure et ne modifions pas les éléments porteurs sans l’ingénieur.",
+          ],
+        },
+        {
+          title:
+            "Documents avant le démarrage et contrôles en cours de chantier",
+          paragraphs: [
+            "Les exigences en matière de projet et d’autorisations dépendent du terrain ; avant le démarrage, nous précisons donc avec vous les documents déjà disponibles et confrontons les plans au terrain. Sur le chantier, nous travaillons à partir des volets architecture et structure du projet, des schémas des réseaux et des données sur les points de raccordement.",
+            "Les ouvrages cachés sont contrôlés avant d’être recouverts : avant chaque coulage, armatures, coffrages et pièces à sceller sont vérifiés sur plans ; pendant la maçonnerie et la pose, ce sont les niveaux, l’aplomb et la géométrie. Les photos et vidéos hebdomadaires du chantier gardent aussi la trace de ce qui disparaîtra ensuite sous le béton et les finitions, et une étape est terminée après sa réception commune.",
+          ],
+        },
+        {
+          title: "Si vous vivez à l’étranger",
+          paragraphs: [
+            "Il est possible de faire construire une maison en Arménie tout en résidant dans un autre pays. Les rapports hebdomadaires décrits plus haut permettent de suivre le chantier sans vous déplacer ; les questions courantes se règlent sur WhatsApp, et les matériaux comme les détails se valident sur photos.",
+            "Vous ne payez qu’une étape achevée, sans acompte.",
+          ],
+        },
       ],
       faq: [
         {
-          question: "Par où commencer si j’ai un terrain, mais pas de projet ?",
+          question: "Combien coûte la construction d’une maison ?",
           answer:
-            "Réunissez les informations sur le terrain et la surface approximative de la maison souhaitée. Définissez d’abord les besoins de conception et les plans nécessaires, puis évaluez les étapes de construction.",
+            "Nous n’annonçons pas de prix au mètre carré à l’avance, car il serait imprécis. Envoyez votre projet ou un croquis : nous établirons un chiffrage à partir des quantités. Une fois le contrat signé, le prix n’est revu qu’en cas de changement du périmètre, par exemple l’ajout de combles aménagés, et chaque modification est validée avec vous par écrit.",
         },
         {
-          question: "Peut-on construire par étapes ?",
+          question:
+            "Peut-on changer le matériau des murs quand le projet est prêt ?",
           answer:
-            "Le projet et l’ordre de construction déterminent les étapes. Nous discutons du point d’arrêt de chacune et des conditions à réunir pour poursuivre.",
+            "Uniquement par l’intermédiaire du concepteur. Le matériau des murs influe sur les charges, les fondations et le calcul sismique : la modification est d’abord intégrée au projet, puis nous refaisons le chiffrage.",
         },
         {
-          question: "Que comprend la construction complète d’une maison ?",
+          question: "J’ai un terrain mais pas de projet. Par où commencer ?",
           answer:
-            "Le périmètre peut couvrir la préparation du terrain, les fondations, la structure, les murs, la toiture, les réseaux techniques et les finitions. La conception, les matériaux et le niveau d’achèvement doivent être précisés dans le périmètre du projet.",
+            "Par un programme : combien de pièces et de niveaux il vous faut, et quelle surface doit avoir la maison. Sans projet, le coût de construction ne peut pas être calculé précisément, mais un croquis et la surface suffisent pour discuter du système constructif et de l’ordre des travaux.",
+        },
+        {
+          question: "Quand le planning des travaux sera-t-il connu ?",
+          answer:
+            "Dès que nous avons étudié le projet et calculé les quantités. La durée dépend du système constructif retenu, du nombre de niveaux, de la saison des travaux de béton, du temps nécessaire au béton pour prendre sa résistance et de la rapidité des décisions en cours de chantier. Avant le démarrage, nous convenons de l’enchaînement des étapes et d’un objectif pour chacune ; si le projet évolue, nous revoyons le planning avec vous.",
+        },
+        {
+          question: "Que couvre la garantie ?",
+          answer:
+            "Les travaux réalisés par nos soins, pendant 12 mois. Les travaux d’une autre entreprise ne sont pas couverts ; lorsque nous reprenons un chantier commencé par d’autres, nous consignons donc l’état du bien avant de commencer.",
+        },
+        {
+          question: "Construisez-vous en dehors d’Erevan ?",
+          answer:
+            "Oui, nous travaillons dans toute l’Arménie. La distance jusqu’au terrain est prise en compte dans le chiffrage : la livraison des matériaux et l’organisation du chantier sur place influent sur le coût.",
         },
       ],
       primaryCta: "Voir les étapes de construction",
       secondaryCta: "Discuter d’une construction de maison",
-      seoTitle:
-        "Construction de maisons individuelles à Erevan et en Arménie | SHINEX",
+      seoTitle: "Construction de maisons individuelles en Arménie | SHINEX",
       seoDescription:
-        "Construction de maisons à Erevan et dans toute l’Arménie : étude du terrain et du projet, fondations, structure, réseaux techniques et étapes convenues.",
+        "Maison clé en main à Erevan et en Arménie : prix établi sur votre projet et fixé au contrat, paiement par étapes sans acompte, rapport photo chaque semaine.",
       workflow: [
-        "Étude du terrain et du projet",
-        "Préparation",
-        "Fondations et structure",
-        "Murs et toiture",
-        "Réseaux techniques",
-        "Finitions",
-        "Contrôle et livraison",
+        {
+          title: "Projet et terrain",
+          description:
+            "Nous étudions le projet, les plans de structure et le terrain : relief, accès des engins et points de raccordement aux réseaux.",
+        },
+        {
+          title: "Chiffrage et contrat",
+          description:
+            "Nous calculons les quantités à partir des plans, découpons la construction en étapes et précisons le contenu de chacune dans le contrat.",
+        },
+        {
+          title: "Préparation du terrain",
+          description:
+            "Nous dégageons le terrain, implantons les axes du bâtiment et réalisons le terrassement des fondations.",
+        },
+        {
+          title: "Fondations",
+          description:
+            "Nous posons le coffrage, mettons en place les armatures et coulons le béton selon le projet de structure.",
+        },
+        {
+          title: "Structure, murs et planchers",
+          description:
+            "Nous réalisons les éléments porteurs, montons les murs et coulons les planchers et les escaliers.",
+        },
+        {
+          title: "Toiture et mise hors d’eau",
+          description:
+            "Nous posons la toiture, les fenêtres et les portes extérieures pour que les réseaux et les finitions puissent avancer à l’intérieur.",
+        },
+        {
+          title: "Réseaux techniques",
+          description:
+            "Nous installons l’électricité, l’eau, l’évacuation, le chauffage et la ventilation selon les schémas convenus.",
+        },
+        {
+          title: "Finitions",
+          description:
+            "Nous réalisons le second œuvre et les finitions dans le périmètre fixé au contrat.",
+        },
+        {
+          title: "Contrôle et livraison",
+          description:
+            "Nous vérifions la maison avec vous, corrigeons les défauts constatés et vous remettons le bien.",
+        },
       ],
     }),
     hy: serviceContent({
       title: "Առանձնատների կառուցում Երևանում և ամբողջ Հայաստանում",
       shortDescription:
-        "Կառուցում ենք առանձնատներ՝ հողամասի և նախագծի ուսումնասիրությունից մինչև հիմք, հիմնական կառուցվածքներ, տանիք, ինժեներական համակարգեր և հարդարում։",
+        "Կառուցում ենք մասնավոր տներ բանալին ձեռքին Երևանում և Հայաստանի ցանկացած մարզում՝ հիմքից մինչև տանիք, ինժեներական համակարգեր և հարդարում։ Արժեքը հաշվարկում ենք նախագծով և գծագրերով, իսկ վերջնական գումարն ամրագրվում է պայմանագրում։",
       fullDescription:
-        "Կազմակերպում և վերահսկում ենք տան կառուցման փուլերը Երևանում և ամբողջ Հայաստանում՝ համաձայնեցված նախագծից մինչև ստուգում և հանձնում։ Աշխատանքների կազմն ու արժեքը կախված են հողամասից, նախագծից, ինչպես նաև աշխատանքների և հարդարման նախատեսված մակարդակից։",
+        "Ստանձնում ենք տան կառուցումն ամբողջությամբ կամ առանձին փուլերով՝ հողամասի նախապատրաստում, հիմք, կրող կառուցվածքներ, տանիք, ինժեներական ցանցեր և հարդարում։ Ընկերությունը նոր է, իսկ թիմն ունի շինարարության ոլորտում 10+ տարվա փորձ։ Աշխատանքների հերթականությունը որոշում է համաձայնեցված նախագիծը, և յուրաքանչյուր փուլ ձեզ հանձնում ենք առանձին։",
       includedWorks: [
-        "Հողամասի և նախագծի ուսումնասիրություն",
-        "Նախապատրաստական և կառուցվածքային աշխատանքներ",
-        "Ինժեներական լուծումներ և հարդարում",
+        "Հողամասի նախապատրաստում և հողային աշխատանքներ",
+        "Հիմք և երկաթբետոնե կառուցվածքներ",
+        "Պատեր, միջհարկային ծածկեր և աստիճաններ",
+        "Տանիք, պատուհաններ և մուտքի դռներ",
+        "Ներքին ցանցեր և հարդարման աշխատանքներ",
       ],
       suitableFor: [
         "Հողամասի սեփականատերերին, որոնք նախատեսում են առանձնատուն կառուցել",
+        "Արտերկրում ապրողներին, որոնք տուն են կառուցում Հայաստանում",
       ],
       customerTypes: [
         "Կա հողամաս և նախագիծ",
@@ -318,71 +737,144 @@ export const serviceTranslations = {
       estimateRequirements: [
         "Տան մոտավոր մակերես",
         "Հողամասի և նախագծի առկա նյութեր",
-        "Շինարարության և հարդարման նախատեսված մակարդակ",
+        "Պատրաստվածության ցանկալի փուլ",
       ],
       priceFactors: [
-        "Մակերես և հարկերի քանակ",
-        "Հողամասի պայմաններ",
-        "Կառուցվածքային և ինժեներական լուծումներ",
+        "Մակերես, հարկերի քանակ և նկուղի առկայություն",
+        "Հողամասի պայմաններ, այդ թվում՝ թեքությունը",
+        "Կառուցվածքային և ինժեներական լուծումներ՝ գծագրերից վերցված բետոնի, ամրանի և շարվածքի ծավալները",
+        "Տանիքի բարդություն և բացվածքների քանակ",
         "Շինարարության և հարդարման նախատեսված մակարդակ",
-        "Օբյեկտի գտնվելու վայր և տեղափոխման պայմաններ",
+        "Օբյեկտի գտնվելու վայր, նյութերի առաքում և տեղափոխման պայմաններ",
+      ],
+      guideSections: [
+        {
+          title: "Ինչ է ներառում տան շինարարությունը բանալին ձեռքին",
+          paragraphs: [
+            "Բանալին ձեռքին կառուցումը ներառում է ամբողջ ճանապարհը՝ առաջին հողային աշխատանքներից մինչև ներքին ինժեներական համակարգերով, ցանցերին միացման նախապատրաստմամբ և պատրաստի հարդարումով տուն։ Բոլոր փուլերը՝ հիմքը, շարվածքը, տանիքը և ինժեներական աշխատանքները, համակարգում ենք մենք՝ ներառյալ դրանց ժամկետներն ու հերթականությունը։",
+            "Աշխատանքը բաժանում ենք փուլերի, և յուրաքանչյուրն ունի աշխատանքների իր ցանկն ու ընդունումը։ Սովորաբար սահմանները հետևյալն են՝ հիմք, պատեր և միջհարկային ծածկեր, տանիք և պատուհաններ, ինժեներական համակարգեր, հարդարում։",
+          ],
+        },
+        {
+          title: "Ինչ որոշումներ եք կայացնում դուք յուրաքանչյուր փուլում",
+          paragraphs: [
+            "Շինարարությունն ավելի հարթ է ընթանում և քիչ վերափոխումներ է պահանջում, երբ պատվիրատուի որոշումները կայացված են համապատասխան փուլից առաջ։ Ահա թե ինչ են սովորաբար համաձայնեցնում նախապես․",
+          ],
+          items: [
+            "Նախագծային լուծումներ՝ տան դիրքը հողամասում, հարկերի քանակը, հատակագիծը և պատրաստվածության վերջնական փուլը։",
+            "Նախապատրաստում՝ նյութերի պահեստավորման տեղը և դեպի շինհրապարակ մուտքը։",
+            "Հիմք՝ կլինի՞ նկուղ կամ ցոկոլային հարկ, և որտեղով կանցնեն հաղորդակցուղիների մուտքերը, որոնք դրվում են նախապես։",
+            "Պատեր և բացվածքներ՝ պատերի նյութը, բացվածքների չափերը, աստիճանը, պատշգամբների և տեռասների ելքերը։",
+            "Տանիք՝ տանիքի տեսակն ու ծածկը, ջերմամեկուսացումը, ջրահեռացումը և ձեղնահարկը, եթե այն նախատեսված է։",
+            "Ինժեներական համակարգեր՝ վարդակների, անջատիչների և սանտեխնիկայի տեղերը, ջեռուցման համակարգը և կաթսայի տեղը։",
+            "Հարդարում՝ ճակատի և ներքին տարածքների նյութերը, ով է դրանք գնում և ինչ ծավալով։",
+            "Հանձնում՝ տան համատեղ զննման օրը և դիտողությունների վերացման կարգը։",
+          ],
+        },
+        {
+          title: "Մոնոլիտ, բլոկ թե քար․ ինչից կառուցել կարկասն ու պատերը",
+          paragraphs: [
+            "Մասնավոր տան համար սովորաբար ընտրում են երկու սխեմայից մեկը՝ մոնոլիտ երկաթբետոնե կարկաս բլոկե կամ քարե լցման պատերով կամ քարից ու բլոկից կրող պատեր՝ մոնոլիտ գոտիներով և ծածկերով։ Ընտրությունը կախված է նախագծից և կոնստրուկտորի որոշումից․ մենք կառուցում ենք կոնստրուկտիվ նախագծի համաձայն և առանց նախագծողի չենք փոխում կրող լուծումները։",
+          ],
+        },
+        {
+          title: "Փաստաթղթեր մինչև մեկնարկը և ստուգումներ շինհրապարակում",
+          paragraphs: [
+            "Նախագծին և թույլտվության փաստաթղթերին ներկայացվող պահանջները կախված են հողամասից, ուստի մինչև աշխատանքների մեկնարկը ձեզ հետ ճշտում ենք, թե որ փաստաթղթերն արդեն կան, և գծագրերը համեմատում ենք հողամասի հետ։ Օբյեկտում աշխատելու համար պետք են նախագծի ճարտարապետական և կոնստրուկտիվ բաժինները, ինժեներական ցանցերի սխեմաները և միացման կետերի տվյալները։",
+            "Թաքնված աշխատանքները ստուգում ենք մինչև դրանց փակվելը՝ յուրաքանչյուր բետոնացումից առաջ ամրանավորումը, կաղապարամածը և ներդրվող տարրերը՝ գծագրերով, շարվածքի և մոնտաժի ժամանակ՝ նիշերը, ուղղաձիգությունը և երկրաչափությունը։ Օբյեկտից ամենշաբաթյա լուսանկարներն ու տեսանյութերը ցույց են տալիս նաև այն, ինչը հետո կմնա բետոնի ու հարդարման տակ, իսկ փուլը համարվում է ավարտված համատեղ ընդունումից հետո։",
+          ],
+        },
+        {
+          title: "Եթե ապրում եք արտերկրում",
+          paragraphs: [
+            "Տուն Հայաստանում կարելի է կառուցել նաև այլ երկրում ապրելով։ Վերևում նշված շաբաթական հաշվետվությունները թույլ են տալիս հետևել շինարարությանը առանց ճամփորդելու, իսկ ընթացիկ հարցերը լուծում ենք WhatsApp-ով՝ նյութերն ու մանրամասները համաձայնեցնելով լուսանկարներով։",
+            "Գումարը փոխանցում եք միայն կատարված փուլի համար, կանխավճար պետք չէ։",
+          ],
+        },
       ],
       faq: [
         {
-          question: "Ինչի՞ց սկսել, եթե հողամաս կա, բայց նախագիծ չկա։",
+          question: "Որքա՞ն արժե տուն կառուցելը։",
           answer:
-            "Պատրաստեք հողամասի տվյալներն ու նշեք տան ցանկալի մակերեսը։ Սկզբում պետք է որոշել տան պահանջներն ու նախագծային աշխատանքների կազմը, ապա գնահատել շինարարության փուլերը։",
+            "Գինը «մետրով» նախապես չենք նշում, քանի որ այն ճշգրիտ չի լինի։ Ուղարկեք նախագիծը կամ էսքիզը, և նախահաշիվը կկազմենք ծավալներով։ Պայմանագիրը ստորագրելուց հետո արժեքը վերանայվում է միայն աշխատանքների կազմը փոխելիս, օրինակ՝ եթե որոշեք ավելացնել ձեղնահարկ, և յուրաքանչյուր նման փոփոխություն ձեզ հետ համաձայնեցնում ենք գրավոր։",
         },
         {
-          question: "Հնարավո՞ր է տունը կառուցել փուլերով։",
+          question:
+            "Կարելի՞ է փոխել պատերի նյութը, եթե նախագիծն արդեն պատրաստ է։",
           answer:
-            "Փուլերը որոշվում են նախագծով և աշխատանքների տեխնոլոգիական հերթականությամբ։ Նախապես քննարկում ենք՝ ինչ վիճակում ավարտել յուրաքանչյուր փուլը և ինչ է անհրաժեշտ շարունակելու համար։",
+            "Միայն նախագծողի միջոցով։ Պատերի նյութն ազդում է բեռնվածքների, հիմքի և սեյսմիկ հաշվարկի վրա, ուստի փոփոխությունը նախ արտացոլվում է նախագծում, իսկ հետո վերահաշվարկում ենք նախահաշիվը։",
         },
         {
-          question: "Ի՞նչ է ներառում տան ամբողջական կառուցումը։",
+          question: "Հողամաս կա, նախագիծ չկա․ ինչի՞ց սկսել։",
           answer:
-            "Ցանկը կարող է ընդգրկել հողամասի նախապատրաստումը, հիմքը, կրող կառուցվածքները, պատերը, տանիքը, ինժեներական համակարգերն ու հարդարումը։ Նախագծումը, նյութերը և պատրաստվածության աստիճանը հստակեցվում են առանձին։",
+            "Նախագծման առաջադրանքից՝ քանի սենյակ, քանի հարկ և ինչ մակերեսով տուն է պետք։ Առանց նախագծի կառուցման ճշգրիտ արժեքը հնարավոր չէ հաշվել, բայց էսքիզով և մակերեսով արդեն կարելի է քննարկել տեխնոլոգիան և աշխատանքների հերթականությունը։",
+        },
+        {
+          question: "Ե՞րբ պարզ կլինի շինարարության ժամանակացույցը։",
+          answer:
+            "Երբ ուսումնասիրենք նախագիծը և հաշվենք ծավալները։ Ժամկետը կախված է ընտրված տեխնոլոգիայից, հարկերի քանակից, բետոնային աշխատանքների սեզոնից, բետոնի ամրություն հավաքելու համար անհրաժեշտ ժամանակից և նրանից, թե որքան արագ են համաձայնեցվում որոշումները շինարարության ընթացքում։ Մեկնարկից առաջ համաձայնեցնում ենք փուլերի հերթականությունը և յուրաքանչյուրի համար կողմնորոշիչները, իսկ նախագծի փոփոխության դեպքում ժամանակացույցը վերանայում ենք՝ ձեզ հետ համաձայնեցնելով։",
+        },
+        {
+          question: "Ինչի՞ վրա է տարածվում երաշխիքը։",
+          answer:
+            "Մեր կատարած աշխատանքների վրա՝ 12 ամիս։ Այլ կապալառուի աշխատանքները երաշխիքով չեն ծածկվում, ուստի ուրիշի սկսած շինարարությունը շարունակելիս նախ արձանագրում ենք օբյեկտի վիճակը։",
+        },
+        {
+          question: "Կառուցու՞մ եք Երևանից դուրս։",
+          answer:
+            "Այո, աշխատում ենք ամբողջ Հայաստանում։ Հողամասի հեռավորությունը հաշվի ենք առնում հաշվարկում, քանի որ դրանից են կախված նյութերի առաքումը և աշխատանքների կազմակերպումը տեղում։",
         },
       ],
       primaryCta: "Դիտել կառուցման փուլերը",
       secondaryCta: "Քննարկել տան կառուցումը",
-      seoTitle: "Առանձնատների կառուցում Երևանում և ամբողջ Հայաստանում | SHINEX",
+      seoTitle: "Առանձնատների և մասնավոր տների կառուցում Երևանում | SHINEX",
       seoDescription:
-        "Առանձնատների կառուցում Երևանում և ամբողջ Հայաստանում՝ հողամասի ու նախագծի ուսումնասիրությունից մինչև հիմք, կառուցվածքներ, ինժեներական համակարգեր և հանձնում։",
+        "Մասնավոր տան կառուցում բանալին ձեռքին Երևանում և Հայաստանում՝ գինը պայմանագրով, վճարում փուլերով առանց կանխավճարի, ամենշաբաթյա լուսանկարային հաշվետվություն։",
       workflow: [
         {
-          title: "Հողամասի և նախագծի ուսումնասիրություն",
+          title: "Նախագիծ և հողամաս",
           description:
-            "Ստուգում ենք առկա տվյալները և հաստատում աշխատանքների մեկնարկային պայմանները։",
+            "Ուսումնասիրում ենք նախագիծը, կոնստրուկտիվ գծագրերը և հողամասը՝ ռելիեֆը, տեխնիկայի մուտքը, ցանցերին միանալու կետերը։",
         },
         {
-          title: "Հողային աշխատանքներ և հիմքի կառուցում",
+          title: "Հաշվարկ և պայմանագիր",
           description:
-            "Կատարում ենք նախապատրաստումը և հիմքի աշխատանքները՝ համաձայնեցված նախագծով։",
+            "Գծագրերով հաշվում ենք ծավալները, շինարարությունը բաժանում փուլերի և պայմանագրում նշում յուրաքանչյուրի կազմը։",
         },
         {
-          title: "Կրող կառուցվածքներ, արտաքին պատեր և միջնապատեր",
+          title: "Հողամասի նախապատրաստում",
           description:
-            "Կառուցում ենք տան հիմնական ծավալը և ներքին բաժանումները։",
+            "Մաքրում ենք տարածքը, նշում շենքի առանցքները և կատարում հողային աշխատանքներ հիմքի համար։",
         },
         {
-          title: "Տանիք, դռներ և պատուհաններ",
+          title: "Հիմք",
           description:
-            "Տեղադրում ենք տանիքը, դռներն ու պատուհանները՝ շենքը հաջորդ աշխատանքային փուլերին պատրաստելու համար։",
+            "Տեղադրում ենք կաղապարամածը, կապում ամրանը և բետոնացնում՝ կոնստրուկտիվ նախագծին համապատասխան։",
+        },
+        {
+          title: "Կարկաս, պատեր և ծածկեր",
+          description:
+            "Կառուցում ենք կրող կառուցվածքները, շարում պատերը, բետոնացնում միջհարկային ծածկերն ու աստիճանները։",
+        },
+        {
+          title: "Տանիք և արտաքին եզրագծի փակում",
+          description:
+            "Տեղադրում ենք տանիքը, պատուհաններն ու մուտքի դռները, որպեսզի ներսում հնարավոր լինի շարունակել ինժեներական և հարդարման աշխատանքները։",
         },
         {
           title: "Ինժեներական համակարգեր",
           description:
-            "Տեղադրում ենք էլեկտրականության, ջրամատակարարման, կոյուղու, ջեռուցման և օդափոխության համաձայնեցված լուծումները։",
+            "Անցկացնում ենք էլեկտրականությունը, ջրամատակարարումը, կոյուղին, ջեռուցումն ու օդափոխությունը՝ համաձայնեցված սխեմաներով։",
         },
         {
-          title: "Արտաքին և ներքին հարդարում",
-          description: "Ավարտում ենք նախատեսված հարդարման աշխատանքները։",
+          title: "Հարդարում",
+          description:
+            "Կատարում ենք նախնական և վերջնական հարդարումը՝ պայմանագրում նշված ծավալով։",
         },
         {
           title: "Ստուգում և հանձնում",
           description:
-            "Ձեզ հետ ստուգում ենք կատարված աշխատանքները և հանձնում պատրաստի օբյեկտը։",
+            "Ստուգում ենք տունը ձեզ հետ միասին, վերացնում հայտնաբերված թերությունները և հանձնում օբյեկտը։",
         },
       ],
     }),
@@ -1507,432 +1999,701 @@ export const serviceTranslations = {
   },
   monolithicWork: {
     ru: serviceContent({
-      seoTitle: "Монолитные работы в Армении | SHINEX",
+      seoTitle: "Монолитное строительство в Ереване и Армении | SHINEX",
       seoDescription:
-        "Монолитные работы в Ереване и Армении: опалубка, армирование и бетонирование по конструктивному проекту. Для сметы изучаем чертежи, объёмы и доступ к участку.",
+        "Монолитное строительство в Ереване и по всей Армении: фундаменты, каркас, перекрытия и стены по конструктивному проекту. Цену по чертежам закрепляем в договоре.",
+      title: "Монолитное строительство и монолитные работы",
+      shortDescription:
+        "Выполняем монолитное строительство в Ереване и по всей Армении: фундаменты, монолитный каркас, перекрытия, стены и лестницы по конструктивному проекту. Стоимость рассчитываем по чертежам и закрепляем в договоре.",
+      fullDescription:
+        "Берём монолитную часть объекта целиком — от фундамента до последнего перекрытия — и выполняем её этап за этапом по конструктивным чертежам.",
+      includedWorks: [
+        "Фундаментные плиты и ленточные фундаменты",
+        "Монолитный каркас: колонны и ригели",
+        "Плиты перекрытия и покрытия",
+        "Несущие стены, диафрагмы жёсткости и лестницы",
+        "Антисейсмические пояса для домов из блоков и камня",
+      ],
+      suitableFor: [
+        "Частным заказчикам и компаниям, которые возводят здание с железобетонными конструкциями",
+      ],
+      customerTypes: [
+        "Частный заказчик, который строит монолитный дом",
+        "Застройщик или компания с коммерческим объектом",
+        "Архитектурный проект готов, конструктивный ещё в работе",
+        "Нужна только часть работ, например фундамент или перекрытия",
+      ],
+      priceFactors: [
+        "Объём бетона и количество арматуры по каждой конструкции",
+        "Площадь и сложность опалубки: криволинейные элементы, консоли, лестницы",
+        "Типы конструкций: плиты, колонны, стены, лестницы",
+        "Этажность и высота бетонирования",
+        "Подготовленность основания",
+        "Способ подачи бетона, подъезд для бетоновоза и бетононасоса",
+      ],
+      estimateRequirements: [
+        "Конструктивные чертежи со схемами армирования",
+        "Спецификации или ведомость объёмов, если есть",
+        "Адрес или район участка",
+        "Фото участка и текущей стадии работ",
+      ],
+      workflow: [
+        {
+          title: "Изучение чертежей",
+          description:
+            "Разбираем конструктивный проект, определяем объёмы по каждому элементу и уточняем узлы, которые неясны из чертежей. При необходимости выезжаем на участок, чтобы увидеть основание и подъезд.",
+        },
+        {
+          title: "Смета и договор",
+          description:
+            "Готовим поэтапную смету. Состав работ, цена и порядок приёмки вносятся в договор до выхода на объект.",
+        },
+        {
+          title: "Работы по этапам",
+          description:
+            "Ведём этапы в порядке, заданном проектом: сначала фундамент, затем каркас и перекрытия поэтажно, после — лестницы и остальные элементы.",
+        },
+        {
+          title: "Приёмка этапа",
+          description:
+            "Показываем завершённый этап; к следующему переходим после вашей приёмки.",
+        },
+      ],
+      guideSections: [
+        {
+          title: "Что такое монолитный каркас и где он применяется",
+          paragraphs: [
+            "Монолитный каркас — несущая система здания из железобетона, который заливают прямо на объекте в опалубку с уложенной арматурой. Колонны, ригели, плиты и стены работают как единая конструкция.",
+            "В частных домах и небольших коммерческих зданиях монолит применяют для фундаментов, плит перекрытий, колонн, стен, диафрагм жёсткости и лестничных маршей. Класс бетона, армирование и сечения определяет конструктивный проект с учётом сейсмических норм Армении; на объекте выполняется то, что заложено в чертежах.",
+          ],
+        },
+        {
+          title: "Монолит или блоки: как выбирают конструктивную схему",
+          paragraphs: [
+            "Выбор между монолитным каркасом и несущими стенами из блоков или камня зависит от этажности, планировки, пролётов и грунтов участка. Армения — сейсмически активный регион, поэтому схему и узлы рассчитывает проектировщик, а не подрядчик на месте.",
+            "Монолитный каркас обычно рассматривают, когда нужны свободная планировка, большие проёмы, консоли или несколько этажей. Несущие стены из блоков встречаются в небольших домах с простой планировкой. Часто схемы сочетают: железобетонный каркас и заполнение стен туфом или блоками. Мы строим по схеме, выбранной в проекте, и объясним, как она влияет на объём и порядок работ.",
+          ],
+        },
+        {
+          title: "Технология монолитных работ по шагам",
+          paragraphs: [
+            "Последовательность одна и та же для фундамента, колонн и перекрытий; меняются опалубка, объёмы и разбивка на захватки.",
+            "В пределах одной захватки бетон укладывают непрерывно, чтобы не возникли случайные холодные швы; рабочие швы располагают только там, где их допускает проект. После заливки бетон защищают летом от быстрого высыхания, зимой — от замерзания.",
+          ],
+          items: [
+            "Разбивка осей и отметок по проекту",
+            "Монтаж опалубки и проверка её геометрии",
+            "Вязка арматуры, закладные детали и защитный слой",
+            "Приёмка армирования до бетонирования",
+            "Укладка бетона и уплотнение вибратором",
+            "Уход за бетоном в жару и в холод",
+            "Распалубка после набора бетоном прочности, требуемой проектом и технологией",
+          ],
+        },
+        {
+          title: "Контроль качества на объекте",
+          paragraphs: [
+            "Самое важное в монолите потом скрыто внутри бетона, поэтому основные проверки проходят до заливки: диаметр и шаг арматуры, нахлёсты, толщина защитного слоя, положение закладных и гильз, размеры и устойчивость опалубки. Бетонировать начинаем только после того, как армирование сверено с чертежами.",
+            "После распалубки проверяем вертикальность колонн и стен, отметки и ровность плит. Каждую неделю вы получаете фото- и видеоотчёт.",
+          ],
+        },
+      ],
       faq: [
         {
-          question:
-            "Можно ли оценить монолитные работы только по площади дома?",
+          question: "Сколько стоит монолитное строительство?",
           answer:
-            "Для точной оценки нужны конструктивные чертежи и объёмы бетона, арматуры и опалубки. Одинаковая площадь дома не означает одинаковый объём монолитных конструкций.",
+            "Единой цены за квадратный метр у монолита нет: стоимость зависит от объёма и сложности конструкций в проекте. Цену называем после изучения чертежей, а не по телефону на глаз.",
         },
         {
-          question: "Что подготовить для обсуждения работ?",
+          question: "От чего зависит срок монолитных работ?",
           answer:
-            "Конструктивный проект, сведения об участке, готовности основания и доступе для техники. По этим данным уточняются состав и последовательность работ.",
-        },
-        {
-          question: "Можно ли прислать чертежи до выезда на объект?",
-          answer:
-            "Да, пришлите их в WhatsApp или на info@shinex.am. Для точной оценки нужны конструктивные чертежи и объёмы бетона, арматуры и опалубки.",
-        },
-        {
-          question: "Что делать, если конструктивного проекта ещё нет?",
-          answer:
-            "Точная оценка требует конструктивных чертежей и объёмов бетона, арматуры и опалубки. Архитектурный проект не заменяет конструктивный, поэтому конструктивную часть нужно подготовить до точной оценки. Имеющиеся чертежи можно прислать в WhatsApp или на info@shinex.am.",
+            "От объёма и числа этажей, количества захваток, перерывов на набор прочности бетона, которые задают проект и технология, от погоды и своевременных поставок бетона. Ориентировочный график этапов обсуждаем после изучения проекта.",
         },
         {
           question: "Как проходит оплата и какая даётся гарантия?",
           answer:
-            "Цена фиксируется в договоре и меняется только при изменении объёма работ, письменно. Оплата по этапам, без аванса. На выполненные нами работы действует гарантия 12 месяцев.",
-        },
-      ],
-      title: "Монолитные работы",
-      shortDescription:
-        "Устройство железобетонных конструкций по проектной документации.",
-      fullDescription:
-        "Выполняем монолитные конструктивные работы с соблюдением проектной геометрии, последовательности и контроля ключевых операций.",
-      includedWorks: [
-        "Подготовка и опалубка",
-        "Армирование",
-        "Бетонирование и контроль выполнения",
-      ],
-      suitableFor: [
-        "Заказчикам частного и коммерческого строительства с утверждённым конструктивным проектом",
-      ],
-      customerTypes: [
-        "Частный заказчик с конструктивным проектом",
-        "Застройщик или компания с коммерческим объектом",
-        "Есть архитектурный проект, конструктивного ещё нет",
-      ],
-      priceFactors: [
-        "Объёмы бетона, арматуры и опалубки",
-        "Виды и геометрия конструкций по проекту",
-        "Этажность и высота конструкций",
-        "Готовность основания",
-        "Доступ к участку для техники",
-      ],
-      estimateRequirements: [
-        "Конструктивные чертежи",
-        "Объёмы бетона, арматуры и опалубки",
-        "Расположение объекта и сведения об участке",
-        "Сведения о готовности основания и доступе для техники",
-      ],
-      workflow: [
-        {
-          title: "Проверка проекта и основания",
-          description:
-            "По конструктивным чертежам уточняем геометрию конструкций и последовательность работ, проверяем готовность основания и доступ для техники.",
+            "Аванс не берём: вы платите за каждый принятый этап. На выполненные нами работы действует гарантия 12 месяцев.",
         },
         {
-          title: "Опалубочные и арматурные работы",
-          description:
-            "Выполняем опалубку и армирование по конструктивному проекту и до бетонирования проверяем размеры и положение арматуры.",
+          question: "Что делать, если конструктивного проекта ещё нет?",
+          answer:
+            "Архитектурный проект показывает планировку, но не армирование и сечения, поэтому для монолита его недостаточно. Конструктивный раздел готовит проектировщик; пока он в работе, можно прислать архитектурные планы и заранее обсудить состав и последовательность работ.",
         },
         {
-          title: "Бетонирование",
-          description:
-            "Укладываем бетон в проверенную опалубку, соблюдая предусмотренную технологическую последовательность.",
+          question: "Можно ли заказать только фундамент или только каркас?",
+          answer:
+            "Да, можно поручить нам отдельный этап: фундамент, каркас, перекрытия или лестницы. Если до нас работал другой подрядчик, сначала осматриваем выполненные конструкции и сверяем их с проектом.",
         },
         {
-          title: "Контроль и распалубка",
-          description:
-            "Снимаем опалубку, когда это допускают требования проекта и технологии, и проверяем выполненные конструкции и их геометрию.",
+          question:
+            "Что выбрать для дома: монолитный каркас или стены из блоков?",
+          answer:
+            "Конструктивную схему выбирает проектировщик по параметрам участка и будущего дома. Монолитная часть есть при любом варианте — фундамент, антисейсмические пояса, перекрытия или полный каркас, — и эти работы мы можем выполнить.",
+        },
+        {
+          question: "Можно ли строить, если я живу за границей?",
+          answer:
+            "Да. Чертежи и вопросы обсуждаем в WhatsApp или по почте, каждую неделю присылаем фото и видео с объекта, а оплата идёт по принятым этапам — ход работ виден без личного присутствия.",
         },
       ],
     }),
     en: serviceContent({
+      seoTitle: "Monolithic Concrete Construction in Armenia | SHINEX",
       seoDescription:
-        "Reinforced concrete work in Armenia: formwork, reinforcement and concrete placement to structural drawings. Estimates based on quantities and site access.",
-      seoTitle: "Reinforced Concrete Construction in Armenia | SHINEX",
+        "Monolithic reinforced-concrete construction in Yerevan and across Armenia: foundations, frames, slabs and walls to structural drawings. Price fixed by contract.",
+      title: "Monolithic reinforced-concrete construction",
+      shortDescription:
+        "We carry out monolithic construction in Yerevan and across Armenia: foundations, reinforced-concrete frames, floor slabs, walls and stairs built to the structural design. The price is calculated from the drawings and fixed in the contract.",
+      fullDescription:
+        "We can take on the whole concrete part of a building, from the foundation to the last floor slab, and build it stage by stage to the structural drawings.",
+      includedWorks: [
+        "Raft and strip foundations",
+        "Concrete frame: columns and beams",
+        "Floor and roof slabs",
+        "Load-bearing walls, shear walls and stairs",
+        "Seismic ring beams for block and stone houses",
+      ],
+      suitableFor: [
+        "Private clients and companies putting up a building with reinforced-concrete structures",
+      ],
+      customerTypes: [
+        "A private client building a monolithic concrete house",
+        "A developer or company with a commercial project",
+        "The architectural design is ready; the structural design is still in progress",
+        "A single stage is needed: foundation, frame or slabs",
+      ],
+      priceFactors: [
+        "Concrete volume and reinforcement quantity for each element",
+        "Formwork area and complexity: curved elements, cantilevers, stairs",
+        "Structure types: slabs, columns, walls, stairs",
+        "Number of floors and pouring height",
+        "Readiness of the base",
+        "Concrete delivery method and access for concrete trucks and a concrete pump",
+      ],
+      estimateRequirements: [
+        "Structural drawings with reinforcement layouts",
+        "Schedules or a bill of quantities, if available",
+        "Site address or area",
+        "Photos of the site and the current stage of work",
+      ],
+      workflow: [
+        {
+          title: "Drawing review",
+          description:
+            "We go through the structural design, take off quantities for each element and clarify any details the drawings leave open. If needed, we visit the site to see the base and access.",
+        },
+        {
+          title: "Estimate and contract",
+          description:
+            "We prepare a stage-by-stage estimate. The scope, price and acceptance procedure are written into the contract before work starts on site.",
+        },
+        {
+          title: "Staged construction",
+          description:
+            "Stages follow the order set by the design: foundation first, then the frame and slabs floor by floor, then stairs and the remaining elements.",
+        },
+        {
+          title: "Stage acceptance",
+          description:
+            "We show you the finished stage and move on to the next one after your sign-off.",
+        },
+      ],
+      guideSections: [
+        {
+          title: "What a monolithic concrete frame is and where it is used",
+          paragraphs: [
+            "A monolithic frame is a building's load-bearing system made of reinforced concrete cast on site into formwork around the reinforcement. Columns, beams, slabs and walls act as a single structure.",
+            "In private houses and small commercial buildings, cast-in-place concrete is used for foundations, slabs, columns, load-bearing and shear walls, and staircases. Concrete class, reinforcement and section sizes are set by the structural design in line with Armenia's seismic codes; on site, the work follows what the drawings specify.",
+          ],
+        },
+        {
+          title:
+            "Concrete frame or blocks: how the structural system is chosen",
+          paragraphs: [
+            "Whether to use a concrete frame or load-bearing walls of block or stone depends on the number of floors, the layout, spans and ground conditions. Armenia is a seismically active region, so the system and its connections are calculated by the structural engineer, not decided by the contractor on site.",
+            "A concrete frame is usually considered when the design calls for an open layout, large openings, cantilevers or several floors. Load-bearing block walls are found in smaller houses with simple layouts. The two are often combined: a reinforced-concrete frame with tuff or block infill walls. We build to the system chosen in the design and can explain how it affects the scope and sequence of work.",
+          ],
+        },
+        {
+          title: "Concrete work step by step",
+          paragraphs: [
+            "The sequence is the same for foundations, columns and slabs; what changes is the formwork, the quantities and how the pours are divided.",
+            "Within one pour, concrete is placed continuously to avoid unplanned cold joints, and construction joints go only where the design permits them. After pouring, the concrete is protected from drying out too fast in summer and from frost in winter.",
+          ],
+          items: [
+            "Setting out axes and levels to the design",
+            "Erecting formwork and checking its geometry",
+            "Tying reinforcement, embedded items and cover",
+            "Reinforcement inspection before pouring",
+            "Placing and vibrating the concrete",
+            "Curing the concrete in heat and cold",
+            "Striking formwork once the concrete reaches the strength required by the design and technology",
+          ],
+        },
+        {
+          title: "Quality control on site",
+          paragraphs: [
+            "In concrete work, what matters most ends up hidden inside the concrete, so the key checks happen before the pour: bar diameter and spacing, laps, concrete cover, the position of embedded items and sleeves, and the dimensions and stability of the formwork. We start pouring only after the reinforcement has been checked against the drawings.",
+            "After striking, we check that columns and walls are plumb and verify levels and slab flatness. Every week you receive a photo and video report.",
+          ],
+        },
+      ],
       faq: [
         {
-          question: "Can concrete work be estimated from floor area alone?",
+          question: "How much does monolithic construction cost?",
           answer:
-            "An accurate estimate needs structural drawings and quantities for concrete, reinforcement and formwork. Buildings with the same floor area can require different structural quantities.",
+            "There is no single price per square metre for concrete work: the cost depends on the volume and complexity of the structures in the design. We give a price after reviewing the drawings, not a rough guess over the phone.",
         },
         {
-          question: "What should I provide to discuss the work?",
+          question: "What affects how long the concrete work takes?",
           answer:
-            "Structural drawings, site information, the condition of the prepared base and equipment access. These help establish the scope and sequence.",
-        },
-        {
-          question: "Can I send drawings before a site visit?",
-          answer:
-            "Yes, send them via WhatsApp or to info@shinex.am. An accurate estimate needs structural drawings and quantities for concrete, reinforcement and formwork.",
-        },
-        {
-          question: "What if there is no structural design yet?",
-          answer:
-            "An accurate estimate requires structural drawings and quantities for concrete, reinforcement and formwork. An architectural design does not replace the structural one, so the structural part needs to be prepared before an accurate estimate. You can send the drawings you already have via WhatsApp or to info@shinex.am.",
+            "The volume and number of floors, how many pours the work is split into, the curing breaks the design and technology require, the weather and timely concrete deliveries. We discuss an indicative schedule of stages after studying the design.",
         },
         {
           question: "How do payment and the warranty work?",
           answer:
-            "The price is fixed in the contract and changes only if the scope of work changes, in writing. Payment is made in stages, with no advance payment. The work we carry out has a 12-month warranty.",
-        },
-      ],
-      title: "Reinforced concrete construction",
-      shortDescription:
-        "Reinforced-concrete structures delivered to approved project documentation.",
-      fullDescription:
-        "We carry out reinforced concrete work according to the structural design, with attention to dimensions, construction sequence and the checks required at each stage.",
-      includedWorks: [
-        "Preparation and formwork",
-        "Reinforcement",
-        "Concrete placement and execution control",
-      ],
-      suitableFor: [
-        "Private and commercial clients with an approved structural design",
-      ],
-      customerTypes: [
-        "A private client with a structural design",
-        "A developer or company with a commercial project",
-        "An architectural design is ready, but there is no structural design yet",
-      ],
-      priceFactors: [
-        "Quantities of concrete, reinforcement and formwork",
-        "Types and geometry of the structures in the design",
-        "Number of floors and height of the structures",
-        "Readiness of the base",
-        "Equipment access to the site",
-      ],
-      estimateRequirements: [
-        "Structural drawings",
-        "Quantities of concrete, reinforcement and formwork",
-        "Property location and site information",
-        "Condition of the prepared base and equipment access",
-      ],
-      workflow: [
-        {
-          title: "Design and base review",
-          description:
-            "We use the structural drawings to confirm the geometry and work sequence, and check the prepared base and equipment access.",
+            "We take no advance payment: you pay for each stage after accepting it. The work we carry out has a 12-month warranty.",
         },
         {
-          title: "Formwork and reinforcement",
-          description:
-            "We carry out formwork and reinforcement to the structural design, checking dimensions and reinforcement position before concrete placement.",
+          question: "What if there is no structural design yet?",
+          answer:
+            "An architectural design shows the layout but not the reinforcement or section sizes, so on its own it cannot guide the concrete work. The structural part is prepared by a structural engineer; while it is in progress, you can send the architectural plans and we can talk through the order of work in advance.",
         },
         {
-          title: "Concrete placement",
-          description:
-            "Concrete is placed into the checked formwork following the required construction sequence.",
+          question: "Can I order only the foundation or only the frame?",
+          answer:
+            "Yes, you can hire us for a single stage: foundation, frame, slabs or stairs. If another contractor worked before us, we first inspect the existing structures and compare them with the design.",
         },
         {
-          title: "Inspection and striking",
-          description:
-            "We strike the formwork when the design and technical requirements allow, and inspect the completed structures and their geometry.",
+          question: "Concrete frame vs block walls: what suits my house?",
+          answer:
+            "The structural engineer picks the system based on the plot and the planned house. Every option includes concrete work, whether foundations, seismic ring beams, slabs or a full frame, and we can carry it out.",
+        },
+        {
+          question: "Can I build while living abroad?",
+          answer:
+            "Yes. We discuss drawings and questions via WhatsApp or email, send photos and videos from the site every week, and payment follows accepted stages, so you can follow progress without being there in person.",
         },
       ],
     }),
     de: serviceContent({
+      seoTitle: "Monolithischer Stahlbetonbau in Armenien | SHINEX",
       seoDescription:
-        "Stahlbetonarbeiten in Armenien: Schalung, Bewehrung und Betonieren nach Tragwerksplanung. Kostenschätzung anhand der Mengen, Pläne und Baustellenzufahrt.",
-      seoTitle: "Stahlbetonbau in Armenien | SHINEX",
+        "Monolithischer Stahlbetonbau in Eriwan und ganz Armenien: Fundamente, Skelett, Decken und Wände nach Tragwerksplanung. Preis nach Plänen, fest im Vertrag.",
+      title: "Monolithischer Stahlbetonbau",
+      shortDescription:
+        "Wir übernehmen monolithischen Stahlbetonbau in Eriwan und ganz Armenien: Fundamente, Stahlbetonskelett, Decken, Wände und Treppen nach der Tragwerksplanung. Den Preis berechnen wir anhand der Pläne und legen ihn im Vertrag fest.",
+      fullDescription:
+        "Wir übernehmen den gesamten Stahlbetonanteil eines Gebäudes, vom Fundament bis zur letzten Decke, und führen ihn Abschnitt für Abschnitt nach den Tragwerksplänen aus.",
+      includedWorks: [
+        "Bodenplatten und Streifenfundamente",
+        "Stahlbetonskelett: Stützen und Unterzüge",
+        "Geschoss- und Dachdecken",
+        "Tragende Wände, Aussteifungswände und Treppen",
+        "Ringanker zur Erdbebensicherung von Block- und Steinhäusern",
+      ],
+      suitableFor: [
+        "Privaten und gewerblichen Bauherren, die ein Gebäude mit Stahlbetonbauteilen errichten",
+      ],
+      customerTypes: [
+        "Privater Bauherr eines monolithischen Stahlbetonhauses",
+        "Bauträger oder Unternehmen mit einem Gewerbeobjekt",
+        "Der Architektenentwurf liegt vor, die Tragwerksplanung ist in Arbeit",
+        "Gesucht wird ein einzelner Abschnitt: Fundament, Skelett oder Decken",
+      ],
+      priceFactors: [
+        "Betonvolumen und Bewehrungsmenge je Bauteil",
+        "Schalungsfläche und -aufwand: gekrümmte Bauteile, Auskragungen, Treppen",
+        "Bauteilarten: Platten, Stützen, Wände, Treppen",
+        "Geschosszahl und Betonierhöhe",
+        "Vorbereitungsstand des Untergrunds",
+        "Art der Betonanlieferung, Zufahrt für Fahrmischer und Betonpumpe",
+      ],
+      estimateRequirements: [
+        "Tragwerkspläne mit Bewehrungsplänen",
+        "Stücklisten oder Mengenaufstellung, falls vorhanden",
+        "Adresse oder Gegend des Grundstücks",
+        "Fotos vom Grundstück und vom aktuellen Bauabschnitt",
+      ],
+      workflow: [
+        {
+          title: "Planprüfung",
+          description:
+            "Wir arbeiten die Tragwerksplanung durch, ermitteln die Mengen je Bauteil und klären Details, die aus den Plänen nicht eindeutig hervorgehen. Bei Bedarf besichtigen wir das Grundstück, um Untergrund und Zufahrt zu sehen.",
+        },
+        {
+          title: "Kostenschätzung und Vertrag",
+          description:
+            "Wir erstellen eine nach Abschnitten gegliederte Kostenschätzung. Leistungsumfang, Preis und Abnahmeverfahren stehen im Vertrag, bevor die Arbeiten vor Ort beginnen.",
+        },
+        {
+          title: "Ausführung in Abschnitten",
+          description:
+            "Die Abschnitte folgen der Reihenfolge der Planung: zuerst das Fundament, dann Skelett und Decken Geschoss für Geschoss, danach Treppen und die übrigen Bauteile.",
+        },
+        {
+          title: "Abnahme des Abschnitts",
+          description:
+            "Wir zeigen Ihnen den fertigen Abschnitt; mit dem nächsten beginnen wir nach Ihrer Abnahme.",
+        },
+      ],
+      guideSections: [
+        {
+          title:
+            "Was ein monolithisches Stahlbetonskelett ist und wo es eingesetzt wird",
+          paragraphs: [
+            "Ein monolithisches Skelett ist das Tragwerk eines Gebäudes aus Stahlbeton, der direkt auf der Baustelle in die Schalung mit Bewehrung gegossen wird. Stützen, Träger, Decken und Wände wirken als ein zusammenhängendes Tragwerk.",
+            "In Privathäusern und kleineren Gewerbebauten wird Ortbeton für Fundamente, Geschossdecken, Stützen, tragende und aussteifende Wände sowie Treppen verwendet. Betonfestigkeitsklasse, Bewehrung und Querschnitte legt die Tragwerksplanung unter Berücksichtigung der armenischen Erdbebennormen fest; ausgeführt wird genau das, was in den Plänen steht.",
+          ],
+        },
+        {
+          title:
+            "Stahlbetonskelett oder Mauerwerk: wie das Tragsystem gewählt wird",
+          paragraphs: [
+            "Ob ein Stahlbetonskelett oder tragende Wände aus Blöcken oder Naturstein gewählt werden, hängt von Geschosszahl, Grundriss, Spannweiten und Baugrund ab. Armenien ist erdbebengefährdet, deshalb berechnet der Tragwerksplaner System und Anschlüsse, nicht der Bauunternehmer vor Ort.",
+            "Ein Stahlbetonskelett wird meist in Betracht gezogen, wenn offene Grundrisse, große Öffnungen, Auskragungen oder mehrere Geschosse geplant sind. Tragendes Blockmauerwerk findet man eher bei kleineren Häusern mit einfachem Grundriss. Häufig werden beide kombiniert: ein Stahlbetonskelett mit Ausfachung aus Tuff oder Blöcken. Wir bauen nach dem in der Planung gewählten System und erklären, wie es Umfang und Reihenfolge der Arbeiten beeinflusst.",
+          ],
+        },
+        {
+          title: "Stahlbetonarbeiten Schritt für Schritt",
+          paragraphs: [
+            "Die Abfolge ist für Fundament, Stützen und Decken gleich; es ändern sich Schalung, Mengen und die Einteilung der Betonierabschnitte.",
+            "Innerhalb eines Abschnitts wird ohne Unterbrechung betoniert, damit keine ungeplanten Kaltfugen entstehen; Arbeitsfugen liegen nur dort, wo die Planung sie zulässt. Nach dem Betonieren wird der Beton im Sommer vor zu schnellem Austrocknen und im Winter vor Frost geschützt.",
+          ],
+          items: [
+            "Abstecken von Achsen und Höhen nach Plan",
+            "Schalung stellen und Geometrie prüfen",
+            "Bewehrung binden, Einbauteile setzen, Betondeckung sichern",
+            "Abnahme der Bewehrung vor dem Betonieren",
+            "Einbringen und Verdichten des Betons mit Rüttler",
+            "Nachbehandlung des Betons bei Hitze und Kälte",
+            "Ausschalen, sobald der Beton die nach Planung und Technik erforderliche Festigkeit erreicht hat",
+          ],
+        },
+        {
+          title: "Qualitätskontrolle auf der Baustelle",
+          paragraphs: [
+            "Das Wichtigste im Stahlbetonbau verschwindet später im Beton, deshalb finden die zentralen Prüfungen vorher statt: Stabdurchmesser und Abstände, Übergreifungen, Betondeckung, Lage von Einbauteilen und Hülsen, Maße und Standsicherheit der Schalung. Betoniert wird erst, wenn die Bewehrung mit den Plänen abgeglichen ist.",
+            "Nach dem Ausschalen prüfen wir, ob Stützen und Wände lotrecht stehen, sowie Höhen und Ebenheit der Decken. Jede Woche erhalten Sie einen Foto- und Videobericht.",
+          ],
+        },
+      ],
       faq: [
         {
-          question:
-            "Lassen sich Betonarbeiten allein anhand der Bodenfläche schätzen?",
+          question: "Was kostet monolithischer Stahlbetonbau?",
           answer:
-            "Eine genaue Kostenschätzung erfordert Tragwerkspläne und Mengen für Beton, Bewehrung und Schalung. Gebäude mit gleicher Bodenfläche können unterschiedliche Mengen benötigen.",
+            "Einen einheitlichen Quadratmeterpreis gibt es nicht: Die Kosten hängen von Umfang und Komplexität der geplanten Bauteile ab. Einen Preis nennen wir nach Prüfung der Pläne, nicht als grobe Schätzung am Telefon.",
         },
         {
-          question:
-            "Welche Unterlagen sollte ich für ein Gespräch bereitstellen?",
+          question: "Wovon hängt die Dauer der Stahlbetonarbeiten ab?",
           answer:
-            "Tragwerkspläne, Grundstücksdaten, Angaben zum vorbereiteten Untergrund und zur Zufahrt für Geräte. So lassen sich Umfang und Ablauf festlegen.",
-        },
-        {
-          question: "Kann ich Pläne schon vor einem Termin vor Ort senden?",
-          answer:
-            "Ja, senden Sie sie per WhatsApp oder an info@shinex.am. Für eine genaue Kostenschätzung sind Tragwerkspläne und Mengen für Beton, Bewehrung und Schalung erforderlich.",
-        },
-        {
-          question: "Was ist, wenn noch keine Tragwerksplanung vorliegt?",
-          answer:
-            "Eine genaue Kostenschätzung erfordert Tragwerkspläne und Mengen für Beton, Bewehrung und Schalung. Ein Architektenentwurf ersetzt die Tragwerksplanung nicht, daher muss diese vor der genauen Schätzung erstellt werden. Vorhandene Pläne können Sie per WhatsApp oder an info@shinex.am senden.",
+            "Von Volumen und Geschosszahl, der Zahl der Betonierabschnitte, den von Planung und Technik vorgegebenen Pausen für die Festigkeitsentwicklung, vom Wetter und von pünktlichen Betonlieferungen. Einen vorläufigen Zeitplan der Abschnitte besprechen wir, nachdem wir die Unterlagen gesichtet haben.",
         },
         {
           question: "Wie sind Zahlung und Garantie geregelt?",
           answer:
-            "Der Preis wird im Vertrag festgeschrieben und ändert sich nur, wenn sich der Leistungsumfang ändert, und dies schriftlich. Die Zahlung erfolgt in Etappen, ohne Vorauszahlung. Auf die von uns ausgeführten Arbeiten gilt eine Garantie von 12 Monaten.",
-        },
-      ],
-      title: "Stahlbetonbau",
-      shortDescription:
-        "Stahlbetonkonstruktionen nach freigegebenen Projektunterlagen.",
-      fullDescription:
-        "Wir führen Stahlbetonarbeiten nach der Tragwerksplanung aus und achten auf Maße, Baufolge und die in jeder Phase nötigen Prüfungen.",
-      includedWorks: [
-        "Vorbereitung und Schalung",
-        "Bewehrung",
-        "Betonieren und Ausführungskontrolle",
-      ],
-      suitableFor: [
-        "Private und gewerbliche Auftraggeber mit freigegebener Tragwerksplanung",
-      ],
-      customerTypes: [
-        "Private Auftraggeber mit Tragwerksplanung",
-        "Bauträger oder Unternehmen mit einem Gewerbeobjekt",
-        "Der Architektenentwurf liegt vor, die Tragwerksplanung noch nicht",
-      ],
-      priceFactors: [
-        "Mengen für Beton, Bewehrung und Schalung",
-        "Art und Geometrie der geplanten Bauteile",
-        "Geschosszahl und Höhe der Bauteile",
-        "Vorbereitungsstand des Untergrunds",
-        "Baustellenzufahrt für Geräte",
-      ],
-      estimateRequirements: [
-        "Tragwerkspläne",
-        "Mengen für Beton, Bewehrung und Schalung",
-        "Standort des Objekts und Grundstücksdaten",
-        "Angaben zum vorbereiteten Untergrund und zur Zufahrt für Geräte",
-      ],
-      workflow: [
-        {
-          title: "Prüfung von Planung und Untergrund",
-          description:
-            "Anhand der Tragwerkspläne klären wir Geometrie und Arbeitsfolge und prüfen den vorbereiteten Untergrund sowie die Zufahrt für Geräte.",
+            "Wir verlangen keine Vorauszahlung: Sie bezahlen jeden Abschnitt nach der Abnahme. Auf die von uns ausgeführten Arbeiten gilt eine Garantie von 12 Monaten.",
         },
         {
-          title: "Schalung und Bewehrung",
-          description:
-            "Wir führen Schalung und Bewehrung nach der Tragwerksplanung aus und prüfen vor dem Betonieren Maße und Lage der Bewehrung.",
+          question: "Was ist, wenn noch keine Tragwerksplanung vorliegt?",
+          answer:
+            "Ein Architektenentwurf zeigt den Grundriss, aber weder Bewehrung noch Querschnitte; für Stahlbetonarbeiten reicht er daher nicht. Die Tragwerksplanung erstellt ein Tragwerksplaner; solange sie in Arbeit ist, können Sie die Architektenpläne senden und Umfang und Ablauf vorab mit uns besprechen.",
         },
         {
-          title: "Betonieren",
-          description:
-            "Der Beton wird in die geprüfte Schalung eingebracht, unter Einhaltung der vorgesehenen Arbeitsfolge.",
+          question:
+            "Kann ich nur das Fundament oder nur das Skelett beauftragen?",
+          answer:
+            "Ja, Sie können einen einzelnen Abschnitt beauftragen: Fundament, Skelett, Decken oder Treppen. Hat vorher ein anderes Unternehmen gearbeitet, besichtigen wir zuerst die vorhandenen Bauteile und gleichen sie mit der Planung ab.",
         },
         {
-          title: "Prüfung und Ausschalen",
-          description:
-            "Wir schalen aus, sobald es die Vorgaben von Planung und Technik zulassen, und prüfen die ausgeführten Bauteile und ihre Geometrie.",
+          question:
+            "Stahlbetonskelett oder Mauerwerk: was passt zu meinem Haus?",
+          answer:
+            "Das Tragsystem wählt der Tragwerksplaner anhand des Grundstücks und des geplanten Hauses. Jede Variante enthält Stahlbetonarbeiten, ob Fundament, Ringanker, Decken oder ein vollständiges Skelett, und diese können wir ausführen.",
+        },
+        {
+          question: "Kann ich bauen, wenn ich im Ausland lebe?",
+          answer:
+            "Ja. Pläne und Fragen besprechen wir per WhatsApp oder E-Mail, schicken jede Woche Fotos und Videos von der Baustelle, und bezahlt wird nach abgenommenen Abschnitten. So verfolgen Sie den Fortschritt, ohne vor Ort zu sein.",
         },
       ],
     }),
     fr: serviceContent({
+      seoTitle: "Construction monolithique en béton armé, Arménie | SHINEX",
       seoDescription:
-        "Travaux de béton armé en Arménie : coffrage, ferraillage et coulage selon les plans de structure. Devis selon les quantités et les conditions d’accès au chantier.",
-      seoTitle: "Construction en béton armé en Arménie | SHINEX",
+        "Construction monolithique en béton armé à Erevan et dans toute l’Arménie : fondations, ossature, dalles et murs selon les plans. Prix fixé dans le contrat.",
+      title: "Construction monolithique en béton armé",
+      shortDescription:
+        "Nous réalisons la construction monolithique à Erevan et dans toute l’Arménie : fondations, ossature en béton armé, dalles, murs et escaliers selon le projet de structure. Le prix est calculé d’après les plans et fixé dans le contrat.",
+      fullDescription:
+        "Nous pouvons prendre en charge toute la partie béton armé d’un bâtiment, des fondations à la dernière dalle, phase après phase et en suivant les plans de structure.",
+      includedWorks: [
+        "Radiers et semelles filantes",
+        "Ossature : poteaux et poutres",
+        "Dalles d’étage et de toiture",
+        "Murs porteurs, voiles de contreventement et escaliers",
+        "Chaînages parasismiques pour maisons en blocs ou en pierre",
+      ],
+      suitableFor: [
+        "Particuliers et entreprises qui construisent un bâtiment à structure en béton armé",
+      ],
+      customerTypes: [
+        "Un particulier qui fait construire sa maison",
+        "Un promoteur ou une entreprise avec un bâtiment commercial",
+        "Le projet architectural est prêt, le dossier structure est en cours",
+        "Une seule étape est nécessaire : fondations, ossature ou dalles",
+      ],
+      priceFactors: [
+        "Volume de béton et quantité d’armatures par ouvrage",
+        "Surface et complexité du coffrage : éléments courbes, porte-à-faux, escaliers",
+        "Types d’ouvrages : dalles, poteaux, murs, escaliers",
+        "Nombre d’étages et hauteur de coulage",
+        "État de préparation du support",
+        "Mode d’acheminement du béton, accès pour camion toupie et pompe à béton",
+      ],
+      estimateRequirements: [
+        "Plans de structure avec plans de ferraillage",
+        "Nomenclatures ou métré, si disponibles",
+        "Adresse ou secteur du terrain",
+        "Photos du terrain et de l’avancement actuel",
+      ],
+      workflow: [
+        {
+          title: "Étude des plans",
+          description:
+            "Nous analysons les plans de structure, établissons les quantités par ouvrage et clarifions les détails que les plans laissent ouverts. Si nécessaire, nous nous rendons sur le terrain pour voir le support et l’accès.",
+        },
+        {
+          title: "Devis et contrat",
+          description:
+            "Nous établissons un devis détaillé par étape. Le périmètre, le prix et la procédure de réception sont inscrits au contrat avant le démarrage des travaux.",
+        },
+        {
+          title: "Travaux par étapes",
+          description:
+            "Les étapes suivent l’ordre fixé par le projet : d’abord les fondations, puis l’ossature et les dalles étage par étage, ensuite les escaliers et les éléments restants.",
+        },
+        {
+          title: "Réception de l’étape",
+          description:
+            "Nous vous présentons l’étape terminée ; la suivante commence après votre réception.",
+        },
+      ],
+      guideSections: [
+        {
+          title:
+            "Qu’est-ce qu’une ossature monolithique et où l’utilise-t-on ?",
+          paragraphs: [
+            "Une ossature monolithique est la structure porteuse d’un bâtiment en béton armé coulé directement sur le chantier, dans un coffrage autour des armatures. Poteaux, poutres, dalles et murs travaillent comme un seul ouvrage.",
+            "Dans les maisons individuelles et les petits bâtiments commerciaux, le béton coulé en place sert aux fondations, aux dalles, aux poteaux, aux murs, aux voiles et aux escaliers. La classe du béton, le ferraillage et les sections sont définis par le projet de structure en tenant compte des normes sismiques arméniennes ; sur le chantier, on réalise ce que prévoient les plans.",
+          ],
+        },
+        {
+          title:
+            "Béton armé ou blocs : comment se choisit le système structurel",
+          paragraphs: [
+            "Le choix entre une ossature coulée en place et des murs porteurs en blocs ou en pierre dépend du nombre d’étages, du plan, des portées et du sol. L’Arménie est une région sismique : le système et ses liaisons sont donc calculés par l’ingénieur structure, et non décidés par l’entrepreneur sur place.",
+            "On envisage généralement une ossature lorsque le projet prévoit un plan ouvert, de grandes ouvertures, des porte-à-faux ou plusieurs étages. La maçonnerie porteuse en blocs se rencontre plutôt dans les petites maisons au plan simple. Les deux sont souvent combinés : ossature porteuse et remplissage en tuf ou en blocs. Nous construisons selon le système retenu au projet et pouvons expliquer son effet sur le volume et l’ordre des travaux.",
+          ],
+        },
+        {
+          title: "La mise en œuvre, étape par étape",
+          paragraphs: [
+            "La séquence est la même pour les fondations, les poteaux et les dalles ; ce qui change, ce sont le coffrage, les quantités et le découpage des coulages.",
+            "Dans une même phase, le béton est coulé sans interruption pour éviter les reprises non prévues ; les joints de reprise sont placés uniquement là où le projet les autorise. Après le coulage, le béton est protégé contre un séchage trop rapide en été et contre le gel en hiver.",
+          ],
+          items: [
+            "Implantation des axes et des niveaux selon le projet",
+            "Pose du coffrage et contrôle de sa géométrie",
+            "Ferraillage, pièces noyées et enrobage",
+            "Réception des armatures avant le coulage",
+            "Mise en place et vibration du béton",
+            "Cure du béton par temps chaud ou froid",
+            "Décoffrage une fois que le béton a atteint la résistance requise par le projet et la technique",
+          ],
+        },
+        {
+          title: "Le contrôle qualité sur le chantier",
+          paragraphs: [
+            "Dans un ouvrage coulé en place, l’essentiel finit caché dans le béton : les principaux contrôles ont donc lieu en amont — diamètre et espacement des barres, recouvrements, enrobage, position des pièces noyées et des fourreaux, dimensions et stabilité du coffrage. Nous ne bétonnons qu’après avoir vérifié le ferraillage par rapport aux plans.",
+            "Après le décoffrage, nous contrôlons l’aplomb des poteaux et des murs, les niveaux et la planéité des dalles. Chaque semaine, vous recevez un rapport photo et vidéo.",
+          ],
+        },
+      ],
       faq: [
         {
-          question:
-            "Peut-on estimer les travaux de béton à partir de la seule surface au sol ?",
+          question: "Combien coûte la construction monolithique ?",
           answer:
-            "Un devis précis nécessite des plans de structure et les quantités de béton, d’armatures et de coffrage. Des bâtiments de même surface au sol peuvent demander des quantités structurelles différentes.",
+            "Il n’existe pas de prix unique au mètre carré : le coût dépend du volume et de la complexité des ouvrages prévus au projet. Nous donnons un prix après étude des plans, et non une estimation approximative au téléphone.",
         },
         {
-          question: "Que dois-je fournir pour discuter des travaux ?",
+          question: "De quoi dépend la durée du chantier ?",
           answer:
-            "Les plans de structure, les informations sur le terrain, l’état du support préparé et l’accès des engins. Ils permettent de définir le périmètre et l’ordre des travaux.",
-        },
-        {
-          question: "Puis-je envoyer les plans avant une visite sur place ?",
-          answer:
-            "Oui, envoyez-les par WhatsApp ou à info@shinex.am. Un devis précis nécessite les plans de structure et les quantités de béton, d’armatures et de coffrage.",
-        },
-        {
-          question: "Que faire si le projet de structure n’existe pas encore ?",
-          answer:
-            "Un devis précis nécessite les plans de structure et les quantités de béton, d’armatures et de coffrage. Un projet architectural ne remplace pas le projet de structure : celui-ci doit être établi avant un devis précis. Vous pouvez envoyer les plans disponibles par WhatsApp ou à info@shinex.am.",
+            "Du volume et de la hauteur du bâtiment, du nombre de phases de coulage, des pauses de durcissement imposées par le projet et la technique, de la météo et de la régularité des livraisons de béton. Nous discutons d’un calendrier indicatif des étapes après avoir examiné le dossier.",
         },
         {
           question: "Comment se déroulent le paiement et la garantie ?",
           answer:
-            "Le prix est fixé dans le contrat et ne change que si le volume des travaux change, par écrit. Le paiement se fait par étapes, sans acompte. Les travaux que nous réalisons sont garantis 12 mois.",
-        },
-      ],
-      title: "Construction en béton armé",
-      shortDescription:
-        "Structures en béton armé réalisées selon les documents de projet approuvés.",
-      fullDescription:
-        "Nous réalisons les travaux de béton armé selon les plans de structure, en respectant les dimensions, l’ordre de construction et les contrôles nécessaires à chaque étape.",
-      includedWorks: [
-        "Préparation et coffrage",
-        "Ferraillage",
-        "Coulage du béton et contrôle d’exécution",
-      ],
-      suitableFor: [
-        "Clients particuliers et professionnels disposant d’un projet de structure approuvé",
-      ],
-      customerTypes: [
-        "Un particulier disposant d’un projet de structure",
-        "Un promoteur ou une entreprise avec un bâtiment commercial",
-        "Le projet architectural existe, mais pas encore le projet de structure",
-      ],
-      priceFactors: [
-        "Quantités de béton, d’armatures et de coffrage",
-        "Types et géométrie des ouvrages prévus au projet",
-        "Nombre d’étages et hauteur des ouvrages",
-        "Degré de préparation du support",
-        "Accès des engins au terrain",
-      ],
-      estimateRequirements: [
-        "Plans de structure",
-        "Quantités de béton, d’armatures et de coffrage",
-        "Emplacement du bâtiment et informations sur le terrain",
-        "État du support préparé et accès des engins",
-      ],
-      workflow: [
-        {
-          title: "Examen du projet et du support",
-          description:
-            "Les plans de structure permettent de préciser la géométrie et l’ordre des travaux ; nous vérifions le support préparé et l’accès des engins.",
+            "Nous ne demandons pas d’acompte : vous payez chaque étape après l’avoir réceptionnée. Les travaux que nous réalisons sont garantis 12 mois.",
         },
         {
-          title: "Coffrage et ferraillage",
-          description:
-            "Nous réalisons le coffrage et le ferraillage selon les plans de structure, puis contrôlons les dimensions et la position des armatures avant le coulage.",
+          question: "Que faire si le projet de structure n’existe pas encore ?",
+          answer:
+            "Un projet architectural montre le plan, mais ni le ferraillage ni les sections : il ne suffit donc pas pour bétonner. La partie structure est établie par un ingénieur structure ; en attendant, vous pouvez envoyer les plans architecturaux pour discuter à l’avance du périmètre et de l’enchaînement des travaux.",
         },
         {
-          title: "Coulage du béton",
-          description:
-            "Le béton est coulé dans le coffrage contrôlé, en respectant l’ordre d’exécution prévu.",
+          question:
+            "Puis-je commander uniquement les fondations ou l’ossature ?",
+          answer:
+            "Oui, vous pouvez nous confier une seule étape : fondations, ossature, dalles ou escaliers. Si une autre entreprise est intervenue avant nous, nous examinons d’abord les ouvrages existants et les comparons au projet.",
         },
         {
-          title: "Contrôle et décoffrage",
-          description:
-            "Nous décoffrons lorsque les exigences du projet et de la technique le permettent, puis contrôlons les ouvrages réalisés et leur géométrie.",
+          question: "Ossature ou murs en blocs : que choisir pour ma maison ?",
+          answer:
+            "C’est l’ingénieur qui choisit le système structurel, en fonction du terrain et de la future maison. Chaque option comporte une partie en béton armé, qu’il s’agisse des fondations, des chaînages parasismiques, des dalles ou d’une ossature complète, et nous pouvons la réaliser.",
+        },
+        {
+          question: "Peut-on faire construire en vivant à l’étranger ?",
+          answer:
+            "Oui. Nous échangeons sur les plans et vos questions par WhatsApp ou e-mail, envoyons chaque semaine photos et vidéos du chantier, et le paiement suit les étapes réceptionnées : vous suivez l’avancement sans être sur place.",
         },
       ],
     }),
     hy: serviceContent({
-      seoTitle: "Մոնոլիտ աշխատանքներ Հայաստանում | SHINEX",
+      seoTitle: "Մոնոլիտ շինարարություն Երևանում և Հայաստանում | SHINEX",
       seoDescription:
-        "Մոնոլիտ աշխատանքներ Երևանում և Հայաստանում՝ կաղապարում, ամրանավորում ու բետոնացում՝ ըստ նախագծի։ Նախահաշվի համար ուսումնասիրում ենք գծագրերը, ծավալներն ու տարածքի հասանելիությունը։",
+        "Մոնոլիտ շինարարություն Երևանում և ամբողջ Հայաստանում՝ հիմքեր, կարկաս, սալեր և պատեր ըստ կոնստրուկտիվ նախագծի։ Գինը՝ ըստ գծագրերի, ամրագրվում է պայմանագրում։",
+      title: "Մոնոլիտ շինարարություն և մոնոլիտ աշխատանքներ",
+      shortDescription:
+        "Իրականացնում ենք մոնոլիտ շինարարություն Երևանում և ամբողջ Հայաստանում՝ հիմքեր, մոնոլիտ կարկաս, միջհարկային սալեր, պատեր և աստիճաններ՝ ըստ կոնստրուկտիվ նախագծի։ Արժեքը հաշվարկում ենք գծագրերով և ամրագրում պայմանագրում։",
+      fullDescription:
+        "Վերցնում ենք օբյեկտի մոնոլիտ մասն ամբողջությամբ՝ հիմքից մինչև վերջին ծածկը, և կատարում այն փուլ առ փուլ՝ ըստ կոնստրուկտիվ գծագրերի։",
+      includedWorks: [
+        "Սալային և ժապավենային հիմքեր",
+        "Մոնոլիտ կարկաս՝ սյուներ և հեծաններ",
+        "Միջհարկային և տանիքի ծածկի սալեր",
+        "Կրող պատեր, կոշտության դիաֆրագմաներ և աստիճաններ",
+        "Հակասեյսմիկ գոտիներ բլոկե և քարե տների համար",
+      ],
+      suitableFor: [
+        "Մասնավոր պատվիրատուներին և ընկերություններին, որոնք կառուցում են երկաթբետոնե կառուցվածքներով շենք",
+      ],
+      customerTypes: [
+        "Մասնավոր պատվիրատու, որը կառուցում է մոնոլիտ տուն",
+        "Կառուցապատող կամ ընկերություն՝ առևտրային օբյեկտով",
+        "Ճարտարապետական նախագիծը պատրաստ է, կոնստրուկտիվը՝ դեռ մշակման փուլում",
+        "Անհրաժեշտ է աշխատանքների միայն մի մասը, օրինակ՝ հիմքը կամ սալերը",
+      ],
+      priceFactors: [
+        "Բետոնի ծավալը և ամրանի քանակը՝ յուրաքանչյուր կառուցվածքի համար",
+        "Կաղապարամածի մակերեսն ու բարդությունը՝ կորագիծ տարրեր, կոնսոլներ, աստիճաններ",
+        "Կառուցվածքների տեսակները՝ սալեր, սյուներ, պատեր, աստիճաններ",
+        "Հարկայնությունը և բետոնացման բարձրությունը",
+        "Հիմնատակի պատրաստվածությունը",
+        "Բետոնի մատակարարման եղանակը, բետոնատար մեքենայի և բետոնապոմպի մուտքը",
+      ],
+      estimateRequirements: [
+        "Կոնստրուկտիվ գծագրեր՝ ամրանավորման սխեմաներով",
+        "Սպեցիֆիկացիաներ կամ ծավալների ամփոփագիր, եթե կա",
+        "Հողամասի հասցեն կամ շրջանը",
+        "Հողամասի և աշխատանքների ընթացիկ փուլի լուսանկարներ",
+      ],
+      workflow: [
+        {
+          title: "Գծագրերի ուսումնասիրում",
+          description:
+            "Վերլուծում ենք կոնստրուկտիվ նախագիծը, որոշում ծավալները յուրաքանչյուր տարրի համար և ճշտում այն հանգույցները, որոնք գծագրերից պարզ չեն։ Անհրաժեշտության դեպքում այցելում ենք հողամաս՝ հիմնատակն ու մուտքը տեսնելու համար։",
+        },
+        {
+          title: "Նախահաշիվ և պայմանագիր",
+          description:
+            "Կազմում ենք փուլային նախահաշիվ։ Աշխատանքների կազմը, գինը և ընդունման կարգը գրանցվում են պայմանագրում՝ նախքան օբյեկտում աշխատանքներն սկսելը։",
+        },
+        {
+          title: "Աշխատանքներ ըստ փուլերի",
+          description:
+            "Փուլերն իրականացնում ենք նախագծով սահմանված հերթականությամբ՝ նախ հիմքը, ապա կարկասն ու սալերը՝ հարկ առ հարկ, հետո աստիճաններն ու մնացած տարրերը։",
+        },
+        {
+          title: "Փուլի ընդունում",
+          description:
+            "Ցույց ենք տալիս ավարտված փուլը․ հաջորդին անցնում ենք ձեր ընդունումից հետո։",
+        },
+      ],
+      guideSections: [
+        {
+          title: "Ի՞նչ է մոնոլիտ կարկասը և որտեղ է այն կիրառվում",
+          paragraphs: [
+            "Մոնոլիտ կարկասը շենքի կրող համակարգն է երկաթբետոնից, որը լցվում է անմիջապես օբյեկտում՝ ամրանով կաղապարամածի մեջ։ Սյուները, հեծանները, սալերն ու պատերն աշխատում են որպես մեկ ամբողջական կառուցվածք։",
+            "Մասնավոր տներում և փոքր առևտրային շենքերում մոնոլիտը կիրառում են հիմքերի, միջհարկային սալերի, սյուների, պատերի, կոշտության դիաֆրագմաների և աստիճանների համար։ Բետոնի դասը, ամրանավորումը և հատույթները որոշում է կոնստրուկտիվ նախագիծը՝ հաշվի առնելով Հայաստանի սեյսմիկ նորմերը, իսկ օբյեկտում կատարվում է գծագրերում դրվածը։",
+          ],
+        },
+        {
+          title: "Մոնոլի՞տ, թե՞ բլոկներ․ ինչպես է ընտրվում կոնստրուկտիվ սխեման",
+          paragraphs: [
+            "Մոնոլիտ կարկասի և բլոկից կամ քարից կրող պատերի միջև ընտրությունը կախված է հարկայնությունից, հատակագծից, թռիչքներից և հողամասի գրունտներից։ Հայաստանը սեյսմիկ ակտիվ տարածաշրջան է, ուստի սխեման և հանգույցները հաշվարկում է նախագծողը, ոչ թե կապալառուն տեղում։",
+            "Մոնոլիտ կարկասը սովորաբար դիտարկում են, երբ պետք են ազատ հատակագիծ, մեծ բացվածքներ, կոնսոլներ կամ մի քանի հարկ։ Բլոկից կրող պատերը հանդիպում են պարզ հատակագծով փոքր տներում։ Հաճախ սխեմաները համատեղում են՝ երկաթբետոնե կարկաս և պատերի լիցք տուֆից կամ բլոկներից։ Մենք կառուցում ենք նախագծում ընտրված սխեմայով և կբացատրենք, թե ինչպես է այն ազդում աշխատանքների ծավալի ու հերթականության վրա։",
+          ],
+        },
+        {
+          title: "Մոնոլիտ աշխատանքների տեխնոլոգիան՝ քայլ առ քայլ",
+          paragraphs: [
+            "Հերթականությունը նույնն է հիմքի, սյուների և սալերի համար․ փոխվում են կաղապարամածը, ծավալները և բետոնացման հատվածների բաժանումը։",
+            "Մեկ հատվածի սահմաններում բետոնը լցնում են անընդհատ, որպեսզի պատահական սառը կարեր չառաջանան, իսկ աշխատանքային կարերը տեղադրում են միայն այնտեղ, որտեղ դրանք թույլատրում է նախագիծը։ Լցնելուց հետո բետոնը պաշտպանում են ամռանը՝ արագ չորանալուց, ձմռանը՝ սառչելուց։",
+          ],
+          items: [
+            "Առանցքների և նիշերի նշում ըստ նախագծի",
+            "Կաղապարամածի տեղադրում և երկրաչափության ստուգում",
+            "Ամրանի կապում, ներդրվող տարրեր և պաշտպանիչ շերտ",
+            "Ամրանավորման ընդունում մինչև բետոնացումը",
+            "Բետոնի լցնում և խտացում վիբրատորով",
+            "Բետոնի խնամք շոգին և ցրտին",
+            "Կաղապարամածի հանում, երբ բետոնը հավաքում է նախագծով և տեխնոլոգիայով պահանջվող ամրությունը",
+          ],
+        },
+        {
+          title: "Որակի վերահսկում օբյեկտում",
+          paragraphs: [
+            "Մոնոլիտում ամենակարևորը հետո թաքնվում է բետոնի ներսում, ուստի հիմնական ստուգումներն անցկացվում են նախքան լցնելը՝ ամրանի տրամագիծն ու քայլը, վրադրումները, պաշտպանիչ շերտի հաստությունը, ներդրվող տարրերի և գիլզաների դիրքը, կաղապարամածի չափերն ու կայունությունը։ Բետոնացումը սկսում ենք միայն այն բանից հետո, երբ ամրանավորումը համեմատված է գծագրերի հետ։",
+            "Կաղապարամածը հանելուց հետո ստուգում ենք սյուների և պատերի ուղղաձիգությունը, նիշերը և սալերի հարթությունը։ Ամեն շաբաթ ստանում եք լուսանկար- և տեսահաշվետվություն։",
+          ],
+        },
+      ],
       faq: [
         {
-          question:
-            "Մոնոլիտ աշխատանքները կարելի՞ է գնահատել միայն տան մակերեսով։",
+          question: "Որքա՞ն արժե մոնոլիտ շինարարությունը։",
           answer:
-            "Ճշգրիտ գնահատման համար անհրաժեշտ են կառուցվածքային գծագրերը, բետոնի, ամրանի և կաղապարամածի ծավալները։ Նույն մակերեսով տները կարող են տարբեր քանակի մոնոլիտ կառուցվածքներ պահանջել։",
+            "Մոնոլիտի համար մեկ քառակուսի մետրի միասնական գին չկա․ արժեքը կախված է նախագծի կառուցվածքների ծավալից և բարդությունից։ Գինն անվանում ենք գծագրերն ուսումնասիրելուց հետո, ոչ թե հեռախոսով՝ աչքաչափով։",
         },
         {
-          question: "Ի՞նչ պատրաստել աշխատանքները քննարկելու համար։",
+          question: "Ինչի՞ց է կախված մոնոլիտ աշխատանքների ժամկետը։",
           answer:
-            "Կառուցվածքային նախագիծը, հողամասի տվյալները, հիմքի պատրաստվածության և տեխնիկայի մուտքի մասին տեղեկությունը։ Դրանք օգնում են ճշտել աշխատանքների կազմն ու հերթականությունը։",
+            "Ծավալից և հարկերի քանակից, բետոնացման հատվածների թվից, բետոնի ամրության հավաքման ընդմիջումներից, որոնք սահմանում են նախագիծը և տեխնոլոգիան, եղանակից և բետոնի ժամանակին մատակարարումից։ Փուլերի մոտավոր ժամանակացույցը քննարկում ենք նախագիծը վերլուծելուց հետո։",
         },
         {
-          question: "Կարելի՞ է գծագրերն ուղարկել մինչև տեղում այցելությունը։",
+          question: "Ինչպե՞ս է կատարվում վճարումը և ի՞նչ երաշխիք է տրվում։",
           answer:
-            "Այո, ուղարկեք դրանք WhatsApp-ով կամ info@shinex.am հասցեին։ Ճշգրիտ գնահատման համար անհրաժեշտ են կոնստրուկտիվ գծագրերը և բետոնի, ամրանի ու կաղապարի ծավալները։",
+            "Կանխավճար չենք վերցնում․ վճարում եք յուրաքանչյուր ընդունված փուլի համար։ Մեր կատարած աշխատանքների համար գործում է 12 ամսվա երաշխիք։",
         },
         {
           question: "Ի՞նչ անել, եթե կոնստրուկտիվ նախագիծ դեռ չկա։",
           answer:
-            "Ճշգրիտ գնահատման համար անհրաժեշտ են կոնստրուկտիվ գծագրերը և բետոնի, ամրանի ու կաղապարի ծավալները։ Ճարտարապետական նախագիծը չի փոխարինում կոնստրուկտիվին, ուստի մինչև ճշգրիտ գնահատումը պետք է պատրաստել կոնստրուկտիվ մասը։ Առկա գծագրերը կարող եք ուղարկել WhatsApp-ով կամ info@shinex.am հասցեին։",
+            "Ճարտարապետական նախագիծը ցույց է տալիս հատակագիծը, բայց ոչ ամրանավորումն ու հատույթները, ուստի մոնոլիտի համար այն բավարար չէ։ Կոնստրուկտիվ բաժինը պատրաստում է նախագծողը․ քանի դեռ այն մշակվում է, կարող եք ուղարկել ճարտարապետական հատակագծերը և նախապես քննարկել աշխատանքների կազմն ու հաջորդականությունը։",
         },
         {
-          question: "Ինչպիսի՞ն են վճարման և երաշխիքի պայմանները։",
+          question: "Կարելի՞ է պատվիրել միայն հիմքը կամ միայն կարկասը։",
           answer:
-            "Գինն ամրագրվում է պայմանագրում և փոխվում է միայն աշխատանքների ծավալի փոփոխության դեպքում՝ գրավոր։ Վճարումը կատարվում է ըստ փուլերի՝ առանց կանխավճարի։ Մեր կատարած աշխատանքների համար գործում է 12 ամսվա երաշխիք։",
-        },
-      ],
-      title: "Մոնոլիտ աշխատանքներ",
-      shortDescription:
-        "Երկաթբետոնե կառուցվածքների իրականացում՝ նախագծային փաստաթղթերով։",
-      fullDescription:
-        "Կատարում ենք մոնոլիտ կառուցվածքային աշխատանքներ՝ պահպանելով նախագծային երկրաչափությունն ու տեխնոլոգիական հաջորդականությունը և վերահսկելով աշխատանքի հիմնական փուլերը։",
-      includedWorks: [
-        "Նախապատրաստում և կաղապարում",
-        "Ամրանավորում",
-        "Բետոնացում և կատարման վերահսկում",
-      ],
-      suitableFor: [
-        "Հաստատված կոնստրուկտիվ նախագիծ ունեցող մասնավոր և առևտրային պատվիրատուներին",
-      ],
-      customerTypes: [
-        "Կոնստրուկտիվ նախագիծ ունեցող մասնավոր պատվիրատու",
-        "Կառուցապատող կամ ընկերություն՝ առևտրային օբյեկտով",
-        "Ճարտարապետական նախագիծը կա, կոնստրուկտիվը՝ դեռ ոչ",
-      ],
-      priceFactors: [
-        "Բետոնի, ամրանի և կաղապարի ծավալները",
-        "Կառուցվածքների տեսակներն ու երկրաչափությունը՝ ըստ նախագծի",
-        "Հարկայնությունը և կառուցվածքների բարձրությունը",
-        "Հիմքի պատրաստվածությունը",
-        "Տեխնիկայի մուտքը հողամաս",
-      ],
-      estimateRequirements: [
-        "Կոնստրուկտիվ գծագրերը",
-        "Բետոնի, ամրանի և կաղապարի ծավալները",
-        "Օբյեկտի գտնվելու վայրը և հողամասի տվյալները",
-        "Տեղեկություններ հիմքի պատրաստվածության և տեխնիկայի մուտքի մասին",
-      ],
-      workflow: [
-        {
-          title: "Նախագծի և հիմքի ստուգում",
-          description:
-            "Կոնստրուկտիվ գծագրերով ճշտում ենք կառուցվածքների երկրաչափությունն ու աշխատանքների հերթականությունը, ստուգում հիմքի պատրաստվածությունն ու տեխնիկայի մուտքը։",
+            "Այո, կարող եք մեզ վստահել առանձին փուլ՝ հիմք, կարկաս, սալեր կամ աստիճաններ։ Եթե մինչ այդ աշխատել է այլ կապալառու, նախ զննում ենք կատարված կառուցվածքները և համեմատում նախագծի հետ։",
         },
         {
-          title: "Կաղապար և ամրան",
-          description:
-            "Կաղապարումն ու ամրանավորումը կատարում ենք ըստ կոնստրուկտիվ նախագծի և մինչև բետոնացումը ստուգում չափերն ու ամրանի դիրքը։",
+          question: "Տան համար ո՞րն ընտրել՝ մոնոլիտ կարկաս, թե՞ բլոկե պատեր։",
+          answer:
+            "Կոնստրուկտիվ սխեման ընտրում է նախագծողը՝ հողամասի և ապագա տան պարամետրերով։ Ցանկացած տարբերակում կա մոնոլիտ մաս՝ հիմք, հակասեյսմիկ գոտիներ, սալեր կամ ամբողջական կարկաս, և այդ աշխատանքները կարող ենք կատարել։",
         },
         {
-          title: "Բետոնացում",
-          description:
-            "Բետոնը լցնում ենք ստուգված կաղապարի մեջ՝ պահպանելով նախատեսված տեխնոլոգիական հաջորդականությունը։",
-        },
-        {
-          title: "Վերահսկում և ապակաղապարում",
-          description:
-            "Ապակաղապարում ենք, երբ դա թույլ են տալիս նախագծի և տեխնոլոգիայի պահանջները, և ստուգում ստացված կառուցվածքներն ու դրանց երկրաչափությունը։",
+          question: "Կարելի՞ է կառուցել, եթե ապրում եմ արտերկրում։",
+          answer:
+            "Այո։ Գծագրերն ու հարցերը քննարկում ենք WhatsApp-ով կամ էլ. փոստով, ամեն շաբաթ ուղարկում ենք լուսանկարներ և տեսանյութեր օբյեկտից, իսկ վճարումը կատարվում է ընդունված փուլերով․ աշխատանքների ընթացքը տեսանելի է առանց անձնական ներկայության։",
         },
       ],
     }),

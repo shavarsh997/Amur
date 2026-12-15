@@ -6,9 +6,9 @@ const dictionary = {
   metadata: {
     title: "Entreprise de construction et de rénovation en Arménie — SHINEX",
     description:
-      "SHINEX construit des maisons, rénove des logements et des locaux professionnels et conçoit des intérieurs à Erevan et dans toute l’Arménie. Parlons de votre projet.",
+      "SHINEX construit des maisons, rénove des logements et des locaux professionnels et conçoit des intérieurs à Erevan et dans toute l’Arménie. Parlons-en.",
     manifestDescription:
-      "Entreprise de construction en Arménie : construction de maisons individuelles, rénovation d’appartements et de locaux professionnels, aménagement intérieur.",
+      "Entreprise de construction en Arménie : maisons individuelles et gros œuvre en béton armé, rénovation d’appartements et de locaux professionnels, aménagement intérieur.",
   },
   nav: {
     home: "Accueil",
@@ -60,6 +60,7 @@ const dictionary = {
       faq: "Questions fréquentes",
       requestEstimate: "Demander une première estimation",
       relatedProjects: "Projets similaires",
+      guideTitle: "Le service en détail",
     },
   },
   projects: {
@@ -852,6 +853,8 @@ const dictionary = {
     title: "À propos : rénovation et construction en Arménie",
     intro:
       "SHINEX est une entreprise de construction en Arménie : nous construisons des maisons individuelles, rénovons des appartements et des locaux commerciaux, et concevons des aménagements intérieurs. L’entreprise est jeune, mais notre équipe travaille dans la construction et la rénovation depuis plus de 10 ans. C’est pourquoi nous prenons le risque à notre charge : sans acompte, avec un prix fixé dans le contrat et une garantie de 12 mois.",
+    metaDescription:
+      "SHINEX, entreprise de construction en Arménie : maisons, béton armé, rénovation. Équipe de plus de 10 ans d’expérience, sans acompte, garantie de 12 mois.",
     storyTitle: "Comment les travaux sont organisés",
     story: [
       "Nous intervenons sur des maisons individuelles, des appartements et des locaux commerciaux — des fondations et du gros œuvre en béton jusqu’aux façades, aux réseaux techniques et aux finitions. En rénovation d’appartements, nous ne prenons que des projets complets : une seule équipe, de la démolition à la livraison.",
@@ -941,6 +944,8 @@ const dictionary = {
     address: "Adresse",
     hours: "Horaires",
     noVisitors: "Nous ne recevons pas de clients à cette adresse.",
+    googleMaps: "SHINEX sur Google Maps",
+    mapLabel: "Google Maps",
     messengers: "Messageries",
     whatsapp: "WhatsApp",
     whatsappMessage:

@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     locale,
     path: "about",
     title: about.title,
-    description: about.intro,
+    description: about.metaDescription,
   });
 }
 
@@ -50,7 +50,7 @@ export default async function AboutPage({ params }: Props) {
         locale={locale}
         pathname="about"
         name={about.title}
-        description={about.intro}
+        description={about.metaDescription}
         type="AboutPage"
       />
       <script

@@ -93,6 +93,13 @@ export function getGoogleMapsHref(): string | null {
   return `https://www.google.com/maps/search/?api=1&query=${query}`;
 }
 
+/** Public Google Business Profile of the company, or null when not set. */
+export function getGoogleBusinessProfileHref(): string | null {
+  return isValidExternalUrl(companyConfig.contact.googleBusinessProfile)
+    ? companyConfig.contact.googleBusinessProfile
+    : null;
+}
+
 export function getSocialLinks() {
   return Object.entries(companyConfig.social as Record<string, string | null>)
     .filter((entry): entry is [string, string] => isValidExternalUrl(entry[1]))

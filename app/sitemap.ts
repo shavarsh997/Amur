@@ -11,10 +11,11 @@ import { getPublishedArticles } from "@/data/blog";
 import { companyConfig } from "@/config/company.config";
 import { getAbsoluteUrl } from "@/lib/company";
 import { defaultLocale, localeLanguageTags, locales } from "@/lib/i18n";
+import type { ServiceConfig } from "@/types/service";
 
-const servicePaths = getActiveServices(defaultLocale).map(
-  ({ slug }) => `services/${slug}`
-);
+const activeServices: readonly ServiceConfig[] =
+  getActiveServices(defaultLocale);
+const servicePaths = activeServices.map(({ slug }) => `services/${slug}`);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
@@ -41,11 +42,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ],
     ]);
 
+    const service = activeServices.find(
+      ({ slug }) => `services/${slug}` === path
+    );
+    const lastModified = landing?.contentUpdatedAt ?? service?.contentUpdatedAt;
+
     return locales.map((locale) => ({
       url: getAbsoluteUrl(`/${locale}${suffix}`),
-      ...(landing?.contentUpdatedAt
-        ? { lastModified: landing.contentUpdatedAt }
-        : {}),
+      ...(lastModified ? { lastModified } : {}),
       changeFrequency: path ? ("monthly" as const) : ("weekly" as const),
       priority:
         path === ""

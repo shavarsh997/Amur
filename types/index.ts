@@ -97,6 +97,8 @@ export interface Dictionary {
       faq: string;
       requestEstimate: string;
       relatedProjects: string;
+      /** Section heading above the service guide sections. */
+      guideTitle: string;
     };
   };
   projects: {
@@ -502,6 +504,8 @@ export interface Dictionary {
     eyebrow: string;
     title: string;
     intro: string;
+    /** Meta description of /about, up to 160 characters. */
+    metaDescription: string;
     storyTitle: string;
     story: string[];
     valuesTitle: string;
@@ -533,6 +537,10 @@ export interface Dictionary {
     address: string;
     hours: string;
     noVisitors: string;
+    /** Visible label of the Google Business Profile link. */
+    googleMaps: string;
+    /** Label (dt) of the Google Business Profile row. */
+    mapLabel: string;
     messengers: string;
     whatsapp: string;
     /** Prefilled WhatsApp text when the page path is unknown. */
